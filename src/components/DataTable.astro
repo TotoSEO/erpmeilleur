@@ -4,7 +4,10 @@
  * colonnes `num` en mono alignées à droite. Coins nets, ombre dure.
  * columns: [{ key, label, num?, sticky?, width? }]
  * rows: [{ [key]: value | { value, tone }, _best? }]  tone: positive|negative|muted|strong
+ * sites: ajoute sous le nom de chaque ligne (1re colonne) le bouton « Visiter » vers le
+ *   site officiel (VendorButton), visible sans faire défiler le tableau.
  */
+import VendorButton from './VendorButton.astro';
 interface Column { key: string; label: string; num?: boolean; sticky?: boolean; width?: string; }
 interface Props {
   // Forme riche : colonnes objet { key, label } + lignes objet.
@@ -13,8 +16,9 @@ interface Props {
   rows?: (Record<string, any> | any[])[];
   caption?: string;
   class?: string;
+  sites?: boolean;
 }
-const { columns: rawCols = [], rows: rawRows = [], caption, class: cls = '' } = Astro.props;
+const { columns: rawCols = [], rows: rawRows = [], caption, class: cls = '', sites = false } = Astro.props;
 
 // Normalise la forme simple (tableaux de chaînes) vers la forme objet interne.
 const columns: Column[] = rawCols.map((c, i) =>
@@ -25,6 +29,7 @@ const rows: Record<string, any>[] = rawRows.map((r) =>
     ? r.reduce((acc, val, i) => ({ ...acc, [String(i)]: val }), {} as Record<string, any>)
     : r
 );
+const cellText = (cell: any) => (cell && typeof cell === 'object' && 'value' in cell ? cell.value : cell);
 const toneClass: Record<string, string> = { positive: 'dt-pos', negative: 'dt-neg', muted: 'dt-muted', strong: 'dt-strong' };
 ---
 <div class={`dtable ${cls}`.trim()}>
@@ -41,14 +46,17 @@ const toneClass: Record<string, string> = { positive: 'dt-pos', negative: 'dt-ne
       <tbody>
         {rows.map((row) => (
           <tr data-best={row._best ? '' : undefined}>
-            {columns.map((c) => {
+            {columns.map((c, ci) => {
               const cell = row[c.key];
               const isObj = cell && typeof cell === 'object' && 'value' in cell;
               const value = isObj ? cell.value : cell;
               const tone = isObj ? cell.tone : undefined;
               const tcls = tone ? toneClass[tone] : '';
               return (
-                <td class={[c.num ? 'num' : '', c.sticky ? 'col-sticky' : '', tcls].filter(Boolean).join(' ')}>{value}</td>
+                <td class={[c.num ? 'num' : '', c.sticky ? 'col-sticky' : '', tcls].filter(Boolean).join(' ')}>
+                  {value}
+                  {sites && ci === 0 && <span class="dt-site"><VendorButton name={String(cellText(value) ?? '')} placement="tableau" size="sm" label="Visiter" /></span>}
+                </td>
               );
             })}
           </tr>
@@ -57,3 +65,7 @@ const toneClass: Record<string, string> = { positive: 'dt-pos', negative: 'dt-ne
     </table>
   </div>
 </div>
+
+<style>
+  .dt-site { display: block; margin-top: 8px; }
+</style>

@@ -199,6 +199,7 @@ export class StatsStore extends DurableObject {
         total: Number(one(`SELECT COUNT(*) AS n FROM clicks WHERE day >= ? AND kind = 'cta'`).n ?? 0),
         divalto: Number(one(`SELECT COUNT(*) AS n FROM clicks WHERE day >= ? AND kind = 'cta' AND target LIKE 'divalto%'`).n ?? 0),
         byPage: q(`SELECT path, COUNT(*) AS n, SUM(CASE WHEN target LIKE 'divalto%' THEN 1 ELSE 0 END) AS divalto FROM clicks WHERE day >= ? AND kind = 'cta' GROUP BY path ORDER BY n DESC`),
+        byPlacement: q(`SELECT placement, COUNT(*) AS n FROM clicks WHERE day >= ? AND kind = 'cta' GROUP BY placement ORDER BY n DESC`),
         byTarget: q(`SELECT ${TARGET} AS target, COUNT(*) AS n FROM clicks WHERE day >= ? AND kind = 'cta' GROUP BY 1 ORDER BY n DESC LIMIT 60`),
         detail: q(`SELECT path, ${TARGET} AS target, COUNT(*) AS n FROM clicks WHERE day >= ? AND kind = 'cta' GROUP BY 1, 2 ORDER BY n DESC LIMIT 60`),
         daily: q(`SELECT day, COUNT(*) AS n FROM clicks WHERE day >= ? AND kind = 'cta' AND target LIKE 'divalto%' GROUP BY day`),

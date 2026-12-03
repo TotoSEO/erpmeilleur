@@ -1,0 +1,56 @@
+---
+/**
+ * VendorButton — bouton « Visiter le site » vers le site officiel d'un logiciel,
+ * identique pour tous les éditeurs. Utilisé dans RankingList (placement « liste »),
+ * RankCard (« fiche ») et le tableau comparatif (« tableau »).
+ * URL : src/data/vendors.ts. Nofollow, sans UTM, hors extraits Google (data-nosnippet),
+ * clic suivi par le Tracker (data-cta).
+ *
+ * <VendorButton name="Sage X3" placement="fiche" />
+ */
+import { resolveVendor, vendorKey } from '../data/vendors';
+interface Props {
+  name: string;
+  placement: 'liste' | 'fiche' | 'tableau';
+  size?: 'sm' | 'md';
+  label?: string;
+  /** Pleine largeur sous 720 px (fiches). */
+  fullMobile?: boolean;
+}
+const { name, placement, size = 'md', label = 'Visiter le site', fullMobile = false } = Astro.props;
+const v = resolveVendor(name, Astro.url.pathname);
+---
+{v && (
+  <span class={`vbtn-wrap${fullMobile ? ' vbtn-wrap--full' : ''}`} data-nosnippet>
+    <a
+      class={`vbtn vbtn--${size}`}
+      href={v.url}
+      target="_blank"
+      rel="nofollow noopener"
+      aria-label={`Visiter le site officiel de ${v.name} (nouvel onglet)`}
+      data-cta="editeur"
+      data-cta-placement={placement}
+      data-cta-target={vendorKey(v.name)}
+    >{label}<span class="vbtn__arrow" aria-hidden="true">↗</span></a>
+  </span>
+)}
+
+<style>
+  .vbtn-wrap { display: inline-flex; }
+  .vbtn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    font-family: var(--font-ui); font-weight: 700; line-height: 1.1; white-space: nowrap;
+    color: #fff; background: var(--blue); border: 2px solid var(--ink);
+    box-shadow: 3px 3px 0 var(--ink); text-decoration: none;
+    transition: transform .08s ease, box-shadow .08s ease, background .08s ease;
+  }
+  .vbtn:hover { background: var(--blue-ink); color: #fff; transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+  .vbtn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+  .vbtn:focus-visible { outline: 3px solid #FFD400; outline-offset: 2px; }
+  .vbtn--sm { font-size: 13.5px; padding: 7px 12px; min-height: 36px; }
+  .vbtn--md { font-size: 15px; padding: 11px 18px; min-height: 44px; }
+  .vbtn__arrow { font-size: 0.95em; }
+  @media (max-width: 720px) {
+    .vbtn-wrap--full, .vbtn-wrap--full .vbtn { display: flex; width: 100%; }
+  }
+</style>

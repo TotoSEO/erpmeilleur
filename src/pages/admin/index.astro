@@ -130,6 +130,16 @@ for (const s of SECTIONS) {
 }
 const pageLabel = (path: unknown) => pageLabels.get(String(path)) ?? pageLabels.get(`${String(path)}/`) ?? String(path);
 
+// Emplacements des boutons « Visiter le site » (les anciens libellés restent lisibles).
+const PLACEMENT_LABELS: Record<string, string> = {
+  liste: 'Classement en tête de page',
+  fiche: 'Fiche du logiciel',
+  tableau: 'Tableau comparatif',
+  'fiche-tarifs': 'Ancien lien tarifs (avant le 17/11)',
+  choix: 'Ancien encart « Notre choix » (avant le 17/11)',
+  'choix-tarifs': 'Ancien encart « Notre choix » (avant le 17/11)',
+};
+
 const regionNames = (() => {
   try { return new Intl.DisplayNames(['fr'], { type: 'region' }); } catch { return null; }
 })();
@@ -363,7 +373,13 @@ const searchEntries = Number((data?.families ?? []).find((f) => f.family === 'mo
 
         <section class="adm-card">
           <h2>Clics vers les sites des éditeurs</h2>
-          <p class="adm-note">Lien « Site officiel » de chaque fiche, identique pour tous les logiciels. Divalto est surligné ; les visites envoyées apparaissent aussi chez Divalto comme provenant de meilleur-erp.fr.</p>
+          <p class="adm-note">Bouton « Visiter le site », identique pour tous les logiciels, dans le classement en tête de page, sur chaque fiche et dans le tableau comparatif. Divalto est surligné ; les visites envoyées apparaissent aussi chez Divalto comme provenant de meilleur-erp.fr.</p>
+          {data.cta.total > 0 && (
+            <div class="adm-scroll" style="margin-bottom:16px"><table class="adm-table">
+              <thead><tr><th>Emplacement du bouton</th><th class="n">Clics</th><th class="n">Part</th></tr></thead>
+              <tbody>{data.cta.byPlacement.map((r) => (<tr><td>{PLACEMENT_LABELS[String(r.placement)] ?? r.placement}</td><td class="n">{fmt(r.n)}</td><td class="n">{pct(r.n, data.cta.total)}</td></tr>))}</tbody>
+            </table></div>
+          )}
           {data.cta.total === 0 ? <p class="adm-empty">Aucun clic vers un éditeur sur la période.</p> : (
             <div class="adm-grid2" style="margin-bottom:0">
               <div>

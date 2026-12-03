@@ -1,7 +1,7 @@
 /**
  * vendors.ts — site officiel de chaque logiciel cité dans les classements.
- * RankCard affiche le même lien discret « Site officiel » sur chaque fiche, pour
- * tous les éditeurs (nofollow, sans paramètre UTM, suivi par le Tracker via
+ * VendorButton affiche le même bouton « Visiter le site » pour tous les logiciels,
+ * dans RankingList, RankCard et le tableau comparatif (nofollow, sans paramètre UTM, suivi via
  * data-cta="editeur"). Pour Divalto : la page de l'offre qui correspond au classement.
  * Nouveau logiciel : ajouter son nom exact (prop `name` de RankCard) et une URL vérifiée.
  * URLs vérifiées le 17 novembre 2026.
@@ -92,10 +92,32 @@ export const slugOf = (pathname: string) => pathname.replace(/^\/+|\/+$/g, '');
 export const vendorKey = (name: string) =>
   name.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
 
-/** URL du site officiel à afficher sur la fiche, ou null si aucune n'est connue. */
-export function vendorSite(name: string, editor: string | undefined, pathname: string): string | null {
-  if (editor === 'Divalto') return DIVALTO_PAGES[slugOf(pathname)] ?? `${DIVALTO}/`;
-  return VENDOR_SITES[name] ?? null;
+/** Noms abrégés (tableaux comparatifs, listes) → nom complet du logiciel. */
+const ALIASES: Record<string, string> = {
+  'Aptean F&B': 'Aptean Food & Beverage ERP',
+  'Business Central': 'Microsoft Dynamics 365 Business Central',
+  'D365 Finance & SCM': 'Microsoft Dynamics 365 Finance & Supply Chain Management',
+  'Infor CSI': 'Infor CloudSuite Industrial',
+  'NetSuite': 'Oracle NetSuite',
+  'Onaya Négoce': 'Onaya Négoce (ex Open Pro)',
+  'SAP Cloud ERP': 'SAP Cloud ERP (S/4HANA Cloud)',
+};
+/** Abréviations dont le sens dépend du classement. */
+const PAGE_ALIASES: Record<string, Record<string, string>> = {
+  'meilleurs-erp-crm-integre': { 'Dynamics 365': 'Microsoft Dynamics 365 (Sales + Business Central)' },
+  'meilleurs-erp-maintenance-sav': { 'Dynamics 365': 'Microsoft Dynamics 365 (Business Central + Field Service)' },
+};
+
+/**
+ * Logiciel et URL du site officiel pour un nom affiché sur une page de classement,
+ * ou null si aucune URL n'est connue. Divalto : page de l'offre liée au classement.
+ */
+export function resolveVendor(label: string, pathname: string): { name: string; url: string } | null {
+  const slug = slugOf(pathname);
+  const name = PAGE_ALIASES[slug]?.[label] ?? ALIASES[label] ?? label;
+  if (name.startsWith('Divalto')) return { name, url: DIVALTO_PAGES[slug] ?? `${DIVALTO}/` };
+  const url = VENDOR_SITES[name];
+  return url ? { name, url } : null;
 }
 
 /** Les clics vers Divalto (clés actuelles « divalto… » et anciennes « divalto-…:… »). */

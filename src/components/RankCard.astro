@@ -9,7 +9,7 @@
  *   badge="Notre choix" bestFor="PME et ETI industrielles ou de négoce"
  *   specs={[{ label: 'Déploiement', value: 'SaaS, cloud privé, sur site' }]} />
  */
-import { vendorSite, vendorKey } from '../data/vendors';
+import VendorButton from './VendorButton.astro';
 interface Spec { label: string; value: string; }
 interface Props {
   rank: number;
@@ -26,8 +26,6 @@ interface Props {
 }
 const { rank, name, editor, origin, image, imageAlt, credit, badge, bestFor, specs = [], highlight = false } = Astro.props;
 const num = String(rank).padStart(2, '0');
-// Même lien « Site officiel » sur toutes les fiches, quel que soit l'éditeur (src/data/vendors.ts).
-const site = vendorSite(name, editor, Astro.url.pathname);
 ---
 <div class={`rank${highlight ? ' rank--top' : ''}`}>
   <span class="rank__num" aria-label={`Rang ${rank}`}>{num}</span>
@@ -46,17 +44,14 @@ const site = vendorSite(name, editor, Astro.url.pathname);
     <div class="rank__name">{name}</div>
     {badge && <span class="rank__badge">{badge}</span>}
     {bestFor && <p class="rank__best"><strong>Idéal pour</strong> {bestFor}</p>}
+    {/* Même bouton pour tous les logiciels (src/data/vendors.ts). */}
+    <div class="rank__cta"><VendorButton name={name} placement="fiche" fullMobile /></div>
     {specs.length > 0 && (
       <dl class="rank__specs">
         {specs.map((s) => (
           <div><dt>{s.label}</dt><dd>{s.value}</dd></div>
         ))}
       </dl>
-    )}
-    {site && (
-      <div class="rank__site" data-nosnippet>
-        <a href={site} target="_blank" rel="nofollow noopener" aria-label={`Site officiel de ${name} (nouvel onglet)`} data-cta="editeur" data-cta-placement="fiche" data-cta-target={vendorKey(name)}>Site officiel<span aria-hidden="true">&nbsp;↗</span></a>
-      </div>
     )}
   </div>
 </div>
@@ -89,9 +84,8 @@ const site = vendorSite(name, editor, Astro.url.pathname);
   .rank__specs { margin: auto 0 0; padding-top: 12px; border-top: 1px solid var(--hairline); display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
   .rank__specs dt { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-55); }
   .rank__specs dd { margin: 2px 0 0; font-family: var(--font-ui); font-weight: 600; font-size: 13.5px; color: var(--ink); line-height: 1.35; }
-  .rank__site { padding-top: 10px; border-top: 1px solid var(--hairline); }
-  .rank__site a { font-family: var(--font-ui); font-weight: 600; font-size: 13.5px; color: var(--ink-80); text-decoration: underline; text-underline-offset: 3px; }
-  .rank__site a:hover { color: var(--blue-ink); }
+  .rank__cta { margin: 6px 0 4px; }
+  .rank__cta:empty { display: none; }
   @media (max-width: 720px) {
     .rank { grid-template-columns: 1fr; }
     .rank__media { border-right: none; border-bottom: 2px solid var(--ink); min-height: 180px; aspect-ratio: 16 / 10; }
