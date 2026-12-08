@@ -64,6 +64,24 @@ export const VENDOR_SITES: Record<string, string> = {
   'VIF': 'https://vif.fr/industrie-process/erp-industrie-agroalimentaire/',
   'Vitisoft': 'https://vitisoft.fr/',
   'WaveSoft': 'https://www.wavesoft.fr/',
+  // Classement CVC (URLs vérifiées le 8 décembre 2026)
+  'Extrabat Chauffage': 'https://www.extrabat.com/chauffage/',
+  'Libel Intervention & Gestion': 'https://www.libel.fr/intervention-gestion/logiciel-intervention-climatisation-frigoriste/',
+  'OpenFire': 'https://openfire.fr/votre-metier/climaticiens',
+  'Organilog Froid': 'https://organilog-froid.com/',
+  'Progib – OSLO Bâtiment': 'https://oslo-batiment.fr/logiciel-cvc-plomberie/',
+  'XT-ERP': 'https://www.adlertechnologies.eu/logiciel-genie-climatique-cvc',
+  // Classements textile et pharmaceutique (URLs vérifiées le 8 décembre 2026)
+  'Aptean Life Sciences ERP': 'https://www.aptean.com/fr-FR/solutions/erp/life-sciences-erp',
+  'Cegid Orli': 'https://www.cegid.com/fr/produits/cegid-orli/',
+  'Datatex NOW': 'https://datatex.com/fr/',
+  'Microsoft Dynamics 365 avec K3': 'https://k3fashionsolutions.com/fr/',
+  'Microsoft Dynamics 365 Supply Chain Management': 'https://www.microsoft.com/fr-fr/dynamics-365/products/supply-chain-management',
+  'Proginov ERP Textile': 'https://www.proginov.com/textile/',
+  'QAD Adaptive ERP': 'https://www.qad.com/industries/life-sciences',
+  'Sage X3 Progilife': 'https://www.groupe-proginfo.com/erp-sage/sage-x3-progilife/lifescience',
+  'SAP S/4HANA Cloud, édition privée': 'https://www.sap.com/france/products/erp/s4hana.html',
+  'SAP S/4HANA pour la mode': 'https://www.sap.com/france/products/crm/s4hana-fashion.html',
 };
 
 /** Divalto : page de l'offre la plus proche du sujet de chaque classement. */
@@ -83,6 +101,9 @@ export const DIVALTO_PAGES: Record<string, string> = {
   'meilleurs-erp-maintenance-sav': `${DIVALTO}/metier/sav-travaux-et-maintenance/`,
   'meilleurs-erp-btp-second-oeuvre': `${DIVALTO}/metier/logiciel-suivi-chantier/`,
   'meilleurs-erp-crm-integre': `${DIVALTO}/logiciel-crm/`,
+  'meilleurs-erp-cvc': `${DIVALTO}/metier/chauffage-ventilation-climatisation/`,
+  'meilleurs-erp-textile': `${DIVALTO}/metier/fashion/`,
+  'meilleurs-erp-pharmaceutique': `${DIVALTO}/metier/pharmaceutique-cosmetique-chimie/`,
 };
 
 /** Slug de page à partir du chemin (« /meilleurs-erp-eti/ » → « meilleurs-erp-eti »). */

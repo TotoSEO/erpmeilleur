@@ -29,6 +29,9 @@ export const CLASSEMENTS: Section = {
     { slug: 'meilleurs-erp-negoce-materiaux', label: 'Négoce de matériaux' },
     { slug: 'meilleurs-erp-gestion-affaire-machines-speciales', label: "Gestion à l'affaire" },
     { slug: 'meilleurs-erp-vins-spiritueux', label: 'Vins & spiritueux' },
+    { slug: 'meilleurs-erp-cvc', label: 'CVC & génie climatique' },
+    { slug: 'meilleurs-erp-textile', label: 'Textile & habillement' },
+    { slug: 'meilleurs-erp-pharmaceutique', label: 'Pharmaceutique' },
   ],
 };
 
