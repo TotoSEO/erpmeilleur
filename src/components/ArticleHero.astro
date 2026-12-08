@@ -1,5 +1,4 @@
 ---
-import Badge from './Badge.astro';
 /**
  * ArticleHero — héros d'article 2 colonnes.
  * Gauche : H1, extrait, puis ligne méta (auteur, durée, date de mise en ligne,
@@ -24,13 +23,6 @@ const {
 } = Astro.props;
 ---
 <header class="hero">
-  {badges.length > 0 && (
-    <div class="hero__top">
-      {badges.map((b) => (
-        <Badge tone={(b.tone as any) || 'blue'} variant={(b.variant as any) || 'gradient'} mono={b.mono}>{b.label}</Badge>
-      ))}
-    </div>
-  )}
   <div class="hero__grid">
     <div>
       <h1 set:html={title} />

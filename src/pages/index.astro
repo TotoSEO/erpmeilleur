@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Button from '../components/Button.astro';
-import Badge from '../components/Badge.astro';
 
 const SITE = 'https://meilleur-erp.fr';
 const homeLd = {
@@ -30,7 +29,6 @@ const tabs = [
   {
     id: 'comprendre',
     label: 'Comprendre',
-    kicker: 'Les fondations',
     title: "Ce qu'est vraiment un ERP",
     text: "Une seule base de données, des modules connectés, une saisie qui se propage partout. On part de la définition et on va jusqu'au fonctionnement interne, sans jargon.",
     image: '/images/P0.webp',
@@ -43,7 +41,6 @@ const tabs = [
   {
     id: 'modules',
     label: 'Les modules',
-    kicker: 'Les fonctions',
     title: 'Les briques, une par une',
     text: "Finance, ventes, stocks, production, RH, achats : chaque module a un rôle précis. On explique ce que chacun fait, et lesquels activer selon votre métier.",
     image: '/images/N1-05.webp',
@@ -56,7 +53,6 @@ const tabs = [
   {
     id: 'choisir',
     label: 'Choisir',
-    kicker: 'La décision',
     title: 'Le bon outil, au bon prix',
     text: "Fourchettes de prix réelles, grille de critères, cahier des charges : la méthode pour comparer sans se faire éblouir par une démo commerciale.",
     image: '/images/N1-08.webp',
@@ -69,7 +65,6 @@ const tabs = [
   {
     id: 'reussir',
     label: 'Réussir',
-    kicker: 'Le projet',
     title: 'Déployer sans se planter',
     text: "Entre 50 et 70 % des projets ERP échouent, rarement pour des raisons techniques. Les étapes, la conduite du changement et les pièges à éviter, à froid.",
     image: '/images/N1-11.webp',
@@ -86,12 +81,12 @@ const ticker = ['Définition', 'Meilleurs ERP', 'Modules', 'Prix réels', 'Cloud
 
 // Parcours : points d'entrée du cocon.
 const parcours = [
-  { n: '01', eyebrow: 'Les bases', title: "Qu'est-ce qu'un ERP ?", text: 'Définition simple, fonctionnement et exemple concret. Le point de départ.', href: '/qu-est-ce-qu-un-erp/' },
-  { n: '02', eyebrow: 'Fonctions', title: 'Les modules', text: 'Finance, ventes, stocks, production, RH : le panorama des briques.', href: '/modules-erp/' },
-  { n: '03', eyebrow: 'Budget', title: 'Combien ça coûte', text: 'Licence, intégration, maintenance : les postes et les fourchettes réelles.', href: '/prix-erp/' },
-  { n: '04', eyebrow: 'Déploiement', title: 'Cloud, SaaS ou sur site', text: "Les modes d'hébergement comparés, coûts et logique de contrôle.", href: '/erp-cloud-saas-on-premise/' },
-  { n: '05', eyebrow: 'Classement', title: 'Les meilleurs ERP', text: 'Notre sélection 2026, puis les déclinaisons par taille, secteur et mode de déploiement.', href: '/meilleurs-erp/' },
-  { n: '06', eyebrow: 'Projet', title: 'Mettre en place un ERP', text: "Les étapes, de la préparation au go-live, et les pièges à éviter.", href: '/mise-en-place-erp/' },
+  { n: '01', title: "Qu'est-ce qu'un ERP ?", text: 'Définition simple, fonctionnement et exemple concret. Le point de départ.', href: '/qu-est-ce-qu-un-erp/' },
+  { n: '02', title: 'Les modules', text: 'Finance, ventes, stocks, production, RH : le panorama des briques.', href: '/modules-erp/' },
+  { n: '03', title: 'Combien ça coûte', text: 'Licence, intégration, maintenance : les postes et les fourchettes réelles.', href: '/prix-erp/' },
+  { n: '04', title: 'Cloud, SaaS ou sur site', text: "Les modes d'hébergement comparés, coûts et logique de contrôle.", href: '/erp-cloud-saas-on-premise/' },
+  { n: '05', title: 'Les meilleurs ERP', text: 'Notre sélection 2026, puis les déclinaisons par taille, secteur et mode de déploiement.', href: '/meilleurs-erp/' },
+  { n: '06', title: 'Mettre en place un ERP', text: "Les étapes, de la préparation au go-live, et les pièges à éviter.", href: '/mise-en-place-erp/' },
 ];
 ---
 <BaseLayout title="Logiciel ERP : comprendre, comparer et choisir | meilleur-erp.fr" description="meilleur-erp.fr explique les logiciels ERP sans jargon : définition, fonctionnement, prix, choix et déploiement, avec des classements des meilleurs ERP par taille d'entreprise et par métier.">
@@ -109,10 +104,6 @@ const parcours = [
 
     <div class="container mx-hero__grid">
       <div class="mx-hero__copy reveal">
-        <div class="mx-hero__badges">
-          <Badge tone="blue" variant="gradient">Média ERP</Badge>
-          <Badge tone="neutral" variant="soft" mono>Sans jargon</Badge>
-        </div>
         <h1 class="mx-hero__title">
           Les logiciels ERP,<br /><span class="text-gradient">expliqués simplement</span>.
         </h1>
@@ -160,7 +151,6 @@ const parcours = [
   <!-- ===================== BLOC À ONGLET ===================== -->
   <section class="container mx-section reveal">
     <div class="mx-head">
-      <div class="kicker">Explorez par objectif</div>
       <h2 class="mx-h2">Quatre portes d'entrée, un seul fil</h2>
       <p class="mx-sub">Chaque sujet est traité à fond et relié aux autres. Choisissez par où commencer.</p>
     </div>
@@ -179,7 +169,6 @@ const parcours = [
         {tabs.map((t, i) => (
           <div class={`mx-panel${i === 0 ? ' is-active' : ''}`} role="tabpanel" data-panel={t.id}>
             <div class="mx-panel__text">
-              <div class="kicker">{t.kicker}</div>
               <h3 class="mx-panel__title">{t.title}</h3>
               <p class="mx-panel__body">{t.text}</p>
               <ul class="mx-panel__links">
@@ -199,7 +188,6 @@ const parcours = [
   <!-- ===================== PARCOURS ===================== -->
   <section class="container mx-section">
     <div class="mx-head reveal">
-      <div class="kicker">Par où commencer</div>
       <h2 class="mx-h2">Le guide complet de l'ERP</h2>
       <p class="mx-sub">Les grands sujets à connaître, chacun traité à fond et relié aux autres.</p>
     </div>
@@ -207,7 +195,6 @@ const parcours = [
       {parcours.map((p) => (
         <a class="mx-card reveal" href={p.href}>
           <span class="mx-card__n">{p.n}</span>
-          <span class="mx-card__eyebrow">{p.eyebrow}</span>
           <span class="mx-card__title">{p.title}</span>
           <span class="mx-card__text">{p.text}</span>
           <span class="mx-card__go">Lire le guide <i aria-hidden="true">→</i></span>
@@ -226,7 +213,6 @@ const parcours = [
         <span class="mx-trust__shape" aria-hidden="true"></span>
       </div>
       <div class="mx-trust__copy reveal">
-        <div class="kicker">Pourquoi nous lire</div>
         <h2 class="mx-h2 mx-h2--light">Clair, sourcé, concret</h2>
         <p class="mx-trust__lead">
           On explique le fonctionnement, on donne des chiffres, et on dit les limites autant que les bénéfices. Nos critères de classement sont publiés, et nos liens d'intérêts sont déclarés.
@@ -258,7 +244,6 @@ const parcours = [
   .mx-hero { position: relative; overflow: hidden; background: linear-gradient(120deg, #EEF0FF 0%, #FFFFFF 60%); border-bottom: 2px solid var(--ink); }
   .mx-hero__grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; padding: clamp(48px, 7vw, 84px) 0 clamp(52px, 7vw, 88px); }
   .mx-hero__bg { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
-  .mx-hero__badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
   .mx-hero__title { font-family: var(--font-grotesk); font-weight: 800; font-size: clamp(40px, 7.2vw, 74px); line-height: 0.94; letter-spacing: -0.03em; color: var(--ink); margin: 0; }
   .mx-hero__lead { font-family: var(--font-body); font-size: clamp(16px, 2.2vw, 20px); line-height: 1.55; color: var(--ink-80); margin: 20px 0 0; max-width: 40ch; }
   .mx-hero__cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
@@ -331,7 +316,6 @@ const parcours = [
   .mx-card:hover { transform: translate(-3px, -3px); box-shadow: var(--shadow-soft); }
   .mx-card:hover::before { transform: scaleX(1); }
   .mx-card__n { font-family: var(--font-mono); font-size: 12px; color: var(--ink-35); }
-  .mx-card__eyebrow { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--blue-ink); margin-top: 4px; }
   .mx-card__title { font-family: var(--font-grotesk); font-weight: 800; font-size: 21px; letter-spacing: -0.01em; color: var(--ink); margin: 8px 0 8px; }
   .mx-card__text { font-family: var(--font-body); font-size: 15px; line-height: 1.55; color: var(--ink-80); flex: 1; }
   .mx-card__go { margin-top: 16px; font-family: var(--font-ui); font-weight: 700; font-size: 14px; color: var(--ink); display: inline-flex; align-items: center; gap: 7px; }

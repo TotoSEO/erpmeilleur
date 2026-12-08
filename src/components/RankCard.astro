@@ -38,10 +38,10 @@ const num = String(rank).padStart(2, '0');
     {credit && <figcaption class="rank__credit">{credit}</figcaption>}
   </figure>
   <div class="rank__body">
-    {(editor || origin) && (
-      <div class="rank__eyebrow">{[editor && `Éditeur : ${editor}`, origin].filter(Boolean).join(' · ')}</div>
-    )}
     <div class="rank__name">{name}</div>
+    {(editor || origin) && (
+      <div class="rank__meta">{[editor && `Éditeur : ${editor}`, origin].filter(Boolean).join(' · ')}</div>
+    )}
     {badge && <span class="rank__badge">{badge}</span>}
     {bestFor && <p class="rank__best"><strong>Idéal pour</strong> {bestFor}</p>}
     {/* Même bouton pour tous les logiciels (src/data/vendors.ts). */}
@@ -76,7 +76,7 @@ const num = String(rank).padStart(2, '0');
   .rank__ph { font-family: var(--font-grotesk); font-weight: 800; font-size: clamp(26px, 3.4vw, 40px); line-height: 1.05; color: var(--ink-35); letter-spacing: -0.03em; text-align: center; padding: 24px; }
   .rank__credit { position: absolute; right: 6px; bottom: 6px; background: rgba(255,255,255,.88); color: var(--ink-55); font-family: var(--font-mono); font-size: 10px; padding: 2px 6px; }
   .rank__body { padding: 20px 22px 18px; display: flex; flex-direction: column; gap: 8px; }
-  .rank__eyebrow { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-55); }
+  .rank__meta { font-family: var(--font-ui); font-size: 13.5px; line-height: 1.4; color: var(--ink-55); margin-top: -4px; }
   .rank__name { font-family: var(--font-grotesk); font-weight: 800; font-size: 24px; letter-spacing: -0.02em; color: var(--ink); line-height: 1.1; }
   .rank__badge { align-self: flex-start; background: var(--blue); color: #fff; font-family: var(--font-ui); font-weight: 700; font-size: 12px; padding: 4px 10px; }
   .rank__best { margin: 2px 0 0; font-family: var(--font-body); font-size: 15px; line-height: 1.5; color: var(--ink-80); }

@@ -2,13 +2,12 @@
 /**
  * FeatureColumns — colonnes alignées de même hauteur : pictogramme (ou image) en
  * haut, titre H3 + texte au milieu, bouton calé en bas. 2 à 4 colonnes.
- * items: [{ icon?(svg html), image?(url), eyebrow?, title, text, action?:{label, href} }]
+ * items: [{ icon?(svg html), image?(url), title, text, action?:{label, href} }]
  */
 interface Item {
   icon?: string;
   image?: string;
   imageAlt?: string;
-  eyebrow?: string;
   title: string;
   text: string;
   action?: { label: string; href?: string };
@@ -33,7 +32,6 @@ const gridClass = columns === 2 ? 'features--2' : columns === 4 ? 'features--4' 
           )}
         </span>
       )}
-      {it.eyebrow && <div class="features__eyebrow">{it.eyebrow}</div>}
       <h3>{it.title}</h3>
       <p>{it.text}</p>
       {it.action && <a class="features__action" href={it.action.href || '#'}>{it.action.label}</a>}
