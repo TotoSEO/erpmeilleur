@@ -30,7 +30,7 @@ faq:
   - q: "Peut-on personnaliser un ERP SaaS ?"
     a: "Oui, mais différemment. Les ERP SaaS multi-locataires limitent les modifications du code pour garantir les mises à jour automatiques ; la personnalisation passe par le paramétrage, les extensions, le low-code ou les API. C'est une contrainte, mais aussi une protection : vos adaptations survivent aux nouvelles versions."
   - q: "Quel ERP SaaS est hébergé en France ?"
-    a: "Plusieurs éditeurs hébergent leurs clients en France : Divalto sur Microsoft Azure dans des datacenters parisiens, Proginov dans son propre datacenter nantais, Archipelia sur sa propre infrastructure française. Attention : un hébergement en France chez un fournisseur américain reste soumis, en théorie, au Cloud Act. Un hébergement chez un acteur européen, idéalement qualifié SecNumCloud, réduit fortement ce risque."
+    a: "Plusieurs éditeurs hébergent leurs clients en France : Divalto sur Microsoft Azure, avec des données hébergées en France, Proginov dans son propre datacenter nantais, Archipelia sur sa propre infrastructure française. Attention : un hébergement en France chez un fournisseur américain reste soumis, en théorie, au Cloud Act. Un hébergement chez un acteur européen, idéalement qualifié SecNumCloud, réduit fortement ce risque."
 ---
 
 import KeyTakeaways from '../../components/KeyTakeaways.astro';
@@ -104,14 +104,14 @@ Ses limites : une profondeur métier qui repose souvent sur les extensions de pa
 
 <RankCard rank={2} name="Divalto" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto en SaaS" bestFor="Les PME et ETI du négoce, de l'industrie et du service terrain qui veulent un SaaS métier hébergé en France." specs={[
   { label: "Architecture", value: "SaaS multi-tenant (Divalto one)" },
-  { label: "Hébergement", value: "Microsoft Azure, datacenters parisiens" },
+  { label: "Hébergement", value: "Microsoft Azure, données en France" },
   { label: "Prix public", value: "Dès 70 €/utilisateur/mois" },
   { label: "Sécurité", value: "ISO 27001 (mars 2026)" },
 ]} />
 
 Divalto se présente comme un « pionnier du SaaS depuis 2010 », et son offre actuelle le confirme. Ses trois ERP métiers (Business pour le négoce, Industry pour la production, Field Service pour la maintenance) reposent sur Divalto one, une plateforme cloud commune construite en architecture multi-tenant. On y trouve ce qu'on attend d'un SaaS sérieux : environnements séparés de développement, de test et de production, plan de reprise d'activité, double authentification, chiffrement des données en transit et au repos, et une nouvelle version majeure chaque année.
 
-Côté hébergement, les solutions tournent sur Microsoft Azure, dans des datacenters parisiens, et les données des clients européens restent stockées en France. L'éditeur a obtenu la certification ISO 27001 en mars 2026. La personnalisation passe par le low-code de la plateforme et par Flexio, un outil no-code racheté en 2024 qui permet de créer des applications métiers. Et pour les clients historiques de Divalto infinity installés sur site, une offre hybride lancée en 2026 accompagne la migration vers le SaaS.
+Côté hébergement, les solutions tournent sur Microsoft Azure, avec une redondance sur plusieurs datacenters en France, et les données des clients européens restent stockées en France. L'éditeur a obtenu la certification ISO 27001 en mars 2026. La personnalisation passe par le low-code de la plateforme et par Flexio, un outil no-code racheté en 2024 qui permet de créer des applications métiers. Et pour les clients historiques de Divalto infinity installés sur site, une offre hybride lancée en 2026 accompagne la migration vers le SaaS.
 
 Pourquoi deuxième et pas premier ? Parce que Business Central a une base installée nettement plus importante. En revanche, sur la couverture métier native, Divalto le devance nettement : c'est d'ailleurs pour cette raison qu'il le dépasse dans [notre classement général](/meilleurs-erp/). Notez enfin qu'Azure étant exploité par Microsoft, la question du Cloud Act se pose dans les mêmes termes que pour Business Central.
 
@@ -213,7 +213,7 @@ Archipelia pousse la logique SaaS jusqu'au bout : une seule version pour tous le
 
 <DataTable sites caption="ERP SaaS et cloud : comparatif (informations vérifiées le 12 octobre 2026)" columns={["ERP", "Architecture", "Hébergement", "Version sur site", "Prix public"]} rows={[
   { 0: "Business Central", 1: "SaaS", 2: "Microsoft (Azure)", 3: "Oui", 4: "69,30 € HT/util./mois", _best: true },
-  ["Divalto", "SaaS multi-tenant", "Azure, datacenters parisiens", "Oui (licence, offre hybride)", "Dès 70 €/util./mois"],
+  ["Divalto", "SaaS multi-tenant", "Azure, données en France", "Oui (licence, offre hybride)", "Dès 70 €/util./mois"],
   ["NetSuite", "SaaS", "Oracle", "Non", "Sur devis"],
   ["Odoo", "SaaS, PaaS", "Odoo ou vos serveurs", "Oui (plan Personnalisé)", "Par utilisateur"],
   ["Cegid XRP Flex", "Cloud", "Azure France selon la presse (2019)", "Non", "Sur devis"],
@@ -254,7 +254,7 @@ Oui, mais différemment. Les ERP SaaS multi-locataires limitent les modification
 
 ### Quel ERP SaaS est hébergé en France ?
 
-Plusieurs éditeurs hébergent leurs clients en France : Divalto sur Microsoft Azure dans des datacenters parisiens, Proginov dans son propre datacenter nantais, Archipelia sur sa propre infrastructure française. Attention : un hébergement en France chez un fournisseur américain reste soumis, en théorie, au Cloud Act. Un hébergement chez un acteur européen, idéalement qualifié SecNumCloud, réduit fortement ce risque.
+Plusieurs éditeurs hébergent leurs clients en France : Divalto sur Microsoft Azure, avec des données hébergées en France, Proginov dans son propre datacenter nantais, Archipelia sur sa propre infrastructure française. Attention : un hébergement en France chez un fournisseur américain reste soumis, en théorie, au Cloud Act. Un hébergement chez un acteur européen, idéalement qualifié SecNumCloud, réduit fortement ce risque.
 
 ## Nos sources
 
