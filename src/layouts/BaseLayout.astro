@@ -12,6 +12,8 @@ interface Props {
   current?: string;
   ogImage?: string;
   canonical?: string;
+  /** Exclut la page des moteurs (meta robots noindex), liens toujours suivis. */
+  noindex?: boolean;
 }
 const {
   title,
@@ -19,6 +21,7 @@ const {
   current,
   ogImage,
   canonical = Astro.url.href,
+  noindex = false,
 } = Astro.props;
 ---
 <!doctype html>
@@ -29,6 +32,7 @@ const {
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <meta name="theme-color" content="#0B0B12" />
 
     <!-- Perf : préconnexion aux serveurs de polices -->

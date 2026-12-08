@@ -2,144 +2,71 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 /**
- * Mentions légales — page statique simple, hors collection « articles ».
- * Éditeur : entrepreneur individuel (LCEN art. 6-III-1 : nom, domicile, téléphone,
- * numéro d'immatriculation). Hébergeur : Cloudflare France SAS.
- * Section « Classements et liens d'intérêts » : information exigée pour les
- * contenus qui classent des offres (art. L111-7 et D111-7 du Code de la consommation).
+ * Mentions légales — version courte, exclue des moteurs (noindex) et du sitemap.
+ * Contenu limité aux obligations : éditeur (LCEN : nom, adresse, téléphone,
+ * immatriculation), directeur de la publication, hébergeur (nom, adresse,
+ * téléphone), rubrique sur les classements (art. L111-7 et D111-7 du Code de la
+ * consommation), information et opposition à la mesure d'audience (RGPD, CNIL).
  */
-const updated = '17 novembre 2026';
+const updated = '8 décembre 2026';
 
-// Identité de l'éditeur (LCEN art. 6-III-1).
 const EDITEUR = {
-  nom: 'Thomas Owaller (EI)',
+  nom: 'Thomas Owaller',
   siren: '940 106 800',
-  adresse: '4 rue de Bruges, 67000 Strasbourg, France',
+  adresse: '4 rue de Bruges, 67000 Strasbourg',
   // Téléphone encodé (XOR + ordre inversé) : jamais en clair dans le HTML, révélé au clic.
   telephoneCode: '39,34,55,39,39,55,37,32,55,37,47,55,32,39',
-};
-const SITE = 'https://meilleur-erp.fr';
-const ld = {
-  '@context': 'https://schema.org',
-  '@type': 'WebPage',
-  name: 'Mentions légales',
-  url: `${SITE}/mentions-legales/`,
-  inLanguage: 'fr-FR',
-  isPartOf: { '@type': 'WebSite', name: 'meilleur-erp.fr', url: SITE },
-  publisher: { '@type': 'Organization', name: 'meilleur-erp.fr', url: SITE },
 };
 ---
 <BaseLayout
   title="Mentions légales · meilleur-erp.fr"
-  description="Mentions légales du site meilleur-erp.fr : éditeur, responsable de publication, hébergeur et conditions d'utilisation."
+  description="Mentions légales du site meilleur-erp.fr."
+  noindex
 >
-  <script type="application/ld+json" set:html={JSON.stringify(ld)} is:inline />
   <div class="article-layout" style="padding-top:48px">
-    <div class="article-content">
-      <h1 style="font-family:var(--font-grotesk);font-weight:800;font-size:clamp(30px,5vw,44px);letter-spacing:-0.02em;color:var(--ink);margin:0 0 10px">
-        Mentions légales
-      </h1>
-      <p style="font-family:var(--font-mono);font-size:12px;letter-spacing:0.06em;color:var(--ink-55);margin:0 0 28px">
-        Dernière mise à jour : <span class="num">{updated}</span>
+    <div class="article-content legal">
+      <h1>Mentions légales</h1>
+      <p class="legal__date">Mise à jour : <span class="num">{updated}</span></p>
+
+      <h2>Éditeur</h2>
+      <p>
+        {EDITEUR.nom}, entrepreneur individuel · SIREN <span class="num">{EDITEUR.siren}</span><br />
+        {EDITEUR.adresse}<br />
+        Téléphone : <button type="button" class="reveal-phone" data-c={EDITEUR.telephoneCode}>afficher</button> ·
+        <a href="mailto:contact@meilleur-erp.fr">contact@meilleur-erp.fr</a><br />
+        Directeur de la publication : {EDITEUR.nom}
       </p>
 
-      <h2>Éditeur du site</h2>
-      <p>
-        Le site <strong>meilleur-erp.fr</strong> est édité par
-        <strong>{EDITEUR.nom}</strong>, entrepreneur individuel (micro-entreprise).
-      </p>
-      <ul>
-        <li>SIREN : <span class="num">{EDITEUR.siren}</span></li>
-        <li>Adresse : {EDITEUR.adresse}</li>
-        <li>Téléphone : <button type="button" class="reveal-phone" data-c={EDITEUR.telephoneCode}>Afficher le numéro</button></li>
-        <li>E-mail : <a href="mailto:contact@meilleur-erp.fr">contact@meilleur-erp.fr</a></li>
-        <li>Directeur de la publication : <strong>{EDITEUR.nom}</strong></li>
-      </ul>
+      <h2>Hébergeur</h2>
+      <p>Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis · +1 650 319 8930</p>
 
-      <h2>Hébergement</h2>
+      <h2>Classements</h2>
       <p>
-        Le site est hébergé sur l'infrastructure de <strong>Cloudflare</strong>
-        (Europe), exploitée en France par&nbsp;:
-      </p>
-      <ul>
-        <li><strong>Cloudflare France SAS</strong></li>
-        <li>6 Place de la Madeleine, 75008 Paris, France</li>
-        <li>RCS Paris <span class="num">883 044 646</span></li>
-        <li>Site web : cloudflare.com</li>
-      </ul>
-
-      <h2>Classements et liens d'intérêts</h2>
-      <p>
-        Les classements publiés sur meilleur-erp.fr reposent sur des critères
-        éditoriaux décrits dans chaque article (couverture fonctionnelle,
-        adéquation à la taille et au secteur, modes de déploiement, conformité
-        réglementaire, écosystème d'accompagnement). L'ordre retenu reflète une
-        appréciation éditoriale et peut évoluer à chaque mise à jour.
-      </p>
-      <p>
-        L'éditeur du site entretient des liens professionnels avec l'un des
-        éditeurs de logiciels présentés dans ces classements. Cette information
-        est rappelée dans chaque classement. Le site n'affiche aucune publicité
-        et ne contient aucun lien affilié.
-      </p>
-      <p>
-        Les éditeurs de logiciels cités peuvent demander la correction d'une
-        information les concernant ou le retrait d'un visuel de leur produit en
-        écrivant à contact@meilleur-erp.fr.
-      </p>
-      <h2>Propriété intellectuelle</h2>
-      <p>
-        L'ensemble des contenus présents sur meilleur-erp.fr (textes, visuels,
-        éléments graphiques, mise en page) est protégé par le droit d'auteur.
-        Toute reproduction ou réutilisation, totale ou partielle, sans
-        autorisation préalable de l'éditeur est interdite.
-      </p>
-      <p>
-        Les noms, logos et captures d'écran des logiciels cités restent la
-        propriété de leurs éditeurs respectifs. Ils sont reproduits à des fins
-        d'information et d'identification, avec mention de leur origine.
+        L'ordre des classements est une appréciation éditoriale fondée sur les critères
+        décrits dans chaque article. L'éditeur entretient des liens professionnels avec
+        l'un des éditeurs de logiciels présentés. Le site n'affiche aucune publicité et
+        ne contient aucun lien affilié.
       </p>
 
-      <h2>Données personnelles et mesure d'audience</h2>
+      <h2>Données personnelles</h2>
       <p>
-        Le site ne dépose aucun cookie publicitaire et n'utilise aucun traceur tiers.
-        Il mesure sa fréquentation avec un outil interne, sans cookie : pour chaque page
-        consultée, il enregistre l'adresse de la page, le site de provenance (moteur de
-        recherche, assistant d'intelligence artificielle, réseau social, autre site),
-        les éventuels paramètres de campagne, le pays et le type d'appareil, ainsi que
-        les clics sur les liens menant vers d'autres sites.
-      </p>
-      <p>
-        L'adresse IP n'est pas conservée : associée au navigateur utilisé, elle sert
-        uniquement à calculer un identifiant haché, renouvelé chaque jour, qui permet de
-        compter les visiteurs uniques sans pouvoir les identifier ni les suivre d'un jour
-        à l'autre. Ces statistiques sont réservées à l'éditeur, ne sont transmises à
-        aucun tiers et sont conservées 25 mois au plus. Conformément aux recommandations
-        de la CNIL, cette mesure d'audience, strictement limitée au fonctionnement du
-        site, ne requiert pas votre consentement. Vous pouvez néanmoins vous y opposer :
+        Aucun cookie ni traceur tiers. La fréquentation est mesurée sans cookie, de façon
+        anonyme : l'adresse IP n'est pas conservée et les statistiques, réservées à
+        l'éditeur, sont gardées 25 mois au plus. Pour exercer vos droits :
+        contact@meilleur-erp.fr.
       </p>
       <p>
         <button type="button" class="optout" id="optout">Ne plus être compté dans les statistiques de ce navigateur</button>
         <span class="optout-state" id="optout-state" aria-live="polite"></span>
-      </p>
-      <p>
-        Conformément au Règlement général sur la protection des données (RGPD), vous
-        disposez d'un droit d'accès, de rectification et de suppression des données
-        vous concernant, en écrivant à l'adresse de contact ci-dessus.
-      </p>
-
-      <h2>Responsabilité</h2>
-      <p>
-        Les contenus de meilleur-erp.fr sont fournis à titre informatif. L'éditeur
-        s'efforce d'en assurer l'exactitude et la mise à jour, sans pouvoir
-        garantir qu'ils soient exempts d'erreurs ou d'omissions.
       </p>
     </div>
   </div>
 </BaseLayout>
 
 <style>
-  .optout { font: inherit; font-weight: 600; color: var(--blue-ink); background: none; border: 2px solid var(--ink); padding: 6px 12px; cursor: pointer; }
+  .legal h1 { font-family: var(--font-grotesk); font-weight: 800; font-size: clamp(28px, 4.5vw, 38px); letter-spacing: -0.02em; color: var(--ink); margin: 0 0 6px; }
+  .legal__date { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; color: var(--ink-55); margin: 0 0 24px; }
+  .optout { font: inherit; font-size: 14px; font-weight: 600; color: var(--blue-ink); background: none; border: 2px solid var(--ink); padding: 5px 10px; cursor: pointer; }
   .optout-state { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-55); }
   .reveal-phone { font: inherit; color: var(--blue-ink); background: none; border: none; padding: 0; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 </style>
