@@ -2,24 +2,24 @@
 title: "Meilleur ERP SaaS et cloud en 2026 : le classement des 8 solutions"
 seoTitle: "Meilleur ERP cloud et SaaS 2026 : classement de 8 ERP"
 excerpt: "Dans la dernière étude de Panorama Consulting, 70 % des projets ERP ont été déployés en SaaS. Mais tous les ERP « cloud » ne se valent pas : architecture, hébergement, mises à jour, réversibilité. Voici les huit meilleurs en 2026."
-description: "Meilleur ERP SaaS ou cloud en 2026 : Business Central, Divalto, NetSuite, Odoo, Cegid XRP Flex… Architecture, hébergement, prix et souveraineté."
+description: "Meilleur ERP SaaS ou cloud en 2026 : Divalto, Odoo, Sylob, Business Central, Cegid XRP Flex… Architecture, hébergement, prix et souveraineté."
 heroImage: "/images/meilleurs-erp-cloud-saas.webp"
 heroAlt: "Utilisateur d'un ERP en ligne, relié au cloud"
 readingTime: "15 min"
 publishedDate: "12 octobre 2026"
-updatedDate: "16 novembre 2026"
+updatedDate: "16 décembre 2026"
 badges:
   - { label: "Classement 2026", tone: "blue", variant: "gradient" }
   - { label: "SaaS / cloud", tone: "neutral", variant: "soft", mono: true }
 ranking:
-  - { name: "Microsoft Dynamics 365 Business Central", editor: "Microsoft", anchor: "1-microsoft-dynamics-365-business-central--le-saas-le-plus-mature-pour-les-pme" }
-  - { name: "Divalto", editor: "Divalto", anchor: "2-divalto--trois-erp-métiers-en-saas-hébergés-en-france" }
-  - { name: "Oracle NetSuite", editor: "Oracle", anchor: "3-oracle-netsuite--le-pionnier-du-100--saas" }
-  - { name: "Odoo", editor: "Odoo SA", anchor: "4-odoo--le-saas-modulaire" }
+  - { name: "Divalto", editor: "Divalto", anchor: "1-divalto--trois-erp-métiers-en-saas-hébergés-en-france" }
+  - { name: "Odoo", editor: "Odoo SA", anchor: "2-odoo--le-saas-modulaire" }
+  - { name: "Sylob", editor: "Forterro", anchor: "3-sylob--lerp-industriel-cloud-natif" }
+  - { name: "Microsoft Dynamics 365 Business Central", editor: "Microsoft", anchor: "4-microsoft-dynamics-365-business-central--le-saas-le-plus-mature-pour-les-pme" }
   - { name: "Cegid XRP Flex", editor: "Cegid", anchor: "5-cegid-xrp-flex--le-cloud-français-pa-incluse" }
   - { name: "SAP Cloud ERP (S/4HANA Cloud Public Edition)", editor: "SAP", anchor: "6-sap-cloud-erp--le-cloud-public-de-sap" }
-  - { name: "Sylob", editor: "Forterro", anchor: "7-sylob--lerp-industriel-cloud-natif" }
-  - { name: "Archipelia", editor: "Archipelia", anchor: "8-archipelia--le-saas-édité-intégré-et-hébergé-en-france" }
+  - { name: "Archipelia", editor: "Archipelia", anchor: "7-archipelia--le-saas-édité-intégré-et-hébergé-en-france" }
+  - { name: "Oracle NetSuite", editor: "Oracle", anchor: "8-oracle-netsuite--le-pionnier-du-100--saas" }
 faq:
   - q: "Quelle différence entre ERP SaaS et ERP cloud ?"
     a: "Le terme « cloud » désigne simplement un ERP hébergé à distance et accessible par Internet. Le SaaS (Software as a Service) va plus loin : l'éditeur fournit le logiciel comme un service, sur une infrastructure qu'il gère, avec un abonnement et des mises à jour automatiques. Un ERP installé chez un hébergeur, mais que vous gérez comme un logiciel classique, est « dans le cloud » sans être un vrai SaaS."
@@ -40,16 +40,17 @@ import ProsCons from '../../components/ProsCons.astro';
 import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, vérifié le 12 octobre 2026" ranking={[
-  { name: "Microsoft Dynamics 365 Business Central", text: "Le SaaS le plus abouti pour une PME généraliste." },
   { name: "Divalto", text: "Le meilleur SaaS pour une entreprise qui veut un ERP métier complet, hébergé en France, avec un prix connu d'avance." },
-  { name: "Oracle NetSuite", text: "Le meilleur SaaS pour un groupe international." },
   { name: "Odoo", text: "Le SaaS le plus accessible pour démarrer, avec une vraie marge de croissance." },
+  { name: "Sylob", text: "Le meilleur SaaS pour une usine pure." },
+  { name: "Microsoft Dynamics 365 Business Central", text: "Le SaaS le plus abouti pour une PME généraliste." },
   { name: "Cegid XRP Flex", text: "Un cloud solide pour une PME qui veut régler la conformité avec un seul fournisseur." },
   { name: "SAP Cloud ERP (S/4HANA Cloud Public Edition)", text: "Le bon choix pour une organisation prête à adopter les meilleures pratiques SAP plutôt qu'à adapter l'outil." },
-  { name: "Sylob", text: "Le meilleur SaaS pour une usine pure." },
   { name: "Archipelia", text: "Une option cohérente pour qui fait de la souveraineté de l'hébergement une priorité." },
+  { name: "Oracle NetSuite", text: "Le meilleur SaaS pour un groupe international." },
 ]} note="Hébergement en France ne veut pas dire souveraineté totale : regardez qui exploite l'infrastructure." />
 
 Le basculement a eu lieu. Dans son rapport 2026, le cabinet Panorama Consulting relève que 70,4 % des projets ERP étudiés ont été déployés en SaaS, contre moins de 30 % en hébergement géré. L'échantillon est international et plutôt composé d'entreprises de taille moyenne à grande, mais la tendance se retrouve chez les éditeurs français : chez Divalto, par exemple, 90 à 100 % des nouvelles affaires se signent désormais en SaaS, selon les chiffres relayés par la presse spécialisée en 2026.
@@ -59,14 +60,14 @@ Les raisons sont connues. Pas de serveur à acheter ni à maintenir, des mises �
 ## Les 8 meilleurs ERP SaaS et cloud en 2026
 
 <RankingList title="Notre classement SaaS 2026" items={[
-  { name: "Microsoft Dynamics 365 Business Central", anchor: "1-microsoft-dynamics-365-business-central--le-saas-le-plus-mature-pour-les-pme", note: "Le SaaS le plus mature pour les PME, au prix public." },
-  { name: "Divalto", anchor: "2-divalto--trois-erp-métiers-en-saas-hébergés-en-france", note: "Trois ERP métiers en SaaS, hébergés en France." },
-  { name: "Oracle NetSuite", anchor: "3-oracle-netsuite--le-pionnier-du-100--saas", note: "Le pionnier du 100 % SaaS pour les groupes en croissance." },
-  { name: "Odoo", anchor: "4-odoo--le-saas-modulaire", note: "Le SaaS modulaire, du gratuit au sur-mesure." },
+  { name: "Divalto", anchor: "1-divalto--trois-erp-métiers-en-saas-hébergés-en-france", note: "Trois ERP métiers en SaaS, hébergés en France." },
+  { name: "Odoo", anchor: "2-odoo--le-saas-modulaire", note: "Le SaaS modulaire, du gratuit au sur-mesure." },
+  { name: "Sylob", anchor: "3-sylob--lerp-industriel-cloud-natif", note: "L'ERP industriel cloud-natif." },
+  { name: "Microsoft Dynamics 365 Business Central", anchor: "4-microsoft-dynamics-365-business-central--le-saas-le-plus-mature-pour-les-pme", note: "Le SaaS le plus mature pour les PME, au prix public." },
   { name: "Cegid XRP Flex", anchor: "5-cegid-xrp-flex--le-cloud-français-pa-incluse", note: "Un cloud français avec plateforme agréée incluse." },
   { name: "SAP Cloud ERP (S/4HANA Cloud Public Edition)", anchor: "6-sap-cloud-erp--le-cloud-public-de-sap", note: "Le cloud public de SAP, pour une organisation standardisée." },
-  { name: "Sylob", anchor: "7-sylob--lerp-industriel-cloud-natif", note: "L'ERP industriel cloud-natif." },
-  { name: "Archipelia", anchor: "8-archipelia--le-saas-édité-intégré-et-hébergé-en-france", note: "Un SaaS français édité, intégré et hébergé par la même entreprise." },
+  { name: "Archipelia", anchor: "7-archipelia--le-saas-édité-intégré-et-hébergé-en-france", note: "Un SaaS français édité, intégré et hébergé par la même entreprise." },
+  { name: "Oracle NetSuite", anchor: "8-oracle-netsuite--le-pionnier-du-100--saas", note: "Le pionnier du 100 % SaaS pour les groupes en croissance." },
 ]} />
 
 ## Quatre questions pour juger un ERP SaaS
@@ -81,11 +82,67 @@ Toutes les solutions de ce classement sont accessibles en ligne. Ce qui les dist
 
 **Comment récupère-t-on ses données ?** La réversibilité doit être écrite dans le contrat : format d'export, délai, coût. Un ERP SaaS dont on ne peut pas sortir proprement est un piège.
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure la qualité de l'offre SaaS, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-cloud-saas" />
+
 ## Les 8 ERP SaaS en détail
 
-### 1. Microsoft Dynamics 365 Business Central : le SaaS le plus mature pour les PME
+### 1. Divalto : trois ERP métiers en SaaS, hébergés en France
 
-<RankCard rank={1} highlight name="Microsoft Dynamics 365 Business Central" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365 Business Central" badge="Notre choix SaaS" bestFor="Les PME qui veulent un SaaS éprouvé, un prix public et l'environnement Microsoft." specs={[
+<RankCard rank={1} highlight name="Divalto" badge="Notre choix SaaS" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto en SaaS" bestFor="Les PME et ETI du négoce, de l'industrie et du service terrain qui veulent un SaaS métier hébergé en France." specs={[
+  { label: "Architecture", value: "SaaS multi-tenant (Divalto one)" },
+  { label: "Hébergement", value: "Microsoft Azure, données en France" },
+  { label: "Prix public", value: "Dès 70 €/utilisateur/mois" },
+  { label: "Sécurité", value: "ISO 27001 (mars 2026)" },
+]} />
+
+Divalto se présente comme un « pionnier du SaaS depuis 2010 », et son offre actuelle le confirme. Ses trois ERP métiers (Business pour le négoce, Industry pour la production, Field Service pour la maintenance) reposent sur Divalto one, une plateforme cloud commune construite en architecture multi-tenant. On y trouve ce qu'on attend d'un SaaS sérieux : environnements séparés de développement, de test et de production, plan de reprise d'activité, double authentification, chiffrement des données en transit et au repos, et une nouvelle version majeure chaque année.
+
+Côté hébergement, les solutions tournent sur Microsoft Azure, avec une redondance sur plusieurs datacenters en France, et les données des clients européens restent stockées en France. L'éditeur a obtenu la certification ISO 27001 en mars 2026. La personnalisation passe par le low-code de la plateforme et par Flexio, un outil no-code racheté en 2024 qui permet de créer des applications métiers. Et pour les clients historiques de Divalto infinity installés sur site, une offre hybride lancée en 2026 accompagne la migration vers le SaaS.
+
+Sa note globale, 5,00 sur 5, la plus haute de ce classement, tient à la réunion de tous nos critères : un SaaS multi-tenant aux données hébergées en France et certifié ISO 27001, un ERP complet décliné par métier, un prix public et une plateforme agréée intégrée. Business Central garde une base installée nettement plus importante, mais Divalto le devance sur la couverture métier native, comme dans [notre classement général](/meilleurs-erp/). Notez enfin qu'Azure étant exploité par Microsoft, la question du Cloud Act se pose dans les mêmes termes que pour Business Central.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Des ERP métiers complets en SaaS, sans compromis fonctionnel", "Un hébergement en France et une certification ISO 27001", "Des prix publics par utilisateur", "Low-code et no-code pour étendre l'outil" ]} cons={[ "Hébergeur américain (Azure) : même question de Cloud Act que pour Microsoft", "Un projet d'intégration à prévoir avec un partenaire" ]} />
+
+**Notre verdict.** Le meilleur SaaS pour une entreprise qui veut un ERP métier complet, hébergé en France, avec un prix connu d'avance.
+
+### 2. Odoo : le SaaS modulaire
+
+<RankCard rank={2} name="Odoo" editor="Odoo SA" origin="Belgique" image="/images/erp/odoo.webp" credit="© Odoo" imageAlt="Interface d'Odoo" bestFor="Les entreprises qui veulent démarrer petit en SaaS et ajouter des applications au fil du temps." specs={[
+  { label: "Architecture", value: "Odoo Online (SaaS), Odoo.sh (PaaS)" },
+  { label: "Alternative", value: "Sur site possible (plan Personnalisé)" },
+  { label: "Prix public", value: "1 app gratuite, puis par utilisateur" },
+  { label: "Facture électronique", value: "Odoo est plateforme agréée" },
+]} />
+
+Odoo propose trois façons de s'héberger : Odoo Online, le SaaS de l'éditeur, Odoo.sh, une plateforme pour les projets personnalisés, ou vos propres serveurs. Le plan Standard est limité à Odoo Online, le plan Personnalisé ouvre les deux autres options ainsi que le studio et l'API externe. Pour une petite structure, le SaaS d'Odoo est l'un des moyens les plus simples de démarrer, d'autant que l'éditeur est plateforme agréée.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Trois modes d'hébergement au choix", "Un point d'entrée gratuit" ]} cons={[ "Personnalisation avancée réservée au plan supérieur", "Projets complexes dépendants de l'intégrateur" ]} />
+
+**Notre verdict.** Le SaaS le plus accessible pour démarrer, avec une vraie marge de croissance.
+
+### 3. Sylob : l'ERP industriel cloud-natif
+
+<RankCard rank={3} name="Sylob" editor="Forterro" origin="France" image="/images/erp/sylob.webp" credit="© Sylob" imageAlt="Interface de l'ERP Sylob" bestFor="Les PME industrielles qui veulent un ERP de production en SaaS." specs={[
+  { label: "Architecture", value: "Multi-tenant (Essentiel, Avancé), dédié (Expert)" },
+  { label: "Hébergement", value: "AWS" },
+  { label: "Prix public", value: "80 € et 125 € HT/utilisateur/mois" },
+  { label: "Facture électronique", value: "PA partenaire" },
+]} />
+
+Sylob se décrit comme « cloud-natif ». Ses offres Essentiel et Avancé sont multi-tenant, l'offre Expert (pour les ETI) est en instance dédiée, le tout hébergé chez AWS. Pour un industriel qui veut une GPAO complète sans gérer de serveur, c'est l'une des propositions les plus claires du marché, prix publics à l'appui.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un ERP industriel pensé pour le cloud", "Des prix publics" ]} cons={[ "Hébergeur américain (AWS)", "Réservé à l'industrie" ]} />
+
+**Notre verdict.** Le meilleur SaaS pour une usine pure.
+
+### 4. Microsoft Dynamics 365 Business Central : le SaaS le plus mature pour les PME
+
+<RankCard rank={4} name="Microsoft Dynamics 365 Business Central" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365 Business Central" bestFor="Les PME qui veulent un SaaS éprouvé, un prix public et l'environnement Microsoft." specs={[
   { label: "Architecture", value: "SaaS (version sur site disponible)" },
   { label: "Clients", value: "55 000 entreprises" },
   { label: "Prix public", value: "69,30 € HT/utilisateur/mois" },
@@ -99,55 +156,6 @@ Ses limites : une profondeur métier qui repose souvent sur les extensions de pa
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un SaaS mature, adopté par 55 000 entreprises", "Un prix public par utilisateur", "La possibilité de basculer sur site si nécessaire" ]} cons={[ "Une couverture métier pointue qui passe par des extensions", "Éditeur américain, soumis au Cloud Act" ]} />
 
 **Notre verdict.** Le SaaS le plus abouti pour une PME généraliste. Il prend la tête de ce classement grâce à sa maturité et à sa transparence tarifaire.
-
-### 2. Divalto : trois ERP métiers en SaaS, hébergés en France
-
-<RankCard rank={2} name="Divalto" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto en SaaS" bestFor="Les PME et ETI du négoce, de l'industrie et du service terrain qui veulent un SaaS métier hébergé en France." specs={[
-  { label: "Architecture", value: "SaaS multi-tenant (Divalto one)" },
-  { label: "Hébergement", value: "Microsoft Azure, données en France" },
-  { label: "Prix public", value: "Dès 70 €/utilisateur/mois" },
-  { label: "Sécurité", value: "ISO 27001 (mars 2026)" },
-]} />
-
-Divalto se présente comme un « pionnier du SaaS depuis 2010 », et son offre actuelle le confirme. Ses trois ERP métiers (Business pour le négoce, Industry pour la production, Field Service pour la maintenance) reposent sur Divalto one, une plateforme cloud commune construite en architecture multi-tenant. On y trouve ce qu'on attend d'un SaaS sérieux : environnements séparés de développement, de test et de production, plan de reprise d'activité, double authentification, chiffrement des données en transit et au repos, et une nouvelle version majeure chaque année.
-
-Côté hébergement, les solutions tournent sur Microsoft Azure, avec une redondance sur plusieurs datacenters en France, et les données des clients européens restent stockées en France. L'éditeur a obtenu la certification ISO 27001 en mars 2026. La personnalisation passe par le low-code de la plateforme et par Flexio, un outil no-code racheté en 2024 qui permet de créer des applications métiers. Et pour les clients historiques de Divalto infinity installés sur site, une offre hybride lancée en 2026 accompagne la migration vers le SaaS.
-
-Pourquoi deuxième et pas premier ? Parce que Business Central a une base installée nettement plus importante. En revanche, sur la couverture métier native, Divalto le devance nettement : c'est d'ailleurs pour cette raison qu'il le dépasse dans [notre classement général](/meilleurs-erp/). Notez enfin qu'Azure étant exploité par Microsoft, la question du Cloud Act se pose dans les mêmes termes que pour Business Central.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Des ERP métiers complets en SaaS, sans compromis fonctionnel", "Un hébergement en France et une certification ISO 27001", "Des prix publics par utilisateur", "Low-code et no-code pour étendre l'outil" ]} cons={[ "Hébergeur américain (Azure) : même question de Cloud Act que pour Microsoft", "Un projet d'intégration à prévoir avec un partenaire" ]} />
-
-**Notre verdict.** Le meilleur SaaS pour une entreprise qui veut un ERP métier complet, hébergé en France, avec un prix connu d'avance.
-
-### 3. Oracle NetSuite : le pionnier du 100 % SaaS
-
-<RankCard rank={3} name="Oracle NetSuite" editor="Oracle" origin="États-Unis" image="/images/erp/netsuite.webp" credit="© Oracle NetSuite" imageAlt="Interface d'Oracle NetSuite" bestFor="Les entreprises en forte croissance et les groupes internationaux." specs={[
-  { label: "Architecture", value: "SaaS uniquement" },
-  { label: "Clients", value: "Plus de 44 000 organisations" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "PA externe à connecter" },
-]} />
-
-NetSuite est né dans le cloud et n'en est jamais sorti : il n'existe aucune version sur site. Plus de 44 000 organisations l'utilisent dans plus de 200 pays, avec une plateforme unique pour la finance, la supply chain, le CRM et le e-commerce. Son point fort est la consolidation financière multi-entités, précieuse pour les groupes qui ouvrent des filiales à l'étranger. En France, il faut connecter une plateforme agréée externe pour la facturation électronique, et le prix n'est pas public.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un SaaS natif, sans héritage sur site", "Très fort en consolidation multi-entités" ]} cons={[ "Prix sur devis", "PA externe à connecter", "Éditeur américain" ]} />
-
-**Notre verdict.** Le meilleur SaaS pour un groupe international. Moins pertinent pour une PME française ancrée dans l'industrie ou le négoce.
-
-### 4. Odoo : le SaaS modulaire
-
-<RankCard rank={4} name="Odoo" editor="Odoo SA" origin="Belgique" image="/images/erp/odoo.webp" credit="© Odoo" imageAlt="Interface d'Odoo" bestFor="Les entreprises qui veulent démarrer petit en SaaS et ajouter des applications au fil du temps." specs={[
-  { label: "Architecture", value: "Odoo Online (SaaS), Odoo.sh (PaaS)" },
-  { label: "Alternative", value: "Sur site possible (plan Personnalisé)" },
-  { label: "Prix public", value: "1 app gratuite, puis par utilisateur" },
-  { label: "Facture électronique", value: "Odoo est plateforme agréée" },
-]} />
-
-Odoo propose trois façons de s'héberger : Odoo Online, le SaaS de l'éditeur, Odoo.sh, une plateforme pour les projets personnalisés, ou vos propres serveurs. Le plan Standard est limité à Odoo Online, le plan Personnalisé ouvre les deux autres options ainsi que le studio et l'API externe. Pour une petite structure, le SaaS d'Odoo est l'un des moyens les plus simples de démarrer, d'autant que l'éditeur est plateforme agréée.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Trois modes d'hébergement au choix", "Un point d'entrée gratuit" ]} cons={[ "Personnalisation avancée réservée au plan supérieur", "Projets complexes dépendants de l'intégrateur" ]} />
-
-**Notre verdict.** Le SaaS le plus accessible pour démarrer, avec une vraie marge de croissance.
 
 ### 5. Cegid XRP Flex : le cloud français, PA incluse
 
@@ -179,24 +187,9 @@ SAP commercialise désormais son ERP S/4HANA en cloud public sous le nom SAP Clo
 
 **Notre verdict.** Le bon choix pour une organisation prête à adopter les meilleures pratiques SAP plutôt qu'à adapter l'outil.
 
-### 7. Sylob : l'ERP industriel cloud-natif
+### 7. Archipelia : le SaaS édité, intégré et hébergé en France
 
-<RankCard rank={7} name="Sylob" editor="Forterro" origin="France" image="/images/erp/sylob.webp" credit="© Sylob" imageAlt="Interface de l'ERP Sylob" bestFor="Les PME industrielles qui veulent un ERP de production en SaaS." specs={[
-  { label: "Architecture", value: "Multi-tenant (Essentiel, Avancé), dédié (Expert)" },
-  { label: "Hébergement", value: "AWS" },
-  { label: "Prix public", value: "80 € et 125 € HT/utilisateur/mois" },
-  { label: "Facture électronique", value: "PA partenaire" },
-]} />
-
-Sylob se décrit comme « cloud-natif ». Ses offres Essentiel et Avancé sont multi-tenant, l'offre Expert (pour les ETI) est en instance dédiée, le tout hébergé chez AWS. Pour un industriel qui veut une GPAO complète sans gérer de serveur, c'est l'une des propositions les plus claires du marché, prix publics à l'appui.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un ERP industriel pensé pour le cloud", "Des prix publics" ]} cons={[ "Hébergeur américain (AWS)", "Réservé à l'industrie" ]} />
-
-**Notre verdict.** Le meilleur SaaS pour une usine pure.
-
-### 8. Archipelia : le SaaS édité, intégré et hébergé en France
-
-<RankCard rank={8} name="Archipelia" editor="Archipelia" origin="France (Villeneuve-d'Ascq)" image="/images/erp/archipelia.webp" credit="© Archipelia" imageAlt="Interface de l'ERP Archipelia" bestFor="Les PME qui veulent un seul responsable, de l'éditeur à l'hébergement." specs={[
+<RankCard rank={7} name="Archipelia" editor="Archipelia" origin="France (Villeneuve-d'Ascq)" image="/images/erp/archipelia.webp" credit="© Archipelia" imageAlt="Interface de l'ERP Archipelia" bestFor="Les PME qui veulent un seul responsable, de l'éditeur à l'hébergement." specs={[
   { label: "Architecture", value: "SaaS multi-tenant, version unique" },
   { label: "Hébergement", value: "Infrastructure propre en France" },
   { label: "Prix public", value: "Sur devis" },
@@ -209,17 +202,32 @@ Archipelia pousse la logique SaaS jusqu'au bout : une seule version pour tous le
 
 **Notre verdict.** Une option cohérente pour qui fait de la souveraineté de l'hébergement une priorité.
 
+### 8. Oracle NetSuite : le pionnier du 100 % SaaS
+
+<RankCard rank={8} name="Oracle NetSuite" editor="Oracle" origin="États-Unis" image="/images/erp/netsuite.webp" credit="© Oracle NetSuite" imageAlt="Interface d'Oracle NetSuite" bestFor="Les entreprises en forte croissance et les groupes internationaux." specs={[
+  { label: "Architecture", value: "SaaS uniquement" },
+  { label: "Clients", value: "Plus de 44 000 organisations" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "PA externe à connecter" },
+]} />
+
+NetSuite est né dans le cloud et n'en est jamais sorti : il n'existe aucune version sur site. Plus de 44 000 organisations l'utilisent dans plus de 200 pays, avec une plateforme unique pour la finance, la supply chain, le CRM et le e-commerce. Son point fort est la consolidation financière multi-entités, précieuse pour les groupes qui ouvrent des filiales à l'étranger. En France, il faut connecter une plateforme agréée externe pour la facturation électronique, et le prix n'est pas public.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un SaaS natif, sans héritage sur site", "Très fort en consolidation multi-entités" ]} cons={[ "Prix sur devis", "PA externe à connecter", "Éditeur américain" ]} />
+
+**Notre verdict.** Le meilleur SaaS pour un groupe international. Moins pertinent pour une PME française ancrée dans l'industrie ou le négoce.
+
 ## Le comparatif des ERP SaaS
 
 <DataTable sites caption="ERP SaaS et cloud : comparatif (informations vérifiées le 12 octobre 2026)" columns={["ERP", "Architecture", "Hébergement", "Version sur site", "Prix public"]} rows={[
-  { 0: "Business Central", 1: "SaaS", 2: "Microsoft (Azure)", 3: "Oui", 4: "69,30 € HT/util./mois", _best: true },
-  ["Divalto", "SaaS multi-tenant", "Azure, données en France", "Oui (licence, offre hybride)", "Dès 70 €/util./mois"],
-  ["NetSuite", "SaaS", "Oracle", "Non", "Sur devis"],
+  { 0: "Divalto", 1: "SaaS multi-tenant", 2: "Azure, données en France", 3: "Oui (licence, offre hybride)", 4: "Dès 70 €/util./mois", _best: true },
   ["Odoo", "SaaS, PaaS", "Odoo ou vos serveurs", "Oui (plan Personnalisé)", "Par utilisateur"],
+  ["Sylob", "Multi-tenant ou dédié", "AWS", "Non", "80 à 125 € HT/util./mois"],
+  ["Business Central", "SaaS", "Microsoft (Azure)", "Oui", "69,30 € HT/util./mois"],
   ["Cegid XRP Flex", "Cloud", "Azure France selon la presse (2019)", "Non", "Sur devis"],
   ["SAP Cloud ERP", "SaaS public", "SAP", "Version privée distincte", "Sur devis (FR)"],
-  ["Sylob", "Multi-tenant ou dédié", "AWS", "Non", "80 à 125 € HT/util./mois"],
   ["Archipelia", "SaaS multi-tenant", "Infrastructure propre, France", "Non", "Sur devis"],
+  ["NetSuite", "SaaS", "Oracle", "Non", "Sur devis"],
 ]} />
 
 ## Souveraineté : ce que « hébergé en France » veut dire

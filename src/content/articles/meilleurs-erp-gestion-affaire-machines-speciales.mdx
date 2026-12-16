@@ -2,10 +2,11 @@
 title: "Meilleur ERP de gestion à l'affaire en 2026 : machines spéciales et bureaux d'études"
 seoTitle: "Meilleur ERP gestion à l'affaire 2026 : classement de 8 ERP"
 excerpt: "Chiffrer une machine qui n'existe pas encore, tenir un budget sur dix-huit mois, facturer à l'avancement, acheter des composants pour une affaire précise : la gestion à l'affaire est un métier à part. Voici les huit ERP qui le pratiquent vraiment, côté usine comme côté bureau d'études."
-description: "Meilleur ERP de gestion à l'affaire 2026 : Divalto Industry, Sylob, Proginov, TopSolid'Erp, Abas, Akuiteo, Everwin, Fitnet. Classement, prix, critères."
+description: "Meilleur ERP de gestion à l'affaire 2026 : Divalto Industry, Sylob, Proginov, Fitnet, TopSolid'Erp, Akuiteo, Abas, Everwin. Classement, prix, critères."
 heroImage: "/images/meilleurs-erp-gestion-affaire-machines-speciales.webp"
 heroAlt: "Chef de projet et monteur devant une machine spéciale en cours d'assemblage, planning d'affaire à l'écran"
 readingTime: "18 min"
+updatedDate: "16 décembre 2026"
 publishedDate: "16 novembre 2026"
 badges:
   - { label: "Classement 2026", tone: "blue", variant: "gradient" }
@@ -14,11 +15,11 @@ ranking:
   - { name: "Divalto Industry", editor: "Divalto", anchor: "1-divalto-industry--le-premier-choix-pour-lindustrie-à-laffaire" }
   - { name: "Sylob ERP", editor: "Forterro", anchor: "2-sylob-erp--le-spécialiste-de-la-machine-spéciale" }
   - { name: "Proginov ERP", editor: "Proginov", anchor: "3-proginov-erp--la-production-à-laffaire-en-cloud-souverain" }
-  - { name: "TopSolid'Erp", editor: "TopSolid", anchor: "4-topsoliderp--lerp-qui-part-de-la-cfao" }
-  - { name: "Abas ERP", editor: "Forterro", anchor: "5-abas-erp--la-machinerie-industrielle-jusquà-leti-internationale" }
+  - { name: "Fitnet", editor: "Fitnet", anchor: "4-fitnet--lerp-saas-des-sociétés-de-services-dès-10-euros-par-collaborateur" }
+  - { name: "TopSolid'Erp", editor: "TopSolid", anchor: "5-topsoliderp--lerp-qui-part-de-la-cfao" }
   - { name: "Akuiteo", editor: "Akuiteo", anchor: "6-akuiteo--la-gestion-par-affaires-des-sociétés-de-service" }
-  - { name: "Everwin", editor: "Everwin", anchor: "7-everwin--trente-ans-de-gestion-daffaires-pour-les-sociétés-de-services" }
-  - { name: "Fitnet", editor: "Fitnet", anchor: "8-fitnet--lerp-saas-des-sociétés-de-services-dès-10-euros-par-collaborateur" }
+  - { name: "Abas ERP", editor: "Forterro", anchor: "7-abas-erp--la-machinerie-industrielle-jusquà-leti-internationale" }
+  - { name: "Everwin", editor: "Everwin", anchor: "8-everwin--trente-ans-de-gestion-daffaires-pour-les-sociétés-de-services" }
 faq:
   - q: "Quel est le meilleur ERP pour la gestion à l'affaire ?"
     a: "Pour une entreprise qui conçoit et fabrique à l'affaire (machines spéciales, prototypes, équipements sur mesure), Divalto Industry est notre premier choix : chiffrage par scénarios, nomenclatures évolutives, structure WBS, budgets vendu, prévu, réalisé et engagé, facturation à l'avancement et calcul des besoins à l'affaire, avec un prix public dès 80 € par utilisateur et par mois et un SaaS hébergé en France. Sylob ERP est son concurrent le plus direct sur la machine spéciale. Pour une société d'ingénierie qui ne fabrique rien, regardez plutôt Akuiteo ou Fitnet."
@@ -40,16 +41,17 @@ import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import FeatureColumns from '../../components/FeatureColumns.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, vérifié le 16 novembre 2026" ranking={[
   { name: "Divalto Industry", text: "Le meilleur ERP pour une entreprise qui conçoit et fabrique à l'affaire, et une option sérieuse pour le bureau d'études d'un industriel." },
   { name: "Sylob ERP", text: "Le concurrent le plus direct du numéro un sur la machine spéciale." },
   { name: "Proginov ERP", text: "Un choix solide pour une PME qui veut un interlocuteur unique, de l'édition à l'hébergement, surtout si elle confie aussi sa paie ou son négoce au même éditeur." },
-  { name: "TopSolid'Erp", text: "Le bon réflexe pour un atelier déjà sous TopSolid ; les autres compareront d'abord avec les trois premiers." },
-  { name: "Abas ERP", text: "À retenir pour un fabricant de machines qui a des filiales à l'étranger." },
-  { name: "Akuiteo", text: "La référence française pour une société d'ingénierie de taille moyenne qui pilote ses affaires au temps passé." },
-  { name: "Everwin", text: "Un acteur à inviter dans une consultation de société de services, à condition de faire confirmer par l'éditeur ce que nous n'avons pas pu lire." },
   { name: "Fitnet", text: "Le meilleur rapport simplicité-prix pour un petit bureau d'études ou un cabinet de conseil ; pas un ERP industriel." },
+  { name: "TopSolid'Erp", text: "Le bon réflexe pour un atelier déjà sous TopSolid ; les autres compareront d'abord avec les ERP mieux notés de ce classement." },
+  { name: "Akuiteo", text: "La référence française pour une société d'ingénierie de taille moyenne qui pilote ses affaires au temps passé." },
+  { name: "Abas ERP", text: "À retenir pour un fabricant de machines qui a des filiales à l'étranger." },
+  { name: "Everwin", text: "Un acteur à inviter dans une consultation de société de services, à condition de faire confirmer par l'éditeur ce que nous n'avons pas pu lire." },
 ]} note="Depuis le 1er septembre 2026, vérifiez que l'ERP retenu est relié à une plateforme agréée pour la facture électronique." />
 
 Une machine spéciale, une ligne de conditionnement, un banc d'essai ou une étude d'ingénierie ont un point commun : on les vend avant de savoir exactement ce qu'ils coûteront. Le devis précède l'étude détaillée, la nomenclature bouge pendant la fabrication, le client demande une modification à mi-parcours et la facture tombe par jalons plutôt qu'à la livraison. C'est la gestion à l'affaire, que les industriels appellent aussi ETO (engineer-to-order), et elle met en difficulté les ERP conçus pour la série.
@@ -64,11 +66,11 @@ Ce classement réunit huit solutions, mais pas une seule famille. Les cinq premi
   { name: "Divalto Industry", anchor: "1-divalto-industry--le-premier-choix-pour-lindustrie-à-laffaire", note: "Le premier choix pour l'industrie à l'affaire : du chiffrage au SAV, avec un prix public." },
   { name: "Sylob ERP", anchor: "2-sylob-erp--le-spécialiste-de-la-machine-spéciale", note: "Le spécialiste de la machine spéciale, bilan projeté et planning d'affaires compris." },
   { name: "Proginov ERP", anchor: "3-proginov-erp--la-production-à-laffaire-en-cloud-souverain", note: "La production à l'affaire hébergée dans les datacenters de l'éditeur, à Nantes." },
-  { name: "TopSolid'Erp", anchor: "4-topsoliderp--lerp-qui-part-de-la-cfao", note: "L'ERP qui prolonge la chaîne CAO, FAO et PDM de TopSolid jusqu'à l'atelier." },
-  { name: "Abas ERP", anchor: "5-abas-erp--la-machinerie-industrielle-jusquà-leti-internationale", note: "La machinerie industrielle, de la PME à l'ETI déployée dans plusieurs pays." },
+  { name: "Fitnet", anchor: "4-fitnet--lerp-saas-des-sociétés-de-services-dès-10-euros-par-collaborateur", note: "L'ERP 100 % SaaS des bureaux d'études et cabinets, au prix affiché." },
+  { name: "TopSolid'Erp", anchor: "5-topsoliderp--lerp-qui-part-de-la-cfao", note: "L'ERP qui prolonge la chaîne CAO, FAO et PDM de TopSolid jusqu'à l'atelier." },
   { name: "Akuiteo", anchor: "6-akuiteo--la-gestion-par-affaires-des-sociétés-de-service", note: "La gestion par affaires des sociétés d'ingénierie, ESN et cabinets de conseil." },
-  { name: "Everwin", anchor: "7-everwin--trente-ans-de-gestion-daffaires-pour-les-sociétés-de-services", note: "Trente ans de gestion d'affaires pour les sociétés de services, à vérifier directement auprès de l'éditeur." },
-  { name: "Fitnet", anchor: "8-fitnet--lerp-saas-des-sociétés-de-services-dès-10-euros-par-collaborateur", note: "L'ERP 100 % SaaS des bureaux d'études et cabinets, au prix affiché." },
+  { name: "Abas ERP", anchor: "7-abas-erp--la-machinerie-industrielle-jusquà-leti-internationale", note: "La machinerie industrielle, de la PME à l'ETI déployée dans plusieurs pays." },
+  { name: "Everwin", anchor: "8-everwin--trente-ans-de-gestion-daffaires-pour-les-sociétés-de-services", note: "Trente ans de gestion d'affaires pour les sociétés de services, à vérifier directement auprès de l'éditeur." },
 ]} />
 
 ## Ce qu'un ERP de gestion à l'affaire doit savoir faire
@@ -84,11 +86,18 @@ Nous avons lu chaque solution avec la même grille, celle des fonctions qu'une a
   { title: "Temps passés et ressources", text: "Les heures des ingénieurs, des monteurs et des techniciens alimentent le budget au fil de l'eau. Il faut une saisie simple, si possible mobile, et un planning de charge pour affecter les bonnes personnes." },
 ]} />
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure l'adéquation au métier, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-gestion-affaire-machines-speciales" />
+
 ## Les 8 ERP en détail
 
 ### 1. Divalto Industry : le premier choix pour l'industrie à l'affaire
 
-<RankCard rank={1} highlight name="Divalto Industry" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Plan de charge d'un centre de production dans Divalto Industry" badge="Notre choix affaire" bestFor="Les PME et ETI qui conçoivent et fabriquent des machines spéciales, des prototypes ou des équipements sur mesure, et les bureaux d'études intégrés à un industriel." specs={[
+<RankCard rank={1} highlight name="Divalto Industry" badge="Notre choix affaire" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Plan de charge d'un centre de production dans Divalto Industry" bestFor="Les PME et ETI qui conçoivent et fabriquent des machines spéciales, des prototypes ou des équipements sur mesure, et les bureaux d'études intégrés à un industriel." specs={[
   { label: "Modes de production", value: "À l'affaire, à la commande, sur stock" },
   { label: "Déploiement", value: "SaaS (France) ou sur site" },
   { label: "Prix public", value: "Dès 80 €/utilisateur/mois" },
@@ -120,7 +129,7 @@ Sylob, éditeur albigeois du groupe Forterro, revendique plus de 20 000 utilisat
 
 Le module de gestion à l'affaire propose un bilan et un suivi des marges par affaire sur une structure WBS, des affaires de SAV qui viennent impacter le bilan de l'affaire d'origine, le suivi des dépenses par nature (matières, sous-traitance, production, frais) et une projection de la marge en fin de projet. Le planning d'affaires est collaboratif et met en évidence les activités critiques ; la gestion financière permet de reconnaître du chiffre d'affaires avant la livraison et d'émettre des factures par avancement. Les gammes et nomenclatures se créent de façon itérative, au rythme du bureau d'études, ou s'importent depuis la CAO, le PLM ou le PDM, et les achats à cycle long se lancent par anticipation. Néolithe (en mode cloud), Technoplus Industries (affaire et commande) et le groupe Reorev (bureau d'études et fabrication unitaire) témoignent sur ces pages.
 
-Les tarifs sont publics, indicatifs pour 2026 : 80 € HT par utilisateur et par mois en Essentiel, 125 € HT en Avancé, tous deux en architecture multi-tenant, l'offre Expert en environnement dédié étant sur devis. L'hébergement se fait sur AWS. Pourquoi deuxième ? Parce que Divalto va un cran plus loin sur le chiffrage par scénarios, la facturation sur points de situation et le calcul des besoins à l'affaire, avec un SaaS hébergé en France et une plateforme agréée intégrée. Pour la facture électronique, Sylob indique s'appuyer sur une plateforme partenaire, sans la nommer sur sa page.
+Les tarifs sont publics, indicatifs pour 2026 : 80 € HT par utilisateur et par mois en Essentiel, 125 € HT en Avancé, tous deux en architecture multi-tenant, l'offre Expert en environnement dédié étant sur devis. L'hébergement se fait sur AWS. Sa note globale, 4,45 sur 5, s'explique ainsi : Divalto va un cran plus loin sur le chiffrage par scénarios, la facturation sur points de situation et le calcul des besoins à l'affaire, avec un SaaS hébergé en France et une plateforme agréée intégrée. Pour la facture électronique, Sylob indique s'appuyer sur une plateforme partenaire, sans la nommer sur sa page.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une gestion à l'affaire complète : WBS, bilan projeté, affaires de SAV rattachées", "Création itérative des données techniques et achats anticipés", "Des prix publics et un ERP cloud-natif" ]} cons={[ "Plateforme agréée partenaire non nommée", "Hébergement sur AWS, offre Expert sur devis", "Moins documenté que Divalto sur le chiffrage et la facturation par points de situation" ]} />
 
@@ -145,9 +154,28 @@ L'autre argument, c'est l'hébergement. Proginov est hébergeur depuis 2001, sto
 
 **Notre verdict.** Un choix solide pour une PME qui veut un interlocuteur unique, de l'édition à l'hébergement, surtout si elle confie aussi sa paie ou son négoce au même éditeur.
 
-### 4. TopSolid'Erp : l'ERP qui part de la CFAO
+### 4. Fitnet : l'ERP SaaS des sociétés de services, dès 10 euros par collaborateur
 
-<RankCard rank={4} name="TopSolid'Erp" editor="TopSolid" origin="France" bestFor="Les PME-PMI déjà équipées de la CFAO TopSolid, en mécanique de précision, tôlerie, chaudronnerie, outillage ou machine spéciale." specs={[
+<RankCard rank={4} name="Fitnet" editor="Fitnet (groupe Everfield)" origin="France" bestFor="Les bureaux d'études, ESN, cabinets de conseil et agences qui veulent un outil 100 % SaaS, simple et au prix affiché." specs={[
+  { label: "Déploiement", value: "100 % SaaS, hébergé en France" },
+  { label: "Sécurité", value: "ISO 27001 depuis janvier 2021" },
+  { label: "Prix public", value: "10 à 35 € HT/collaborateur/mois" },
+  { label: "Facture électronique", value: "PA partenaire Iopole" },
+]} />
+
+Fitnet se présente comme « l'ERP 100 % SaaS dédié aux sociétés de services (ESN, cabinets de conseil, agences, bureaux d'études) ». L'entreprise, née en 2005 sous le nom de BSA et entrée dans le groupe Everfield en 2023, compte 26 collaborateurs, annonce 200 clients et une infrastructure hébergée en France, certifiée ISO 27001 depuis janvier 2021.
+
+Pour les bureaux d'études, la page dédiée décrit un planning multi-phases avec jalons techniques, un staffing multi-ressources tenant compte des compétences, une saisie des temps (CRA) rapprochée des budgets d'affaire, une facturation à l'avancement déclenchée par jalons ou pourcentage, au format Chorus Pro pour les marchés publics, et une marge par affaire, par phase et par ressource. La facturation en régie, au forfait ou par jalons est automatisée, avec une application mobile. Les tarifs sont les plus lisibles du classement : cinq offres de 10 € (Essentiel) à 35 € HT (Premium) par collaborateur et par mois, le nombre d'entités et le niveau de support progressant avec le prix. Pour la facture électronique, Fitnet a choisi en janvier 2026 la plateforme Iopole, qu'il présente comme agréée et immatriculée par la DGFiP en décembre 2025.
+
+Sa note globale, 3,70 sur 5, tient à ses prix publics, à sa plateforme agréée partenaire et à son éditeur français ; mais c'est l'outil le plus léger du classement : aucune fonction de fabrication, un support par e-mail seulement sur les deux premières offres et un éditeur de petite taille. Pour un cabinet de quinze ingénieurs, c'est souvent exactement ce qu'il faut.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Des prix publics dès 10 € HT par collaborateur et par mois", "Jalons techniques, facturation à l'avancement, format Chorus Pro", "Hébergé en France, ISO 27001, plateforme partenaire Iopole" ]} cons={[ "Aucune fonction industrielle", "Support par e-mail seul sur les offres Essentiel et Flex", "Un éditeur de 26 personnes" ]} />
+
+**Notre verdict.** Le meilleur rapport simplicité-prix pour un petit bureau d'études ou un cabinet de conseil ; pas un ERP industriel.
+
+### 5. TopSolid'Erp : l'ERP qui part de la CFAO
+
+<RankCard rank={5} name="TopSolid'Erp" editor="TopSolid" origin="France" bestFor="Les PME-PMI déjà équipées de la CFAO TopSolid, en mécanique de précision, tôlerie, chaudronnerie, outillage ou machine spéciale." specs={[
   { label: "Points forts", value: "Chaîne CAO, FAO, PDM, ERP, atelier" },
   { label: "Flux gérés", value: "À la commande, à l'affaire, sur prévisions" },
   { label: "Prix public", value: "Sur devis" },
@@ -162,26 +190,7 @@ Ce qui manque, c'est la description de la gestion à l'affaire proprement dite :
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Chaîne numérique CAO, FAO, PDM, ERP sans ressaisie", "Qualité, traçabilité, GMAO et GED intégrées", "Un éditeur-intégrateur français" ]} cons={[ "Gestion à l'affaire peu documentée : ni WBS ni facturation à l'avancement décrits", "Déploiement, prix et facture électronique non précisés" ]} />
 
-**Notre verdict.** Le bon réflexe pour un atelier déjà sous TopSolid ; les autres compareront d'abord avec les trois premiers.
-
-### 5. Abas ERP : la machinerie industrielle, jusqu'à l'ETI internationale
-
-<RankCard rank={5} name="Abas ERP" editor="Forterro" origin="Allemagne (Karlsruhe), filiale française à Villeurbanne" image="/images/erp/abas.webp" credit="© Abas / Forterro" imageAlt="Visuel de présentation d'Abas ERP" bestFor="Les fabricants de machines et d'installations de 50 à 500 salariés, notamment ceux qui déploient un ERP dans plusieurs pays." specs={[
-  { label: "Base installée", value: "4 000 clients, 120 000 utilisateurs" },
-  { label: "Déploiement", value: "Cloud ou sur site" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "Non précisé" },
-]} />
-
-Abas, autre marque du groupe Forterro, dont la filiale française est installée à Villeurbanne, revendique 4 000 clients dans plus de 25 pays, 120 000 utilisateurs et plus de 45 ans d'expérience. Sa page « machinerie industrielle » s'adresse aux fabricants de « produits complexes fabriqués en petite série ou à la demande » et promet trois choses : calculer les devis de manière fiable, faire accompagner la production par la conception (intégration des données CAO et PLM) et gérer les projets.
-
-Le module de gestion de projet planifie les ressources, crée des budgets, compare coûts prévus et réels, relie le projet aux processus de production et aux approvisionnements, et évalue les revenus des projets en cours et terminés. Le calcul des coûts distingue coûts préliminaires, concomitants et finaux. La référence la plus parlante est MEIKO, fabricant allemand de systèmes de lavage et de désinfection (plus de 1 500 salariés, 180 millions d'euros de chiffre d'affaires, 21 sociétés), qui a déployé un ERP unique depuis son siège d'Offenburg, où 400 utilisateurs travaillent sur Abas, vers ses filiales aux États-Unis, en France, en Chine ou en Inde.
-
-Pourquoi cinquième ? La page de gestion de projet ne nomme ni WBS, ni jalons, ni Gantt, ni facturation par jalons ; le prix est sur devis et la facture électronique française n'est pas documentée. Abas se positionne sur les entreprises « de 50 à 500 employés », en cloud ou sur site.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Gestion de projet intégrée à la production et aux achats", "Calcul des coûts préliminaires, concomitants et finaux", "Une vraie capacité multi-pays (cas MEIKO)" ]} cons={[ "WBS, jalons, Gantt et facturation par jalons non mentionnés", "Prix sur devis, facture électronique non précisée" ]} />
-
-**Notre verdict.** À retenir pour un fabricant de machines qui a des filiales à l'étranger. En France, les trois premiers documentent mieux l'affaire.
+**Notre verdict.** Le bon réflexe pour un atelier déjà sous TopSolid ; les autres compareront d'abord avec les ERP mieux notés de ce classement.
 
 ### 6. Akuiteo : la gestion par affaires des sociétés de service
 
@@ -202,9 +211,28 @@ Les limites sont celles de sa famille : pas de nomenclatures, pas d'atelier, pas
 
 **Notre verdict.** La référence française pour une société d'ingénierie de taille moyenne qui pilote ses affaires au temps passé. Inadapté si vous fabriquez.
 
-### 7. Everwin : trente ans de gestion d'affaires pour les sociétés de services
+### 7. Abas ERP : la machinerie industrielle, jusqu'à l'ETI internationale
 
-<RankCard rank={7} name="Everwin" editor="Everwin" origin="France" bestFor="Les bureaux d'études, sociétés d'ingénierie, cabinets de conseil et ESN, de la TPE à l'ETI, qui veulent un éditeur français spécialisé." specs={[
+<RankCard rank={7} name="Abas ERP" editor="Forterro" origin="Allemagne (Karlsruhe), filiale française à Villeurbanne" image="/images/erp/abas.webp" credit="© Abas / Forterro" imageAlt="Visuel de présentation d'Abas ERP" bestFor="Les fabricants de machines et d'installations de 50 à 500 salariés, notamment ceux qui déploient un ERP dans plusieurs pays." specs={[
+  { label: "Base installée", value: "4 000 clients, 120 000 utilisateurs" },
+  { label: "Déploiement", value: "Cloud ou sur site" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "Non précisé" },
+]} />
+
+Abas, autre marque du groupe Forterro, dont la filiale française est installée à Villeurbanne, revendique 4 000 clients dans plus de 25 pays, 120 000 utilisateurs et plus de 45 ans d'expérience. Sa page « machinerie industrielle » s'adresse aux fabricants de « produits complexes fabriqués en petite série ou à la demande » et promet trois choses : calculer les devis de manière fiable, faire accompagner la production par la conception (intégration des données CAO et PLM) et gérer les projets.
+
+Le module de gestion de projet planifie les ressources, crée des budgets, compare coûts prévus et réels, relie le projet aux processus de production et aux approvisionnements, et évalue les revenus des projets en cours et terminés. Le calcul des coûts distingue coûts préliminaires, concomitants et finaux. La référence la plus parlante est MEIKO, fabricant allemand de systèmes de lavage et de désinfection (plus de 1 500 salariés, 180 millions d'euros de chiffre d'affaires, 21 sociétés), qui a déployé un ERP unique depuis son siège d'Offenburg, où 400 utilisateurs travaillent sur Abas, vers ses filiales aux États-Unis, en France, en Chine ou en Inde.
+
+Sa note globale, 2,70 sur 5, s'explique ainsi : la page de gestion de projet ne nomme ni WBS, ni jalons, ni Gantt, ni facturation par jalons ; le prix est sur devis et la facture électronique française n'est pas documentée. Abas se positionne sur les entreprises « de 50 à 500 employés », en cloud ou sur site.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Gestion de projet intégrée à la production et aux achats", "Calcul des coûts préliminaires, concomitants et finaux", "Une vraie capacité multi-pays (cas MEIKO)" ]} cons={[ "WBS, jalons, Gantt et facturation par jalons non mentionnés", "Prix sur devis, facture électronique non précisée" ]} />
+
+**Notre verdict.** À retenir pour un fabricant de machines qui a des filiales à l'étranger. En France, Divalto Industry, Sylob et Proginov documentent mieux l'affaire.
+
+### 8. Everwin : trente ans de gestion d'affaires pour les sociétés de services
+
+<RankCard rank={8} name="Everwin" editor="Everwin" origin="France" bestFor="Les bureaux d'études, sociétés d'ingénierie, cabinets de conseil et ESN, de la TPE à l'ETI, qui veulent un éditeur français spécialisé." specs={[
   { label: "Produits", value: "Everwin GX et SX (selon Appvizer)" },
   { label: "Effectif", value: "140 collaborateurs (selon Appvizer)" },
   { label: "Prix public", value: "Sur demande" },
@@ -221,36 +249,17 @@ Cette place reflète surtout ce que nous n'avons pas pu vérifier : le mode d'h�
 
 **Notre verdict.** Un acteur à inviter dans une consultation de société de services, à condition de faire confirmer par l'éditeur ce que nous n'avons pas pu lire.
 
-### 8. Fitnet : l'ERP SaaS des sociétés de services, dès 10 euros par collaborateur
-
-<RankCard rank={8} name="Fitnet" editor="Fitnet (groupe Everfield)" origin="France" bestFor="Les bureaux d'études, ESN, cabinets de conseil et agences qui veulent un outil 100 % SaaS, simple et au prix affiché." specs={[
-  { label: "Déploiement", value: "100 % SaaS, hébergé en France" },
-  { label: "Sécurité", value: "ISO 27001 depuis janvier 2021" },
-  { label: "Prix public", value: "10 à 35 € HT/collaborateur/mois" },
-  { label: "Facture électronique", value: "PA partenaire Iopole" },
-]} />
-
-Fitnet se présente comme « l'ERP 100 % SaaS dédié aux sociétés de services (ESN, cabinets de conseil, agences, bureaux d'études) ». L'entreprise, née en 2005 sous le nom de BSA et entrée dans le groupe Everfield en 2023, compte 26 collaborateurs, annonce 200 clients et une infrastructure hébergée en France, certifiée ISO 27001 depuis janvier 2021.
-
-Pour les bureaux d'études, la page dédiée décrit un planning multi-phases avec jalons techniques, un staffing multi-ressources tenant compte des compétences, une saisie des temps (CRA) rapprochée des budgets d'affaire, une facturation à l'avancement déclenchée par jalons ou pourcentage, au format Chorus Pro pour les marchés publics, et une marge par affaire, par phase et par ressource. La facturation en régie, au forfait ou par jalons est automatisée, avec une application mobile. Les tarifs sont les plus lisibles du classement : cinq offres de 10 € (Essentiel) à 35 € HT (Premium) par collaborateur et par mois, le nombre d'entités et le niveau de support progressant avec le prix. Pour la facture électronique, Fitnet a choisi en janvier 2026 la plateforme Iopole, qu'il présente comme agréée et immatriculée par la DGFiP en décembre 2025.
-
-Dernier du classement parce que c'est l'outil le plus léger : aucune fonction de fabrication, un support par e-mail seulement sur les deux premières offres et un éditeur de petite taille. Pour un cabinet de quinze ingénieurs, c'est souvent exactement ce qu'il faut.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Des prix publics dès 10 € HT par collaborateur et par mois", "Jalons techniques, facturation à l'avancement, format Chorus Pro", "Hébergé en France, ISO 27001, plateforme partenaire Iopole" ]} cons={[ "Aucune fonction industrielle", "Support par e-mail seul sur les offres Essentiel et Flex", "Un éditeur de 26 personnes" ]} />
-
-**Notre verdict.** Le meilleur rapport simplicité-prix pour un petit bureau d'études ou un cabinet de conseil ; pas un ERP industriel.
-
 ## Le comparatif des ERP de gestion à l'affaire
 
 <DataTable sites caption="ERP de gestion à l'affaire : comparatif (informations vérifiées le 16 novembre 2026)" columns={["ERP", "Idéal pour", "Déploiement", "Prix public", "Facture électronique"]} rows={[
   { 0: "Divalto Industry", 1: "Machines spéciales, équipements sur mesure, BE intégrés", 2: "SaaS (France) ou sur site", 3: "Dès 80 €/util./mois", 4: "PA Docoon intégrée", _best: true },
   ["Sylob ERP", "Concepteurs-fabricants de machines spéciales (ETO)", "Cloud (AWS)", "80 à 125 € HT/util./mois", "PA partenaire, non nommée"],
   ["Proginov ERP", "Production à l'affaire, sous-traitance aéronautique, BE", "Cloud privé de l'éditeur", "Sur devis", "PA partenaire"],
-  ["TopSolid'Erp", "Ateliers équipés de la CFAO TopSolid", "Non précisé", "Sur devis", "Non précisé"],
-  ["Abas ERP", "Machinerie industrielle, PME et ETI multi-pays", "Cloud ou sur site", "Sur devis", "Non précisé"],
-  ["Akuiteo", "Ingénierie, ESN, conseil (50 collaborateurs et plus)", "SaaS (Azure), location, sur site", "Dès 4 000 € HT/mois, sans prix par utilisateur", "Non précisé"],
-  ["Everwin", "Sociétés de services, BE, ingénierie (TPE à ETI)", "Non vérifié (site inaccessible)", "Sur demande", "Non précisé"],
   ["Fitnet", "BE, ESN, conseil, agences", "100 % SaaS (France)", "10 à 35 € HT/collab./mois", "PA partenaire Iopole"],
+  ["TopSolid'Erp", "Ateliers équipés de la CFAO TopSolid", "Non précisé", "Sur devis", "Non précisé"],
+  ["Akuiteo", "Ingénierie, ESN, conseil (50 collaborateurs et plus)", "SaaS (Azure), location, sur site", "Dès 4 000 € HT/mois, sans prix par utilisateur", "Non précisé"],
+  ["Abas ERP", "Machinerie industrielle, PME et ETI multi-pays", "Cloud ou sur site", "Sur devis", "Non précisé"],
+  ["Everwin", "Sociétés de services, BE, ingénierie (TPE à ETI)", "Non vérifié (site inaccessible)", "Sur demande", "Non précisé"],
 ]} />
 
 

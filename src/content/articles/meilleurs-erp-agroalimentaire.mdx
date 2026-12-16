@@ -2,23 +2,23 @@
 title: "Meilleur ERP agroalimentaire en 2026 : le classement des 8 solutions"
 seoTitle: "Meilleur ERP agroalimentaire 2026 : classement de 8 ERP"
 excerpt: "Traçabilité des lots, DLC, allergènes, recettes, exigences de la grande distribution : l'agroalimentaire ne pardonne pas l'approximation. Voici les huit ERP qui répondent le mieux à ces contraintes en 2026."
-description: "Meilleur ERP agroalimentaire en 2026 : Divalto, Infologic Copilote, VIF, Akanea, Sage X3… Traçabilité, DLC, allergènes, EDI GMS : classement et comparatif."
+description: "Meilleur ERP agroalimentaire en 2026 : Divalto, Infologic Copilote, Hello Harel, Akanea… Traçabilité, DLC, allergènes, EDI GMS : classement et comparatif."
 heroImage: "/images/meilleurs-erp-agroalimentaire.webp"
 heroAlt: "Responsable qualité agroalimentaire suivant la traçabilité des lots sur une tablette"
 readingTime: "16 min"
 publishedDate: "12 octobre 2026"
-updatedDate: "8 décembre 2026"
+updatedDate: "16 décembre 2026"
 badges:
   - { label: "Classement 2026", tone: "blue", variant: "gradient" }
   - { label: "Agroalimentaire", tone: "neutral", variant: "soft", mono: true }
 ranking:
   - { name: "Divalto", editor: "Divalto", anchor: "1-divalto--de-la-production-à-la-grande-distribution-dans-un-seul-erp" }
   - { name: "Infologic Copilote", editor: "Infologic", anchor: "2-infologic-copilote--le-spécialiste-le-plus-complet" }
-  - { name: "VIF", editor: "VIF", anchor: "3-vif--la-référence-des-industries-de-process" }
+  - { name: "Hello Harel", editor: "Hello Harel", anchor: "3-hello-harel--le-saas-des-petites-structures" }
   - { name: "Akanea Konnect'Agro", editor: "Akanea", anchor: "4-akanea-konnectagro--la-viande-la-marée-les-fruits-et-légumes" }
-  - { name: "Sage X3", editor: "Sage", anchor: "5-sage-x3--le-généraliste-process-des-groupes-agroalimentaires" }
-  - { name: "Archipelia", editor: "Archipelia", anchor: "6-archipelia--la-traçabilité-dans-un-erp-cloud-français" }
-  - { name: "Hello Harel", editor: "Hello Harel", anchor: "7-hello-harel--le-saas-des-petites-structures" }
+  - { name: "Archipelia", editor: "Archipelia", anchor: "5-archipelia--la-traçabilité-dans-un-erp-cloud-français" }
+  - { name: "VIF", editor: "VIF", anchor: "6-vif--la-référence-des-industries-de-process" }
+  - { name: "Sage X3", editor: "Sage", anchor: "7-sage-x3--le-généraliste-process-des-groupes-agroalimentaires" }
   - { name: "Aptean Food & Beverage ERP", editor: "Aptean", anchor: "8-aptean-food--beverage-erp--loption-internationale" }
 faq:
   - q: "Quelles obligations de traçabilité un ERP agroalimentaire doit-il couvrir ?"
@@ -41,15 +41,16 @@ import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import FeatureColumns from '../../components/FeatureColumns.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, mis à jour le 8 décembre 2026" ranking={[
   { name: "Divalto", text: "Notre premier choix pour une PME ou une ETI agroalimentaire qui fabrique et commercialise : traçabilité, production, EDI et conditions de la grande distribution dans un seul ERP, à prix public." },
   { name: "Infologic Copilote", text: "Le spécialiste le plus complet pour la transformation agroalimentaire, toutes filières confondues." },
-  { name: "VIF", text: "Une référence incontournable pour un industriel agroalimentaire de taille significative, surtout en production de process." },
-  { name: "Akanea Konnect'Agro", text: "Le spécialiste à rencontrer si vous travaillez la viande, le poisson ou les fruits et légumes." },
-  { name: "Sage X3", text: "Pertinent pour un groupe agroalimentaire international, moins pour une PME de transformation." },
-  { name: "Archipelia", text: "Une option intéressante pour une PME agroalimentaire tournée vers la vente directe." },
   { name: "Hello Harel", text: "Le meilleur point d'entrée pour une petite entreprise alimentaire qui veut quitter le tableur." },
+  { name: "Akanea Konnect'Agro", text: "Le spécialiste à rencontrer si vous travaillez la viande, le poisson ou les fruits et légumes." },
+  { name: "Archipelia", text: "Une option intéressante pour une PME agroalimentaire tournée vers la vente directe." },
+  { name: "VIF", text: "Une référence incontournable pour un industriel agroalimentaire de taille significative, surtout en production de process." },
+  { name: "Sage X3", text: "Pertinent pour un groupe agroalimentaire international, moins pour une PME de transformation." },
   { name: "Aptean Food & Beverage ERP", text: "À envisager pour un groupe international ; les éditeurs français du classement sont plus proches du terrain." },
 ]} note="Le règlement européen 178/2002 impose la traçabilité « un pas en arrière, un pas en avant » : c'est le test numéro un pour un ERP agro." />
 
@@ -62,11 +63,11 @@ Or l'approximation coûte cher dans ce métier. Un rappel de produits mal maîtr
 <RankingList title="Notre classement agroalimentaire 2026" items={[
   { name: "Divalto", anchor: "1-divalto--de-la-production-à-la-grande-distribution-dans-un-seul-erp", note: "Production, négoce et grande distribution dans un seul ERP, à prix public." },
   { name: "Infologic Copilote", anchor: "2-infologic-copilote--le-spécialiste-le-plus-complet", note: "Le spécialiste le plus complet, de la viande aux produits laitiers." },
-  { name: "VIF", anchor: "3-vif--la-référence-des-industries-de-process", note: "La référence des industries agroalimentaires de process." },
+  { name: "Hello Harel", anchor: "3-hello-harel--le-saas-des-petites-structures", note: "Le SaaS à prix public des petites structures agroalimentaires." },
   { name: "Akanea Konnect'Agro", anchor: "4-akanea-konnectagro--la-viande-la-marée-les-fruits-et-légumes", note: "Le spécialiste de la viande, de la marée et des fruits et légumes." },
-  { name: "Sage X3", anchor: "5-sage-x3--le-généraliste-process-des-groupes-agroalimentaires", note: "Le généraliste process pour les groupes agroalimentaires." },
-  { name: "Archipelia", anchor: "6-archipelia--la-traçabilité-dans-un-erp-cloud-français", note: "Un ERP cloud français avec traçabilité, lots et DLC." },
-  { name: "Hello Harel", anchor: "7-hello-harel--le-saas-des-petites-structures", note: "Le SaaS à prix public des petites structures agroalimentaires." },
+  { name: "Archipelia", anchor: "5-archipelia--la-traçabilité-dans-un-erp-cloud-français", note: "Un ERP cloud français avec traçabilité, lots et DLC." },
+  { name: "VIF", anchor: "6-vif--la-référence-des-industries-de-process", note: "La référence des industries agroalimentaires de process." },
+  { name: "Sage X3", anchor: "7-sage-x3--le-généraliste-process-des-groupes-agroalimentaires", note: "Le généraliste process pour les groupes agroalimentaires." },
   { name: "Aptean Food & Beverage ERP", anchor: "8-aptean-food--beverage-erp--loption-internationale", note: "L'option internationale, hébergée sur Azure." },
 ]} />
 
@@ -85,11 +86,18 @@ Le **règlement (UE) 1169/2011**, dit INCO, encadre quant à lui l'information d
   { title: "EDI grande distribution et logistique", text: "Commandes et avis d'expédition en EDI, étiquettes palettes SSCC, gestion des conditions commerciales de la GMS." },
 ]} />
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure l'adéquation au métier, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-agroalimentaire" />
+
 ## Les 8 ERP agroalimentaires en détail
 
 ### 1. Divalto : de la production à la grande distribution, dans un seul ERP
 
-<RankCard rank={1} highlight name="Divalto" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Plan de charge de production dans l'ERP Divalto" badge="Notre choix agroalimentaire" bestFor="Les PME et ETI agroalimentaires qui fabriquent et commercialisent : fabricants, transformateurs, négociants, grossistes et expéditeurs, en particulier ceux qui livrent la grande distribution." specs={[
+<RankCard rank={1} highlight name="Divalto" badge="Notre choix agroalimentaire" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Plan de charge de production dans l'ERP Divalto" bestFor="Les PME et ETI agroalimentaires qui fabriquent et commercialisent : fabricants, transformateurs, négociants, grossistes et expéditeurs, en particulier ceux qui livrent la grande distribution." specs={[
   { label: "Traçabilité", value: "Lots EAN, DLC, DLUO, DLV" },
   { label: "Grande distribution", value: "EDI, SSCC, RFA/RFO, promotions" },
   { label: "Prix public", value: "70 € (Business) à 80 € (Industry)/util./mois" },
@@ -102,7 +110,7 @@ Son point fort, c'est le versant commercial du métier. Pour les fournisseurs de
 
 Autre atout : la polyvalence. Beaucoup d'entreprises agroalimentaires ne font pas que transformer : elles achètent et revendent, gèrent plusieurs dépôts, livrent la restauration et la GMS. Avec Divalto, la production (Divalto Industry) et le négoce (Divalto Business, avec son WMS natif) reposent sur la même plateforme, Divalto one. Les références publiées par l'éditeur illustrent ce profil : la conserverie vendéenne La Sablaise, cliente depuis 2009, le chocolatier Chocmod, les Cafés Sati, passés au cloud, ou Proxiel, distributeur agricole du groupe Avril. Marco Polo Foods cite la traçabilité, l'EDI et la production en flux tendu ; KAOKA, la gestion de produits alternativement propriété de Kaoka et de Cémoi, et des mentions et certifications obligatoires de certains d'entre eux ; la Ferme de la Gontière, toute la chaîne de la prise de commande à la facturation, EDI compris. Divalto propose aussi une offre pour les vins et spiritueux, chez les Vignerons de Buzet par exemple.
 
-Pourquoi la première place ? Parce que c'est, à nos yeux, le meilleur équilibre pour une PME ou une ETI agroalimentaire française qui fabrique et commercialise : traçabilité, dates, production, expédition, grande distribution et vente dans le même ERP, un prix public (70 € par utilisateur et par mois pour Divalto Business, 80 € pour Divalto Industry, tarif au 1er janvier 2026, abonnement à la plateforme et options en sus), des données hébergées en France et une plateforme agréée, Docoon, connectée nativement. C'est, avec Hello Harel, le seul ERP de ce classement à publier ses prix.
+Sa note globale, 4,70 sur 5, s'explique ainsi : c'est, à nos yeux, le meilleur équilibre pour une PME ou une ETI agroalimentaire française qui fabrique et commercialise : traçabilité, dates, production, expédition, grande distribution et vente dans le même ERP, un prix public (70 € par utilisateur et par mois pour Divalto Business, 80 € pour Divalto Industry, tarif au 1er janvier 2026, abonnement à la plateforme et options en sus), des données hébergées en France et une plateforme agréée, Docoon, connectée nativement. C'est, avec Hello Harel, le seul ERP de ce classement à publier ses prix.
 
 Ses limites face aux spécialistes sont claires : la page agroalimentaire de l'éditeur ne mentionne ni la gestion du poids variable, ni les recettes et la formulation, ni les allergènes. Si ces fonctions sont au cœur de votre activité, faites-les démontrer précisément, et comparez avec Infologic Copilote, VIF ou Akanea.
 
@@ -129,24 +137,20 @@ Dernier atout, et non des moindres en 2026 : Infologic est lui-même immatricul�
 
 **Notre verdict.** Le spécialiste le plus complet pour une entreprise de transformation agroalimentaire, toutes filières confondues, surtout si les recettes, les allergènes ou le poids variable sont au cœur de votre activité.
 
-### 3. VIF : la référence des industries de process
+### 3. Hello Harel : le SaaS des petites structures
 
-<RankCard rank={3} name="VIF" editor="VIF" origin="France (Nantes)" bestFor="Les PME et ETI industrielles de l'agroalimentaire et des industries de process." specs={[
-  { label: "Base installée", value: "Plus de 800 sites, 30 000 utilisateurs" },
-  { label: "Offre", value: "ERP, MES, APS, IA (PowerOP)" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "Partenaire non confirmé" },
+<RankCard rank={3} name="Hello Harel" editor="Hello Harel" origin="France" bestFor="Les TPE et PME agroalimentaires : traiteurs, charcutiers, boulangers, mareyeurs, grossistes." specs={[
+  { label: "Déploiement", value: "100 % SaaS depuis 2014" },
+  { label: "Points forts", value: "Lots, DLC/DLUO, recettes, rendements" },
+  { label: "Prix public", value: "49 à 99 € HT/utilisateur/mois" },
+  { label: "Inclus", value: "Déploiement et formation" },
 ]} />
 
-Installé près de Nantes depuis plus de quarante ans, VIF est l'un des noms qui reviennent le plus souvent quand on parle d'ERP agroalimentaire. L'éditeur revendique plus de 800 sites et 30 000 utilisateurs, en France et à l'international, pour un chiffre d'affaires de plus de 28 millions d'euros en 2024 et 280 collaborateurs. Ses clients récents, cités par la presse spécialisée, vont de la coopérative Isigny Sainte-Mère à Menguy's ou Aqualande.
+Hello Harel est un éditeur français qui propose depuis 2014 un ERP 100 % SaaS pour les petites et moyennes entreprises de l'alimentaire : traiteurs, charcuteries, boulangeries, mareyeurs, grossistes, producteurs de boissons. On y trouve la traçabilité des lots et des DLC, les nomenclatures et fiches recettes, la gestion des rendements matière, la planification de production et les tournées de livraison. Surtout, les prix sont publics, de 49 à 99 € HT par utilisateur et par mois, déploiement et formation inclus.
 
-VIF s'adresse aux PME et ETI industrielles de process : agroalimentaire d'abord, mais aussi nutraceutique, cosmétique ou chimie. Son offre dépasse l'ERP avec un MES pour l'atelier, un outil de planification avancée et une plateforme d'IA, PowerOP, issue du rachat de Dataswati en 2023. En 2025, l'éditeur a racheté Keendoo, spécialiste du PLM agroalimentaire (données produits, emballages, formulations, conformité réglementaire).
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Des prix publics, déploiement compris", "Recettes et rendements matière gérés" ]} cons={[ "Allergènes et EDI GMS non mentionnés", "Taillé pour les petites structures" ]} />
 
-Une précision : le site de l'éditeur était inaccessible lors de nos vérifications, et nous n'avons donc pas pu confirmer fonction par fonction le détail de sa couverture. Demandez une démonstration ciblée sur vos contraintes (poids variable, allergènes, EDI).
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une base installée considérable dans l'agroalimentaire", "ERP, MES et planification chez le même éditeur", "Des investissements récents en IA et en PLM" ]} cons={[ "Pas de plateforme agréée en propre", "Pas de prix public" ]} />
-
-**Notre verdict.** Une référence incontournable pour un industriel agroalimentaire de taille significative, surtout en production de process.
+**Notre verdict.** Le meilleur point d'entrée pour une petite entreprise alimentaire qui veut quitter le tableur.
 
 ### 4. Akanea Konnect'Agro : la viande, la marée, les fruits et légumes
 
@@ -163,24 +167,9 @@ Une précision : le site de l'éditeur était inaccessible lors de nos vérifica
 
 **Notre verdict.** Le spécialiste à rencontrer si vous travaillez la viande, le poisson ou les fruits et légumes.
 
-### 5. Sage X3 : le généraliste process des groupes agroalimentaires
+### 5. Archipelia : la traçabilité dans un ERP cloud français
 
-<RankCard rank={5} name="Sage X3" editor="Sage" origin="Royaume-Uni (origine française)" image="/images/erp/sage-x3.webp" credit="© Sage" imageAlt="Tableau de bord de Sage X3" bestFor="Les groupes agroalimentaires multi-sites et multi-pays." specs={[
-  { label: "Production", value: "Process, discrète et mixte" },
-  { label: "Traçabilité", value: "Lots et numéros de série" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "Sage est plateforme agréée" },
-]} />
-
-Sage X3 gère la production de process et la traçabilité par lots, ce qui en fait un candidat sérieux pour les groupes agroalimentaires qui opèrent sur plusieurs sites ou plusieurs pays. Agromousquetaires figure d'ailleurs parmi ses références affichées. C'est un généraliste puissant : les spécificités métier (poids variable, étiquetage réglementaire) passent souvent par des partenaires spécialisés.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Process et traçabilité par lots", "Multi-pays et multi-sociétés", "Sage est plateforme agréée" ]} cons={[ "Spécificités agro via des partenaires", "Prix sur devis" ]} />
-
-**Notre verdict.** Pertinent pour un groupe agroalimentaire international, moins pour une PME de transformation.
-
-### 6. Archipelia : la traçabilité dans un ERP cloud français
-
-<RankCard rank={6} name="Archipelia" editor="Archipelia" origin="France (Villeneuve-d'Ascq)" image="/images/erp/archipelia.webp" credit="© Archipelia" imageAlt="Tableau de bord de l'ERP Archipelia" bestFor="Les PME agroalimentaires qui vendent aussi en magasin ou en ligne." specs={[
+<RankCard rank={5} name="Archipelia" editor="Archipelia" origin="France (Villeneuve-d'Ascq)" image="/images/erp/archipelia.webp" credit="© Archipelia" imageAlt="Tableau de bord de l'ERP Archipelia" bestFor="Les PME agroalimentaires qui vendent aussi en magasin ou en ligne." specs={[
   { label: "Points forts", value: "Traçabilité, lots, DLC" },
   { label: "Déploiement", value: "SaaS hébergé en France" },
   { label: "Prix public", value: "Sur devis" },
@@ -193,20 +182,39 @@ Archipelia cite l'agroalimentaire parmi ses secteurs, avec la traçabilité, la 
 
 **Notre verdict.** Une option intéressante pour une PME agroalimentaire tournée vers la vente directe.
 
-### 7. Hello Harel : le SaaS des petites structures
+### 6. VIF : la référence des industries de process
 
-<RankCard rank={7} name="Hello Harel" editor="Hello Harel" origin="France" bestFor="Les TPE et PME agroalimentaires : traiteurs, charcutiers, boulangers, mareyeurs, grossistes." specs={[
-  { label: "Déploiement", value: "100 % SaaS depuis 2014" },
-  { label: "Points forts", value: "Lots, DLC/DLUO, recettes, rendements" },
-  { label: "Prix public", value: "49 à 99 € HT/utilisateur/mois" },
-  { label: "Inclus", value: "Déploiement et formation" },
+<RankCard rank={6} name="VIF" editor="VIF" origin="France (Nantes)" bestFor="Les PME et ETI industrielles de l'agroalimentaire et des industries de process." specs={[
+  { label: "Base installée", value: "Plus de 800 sites, 30 000 utilisateurs" },
+  { label: "Offre", value: "ERP, MES, APS, IA (PowerOP)" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "Partenaire non confirmé" },
 ]} />
 
-Hello Harel est un éditeur français qui propose depuis 2014 un ERP 100 % SaaS pour les petites et moyennes entreprises de l'alimentaire : traiteurs, charcuteries, boulangeries, mareyeurs, grossistes, producteurs de boissons. On y trouve la traçabilité des lots et des DLC, les nomenclatures et fiches recettes, la gestion des rendements matière, la planification de production et les tournées de livraison. Surtout, les prix sont publics, de 49 à 99 € HT par utilisateur et par mois, déploiement et formation inclus.
+Installé près de Nantes depuis plus de quarante ans, VIF est l'un des noms qui reviennent le plus souvent quand on parle d'ERP agroalimentaire. L'éditeur revendique plus de 800 sites et 30 000 utilisateurs, en France et à l'international, pour un chiffre d'affaires de plus de 28 millions d'euros en 2024 et 280 collaborateurs. Ses clients récents, cités par la presse spécialisée, vont de la coopérative Isigny Sainte-Mère à Menguy's ou Aqualande.
 
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Des prix publics, déploiement compris", "Recettes et rendements matière gérés" ]} cons={[ "Allergènes et EDI GMS non mentionnés", "Taillé pour les petites structures" ]} />
+VIF s'adresse aux PME et ETI industrielles de process : agroalimentaire d'abord, mais aussi nutraceutique, cosmétique ou chimie. Son offre dépasse l'ERP avec un MES pour l'atelier, un outil de planification avancée et une plateforme d'IA, PowerOP, issue du rachat de Dataswati en 2023. En 2025, l'éditeur a racheté Keendoo, spécialiste du PLM agroalimentaire (données produits, emballages, formulations, conformité réglementaire).
 
-**Notre verdict.** Le meilleur point d'entrée pour une petite entreprise alimentaire qui veut quitter le tableur.
+Une précision : le site de l'éditeur était inaccessible lors de nos vérifications, et nous n'avons donc pas pu confirmer fonction par fonction le détail de sa couverture. Demandez une démonstration ciblée sur vos contraintes (poids variable, allergènes, EDI).
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une base installée considérable dans l'agroalimentaire", "ERP, MES et planification chez le même éditeur", "Des investissements récents en IA et en PLM" ]} cons={[ "Pas de plateforme agréée en propre", "Pas de prix public" ]} />
+
+**Notre verdict.** Une référence incontournable pour un industriel agroalimentaire de taille significative, surtout en production de process.
+
+### 7. Sage X3 : le généraliste process des groupes agroalimentaires
+
+<RankCard rank={7} name="Sage X3" editor="Sage" origin="Royaume-Uni (origine française)" image="/images/erp/sage-x3.webp" credit="© Sage" imageAlt="Tableau de bord de Sage X3" bestFor="Les groupes agroalimentaires multi-sites et multi-pays." specs={[
+  { label: "Production", value: "Process, discrète et mixte" },
+  { label: "Traçabilité", value: "Lots et numéros de série" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "Sage est plateforme agréée" },
+]} />
+
+Sage X3 gère la production de process et la traçabilité par lots, ce qui en fait un candidat sérieux pour les groupes agroalimentaires qui opèrent sur plusieurs sites ou plusieurs pays. Agromousquetaires figure d'ailleurs parmi ses références affichées. C'est un généraliste puissant : les spécificités métier (poids variable, étiquetage réglementaire) passent souvent par des partenaires spécialisés.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Process et traçabilité par lots", "Multi-pays et multi-sociétés", "Sage est plateforme agréée" ]} cons={[ "Spécificités agro via des partenaires", "Prix sur devis" ]} />
+
+**Notre verdict.** Pertinent pour un groupe agroalimentaire international, moins pour une PME de transformation.
 
 ### 8. Aptean Food & Beverage ERP : l'option internationale
 
@@ -228,11 +236,11 @@ Aptean propose un ERP dédié à l'agroalimentaire et aux boissons, avec traçab
 <DataTable sites caption="ERP agroalimentaires : comparatif (informations vérifiées le 12 octobre 2026, le 8 décembre 2026 pour Divalto)" columns={["ERP", "Spécialité", "Recettes / allergènes", "Prix public", "Facture électronique"]} rows={[
   { 0: "Divalto", 1: "Fabrication, négoce et GMS", 2: "Non documenté", 3: "70 à 80 €/util./mois", 4: "PA partenaire intégrée", _best: true },
   ["Infologic Copilote", "Toutes filières agro", "Oui / oui", "Sur devis", "Éditeur PA"],
-  ["VIF", "Industries de process", "Non vérifié (site inaccessible)", "Sur devis", "Partenaire non confirmé"],
-  ["Akanea Konnect'Agro", "Viande, marée, fruits et légumes", "Non mentionné", "Sur devis", "PA du groupe (Cecurity)"],
-  ["Sage X3", "Groupes process", "Via partenaires", "Sur devis", "Éditeur PA"],
-  ["Archipelia", "PME vente directe", "Non détaillé", "Sur devis", "PA partenaire"],
   ["Hello Harel", "Petites structures", "Recettes oui", "49 à 99 € HT/util./mois", "Non précisée"],
+  ["Akanea Konnect'Agro", "Viande, marée, fruits et légumes", "Non mentionné", "Sur devis", "PA du groupe (Cecurity)"],
+  ["Archipelia", "PME vente directe", "Non détaillé", "Sur devis", "PA partenaire"],
+  ["VIF", "Industries de process", "Non vérifié (site inaccessible)", "Sur devis", "Partenaire non confirmé"],
+  ["Sage X3", "Groupes process", "Via partenaires", "Sur devis", "Éditeur PA"],
   ["Aptean F&B", "International", "Formulations oui", "Sur devis", "Non précisée"],
 ]} />
 
@@ -250,7 +258,7 @@ Si votre activité est le vin ou les spiritueux, les obligations douanières (co
 
 ## Comment nous avons établi ce classement
 
-Nous avons retenu des ERP qui revendiquent explicitement l'agroalimentaire et les avons comparés sur six critères : la traçabilité des lots et la gestion des dates limites, la couverture du métier de l'achat à l'expédition, les fonctions propres à la grande distribution (EDI, SSCC, conditions commerciales), la spécialisation agroalimentaire (recettes, allergènes, poids variable), l'adéquation aux PME et ETI françaises (présence, hébergement, accompagnement), et la transparence des prix et de la facture électronique. Le classement général pondère ces critères pour une entreprise qui fabrique et commercialise. Si votre activité est une transformation pure, à forte exigence de formulation, d'allergènes ou de poids variable, donnez plus de poids à la spécialisation : sur ce critère, Infologic Copilote est le mieux documenté, et Akanea pour le poids variable. Toutes les informations viennent des sites des éditeurs, de leurs références publiées, de la presse spécialisée et des textes officiels ; lorsqu'une information n'est pas publiée, nous l'indiquons.
+Nous avons retenu des ERP qui revendiquent explicitement l'agroalimentaire et les avons notés avec la grille présentée plus haut. L'adéquation au métier y pèse 30 % : si votre activité est une transformation pure, à forte exigence de formulation, d'allergènes ou de poids variable, donnez-lui plus de poids ; sur ce critère, Infologic Copilote obtient la meilleure note, et Akanea est le plus documenté sur le poids variable. Toutes les informations viennent des sites des éditeurs, de leurs références publiées, de la presse spécialisée et des textes officiels ; lorsqu'une information n'est pas publiée, nous l'indiquons.
 
 ## Questions fréquentes
 

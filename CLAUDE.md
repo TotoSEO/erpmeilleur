@@ -12,6 +12,7 @@ Site Astro 5 + MDX (`src/content/articles/*.mdx`), déployé automatiquement par
 
 - Aucune information inventée : chaque chiffre (prix, nombre de clients, date, certification) vient d'une page officielle citée dans « Nos sources » ; sinon écrire « non communiqué » ou « sur devis ».
 - Classements : frontmatter `ranking` (name, editor, anchor) et `faq` (réponses identiques dans le corps), composants `RankingList`, `RankCard`, `ProsCons`, `DataTable`, `FeatureColumns`, `Callout` ; `<Transparence />` en toute fin de fichier ; date de vérification explicite ; `updatedDate` à renseigner à chaque modification de fond.
+- Grille de notation : chaque classement affiche `<CriteriaGrid id="slug" />` (section « Notre grille de notation »), données dans `src/data/grilles.ts` (critères, poids, règles, notes de 1 à 5). L'ordre du classement suit la note globale (puis note du 1er critère, puis facture électronique, puis ordre alphabétique) ; le build échoue si l'ordre du frontmatter `ranking` diffère. Toute note doit reposer sur une information publiée par l'éditeur et citée dans nos articles ; changer une note impose de réordonner la page (titres, `RankCard`, listes, tableau, FAQ) si l'ordre change.
 - Nouvelle page de classement : l'ajouter à `src/data/cocon.ts` (section `CLASSEMENTS`), au hub `meilleurs-erp.mdx` (bloc `FeatureColumns` par taille / secteur / métier) et à `public/llms.txt`, puis la relier depuis les classements voisins.
 - Titres : `title` est le H1, `seoTitle` ≤ 60 caractères, `description` ≤ 155 caractères.
 

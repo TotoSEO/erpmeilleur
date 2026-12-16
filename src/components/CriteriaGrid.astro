@@ -1,0 +1,102 @@
+---
+/**
+ * CriteriaGrid — grille de notation d'un classement : critères, poids, règles de
+ * notation, note de chaque logiciel et note globale pondérée (sur 5).
+ * Données : src/data/grilles.ts (clé = slug de la page).
+ * Garde-fous au build : poids = 100 %, une note par critère, notes globales
+ * décroissantes, et même ordre que le classement (frontmatter `ranking`).
+ */
+import { getEntry } from 'astro:content';
+import { GRILLES } from '../data/grilles';
+
+interface Props { id: string }
+const { id } = Astro.props;
+const g = GRILLES[id];
+if (!g) throw new Error(`CriteriaGrid : aucune grille pour « ${id} »`);
+
+const totalWeight = g.criteria.reduce((s, c) => s + c.weight, 0);
+if (totalWeight !== 100) throw new Error(`CriteriaGrid ${id} : poids = ${totalWeight} %, attendu 100 %`);
+
+const rows = g.scores.map((r) => {
+  if (r.notes.length !== g.criteria.length) throw new Error(`CriteriaGrid ${id} : ${r.name} n'a pas une note par critère`);
+  r.notes.forEach((n) => { if (n < 1 || n > 5) throw new Error(`CriteriaGrid ${id} : note hors échelle pour ${r.name}`); });
+  const global = r.notes.reduce((s, n, i) => s + n * g.criteria[i].weight, 0) / 100;
+  return { ...r, global: Math.round(global * 100) / 100 };
+});
+// Ordre attendu : note globale, puis note du 1er critère, puis note facture électronique (3e), puis ordre alphabétique.
+const expected = [...rows].sort((a, b) =>
+  b.global - a.global || b.notes[0] - a.notes[0] || b.notes[2] - a.notes[2] || a.name.localeCompare(b.name, 'fr'));
+expected.forEach((r, i) => {
+  if (r.name !== rows[i].name) throw new Error(`CriteriaGrid ${id} : en position ${i + 1}, la grille donne ${r.name} (${r.global}), pas ${rows[i].name} (${rows[i].global})`);
+});
+
+const entry = await getEntry('articles', id);
+const ranking = entry?.data.ranking?.map((r) => r.name) ?? [];
+const gridOrder = rows.map((r) => r.name);
+if (ranking.join('|') !== gridOrder.join('|')) {
+  throw new Error(`CriteriaGrid ${id} : l'ordre de la grille (${gridOrder.join(', ')}) diffère du classement (${ranking.join(', ')})`);
+}
+
+const fr2 = (n: number) => n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const fr = (n: number) => n.toLocaleString('fr-FR', { maximumFractionDigits: 1 });
+---
+<div class="cgrid">
+  <div class="dtable">
+    <div class="dtable__scroll">
+      <table>
+        <caption>Grille de notation (notes de 1 à 5, attribuées le {g.date})</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="col-sticky">Logiciel</th>
+            {g.criteria.map((c) => <th scope="col" class="num">{c.short ?? c.label}<span class="cgrid__w">{c.weight} %</span></th>)}
+            <th scope="col" class="num">Note globale</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r, i) => (
+            <tr data-best={i === 0 ? '' : undefined}>
+              <td class="col-sticky"><span class="cgrid__rank">{i + 1}</span> {r.name}</td>
+              {r.notes.map((n) => <td class="num">{fr(n)}</td>)}
+              <td class="num cgrid__total">{fr2(r.global)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <dl class="cgrid__rules">
+    {g.criteria.map((c) => (
+      <div class="cgrid__rule">
+        <dt>{c.label} <span>({c.weight} %)</span></dt>
+        <dd>{c.rule}</dd>
+      </div>
+    ))}
+  </dl>
+
+  <p class="cgrid__note">
+    La note globale est la moyenne des notes pondérée par le poids de chaque critère ; elle détermine l'ordre du classement.
+    À note globale égale, la note du premier critère, puis celle de la facture électronique, départagent les logiciels.
+    Chaque note s'appuie sur les informations publiées par les éditeurs et citées dans nos articles : une fonction ou un service
+    que l'éditeur ne documente pas n'est pas compté. Un éditeur peut nous signaler une information inexacte ou périmée à
+    <a href="mailto:contact@meilleur-erp.fr">contact@meilleur-erp.fr</a> : nous la vérifions et mettons la grille à jour.
+  </p>
+</div>
+
+<style>
+  .cgrid { margin: 28px 0; }
+  .cgrid .dtable th { white-space: normal; vertical-align: bottom; line-height: 1.3; min-width: 88px; }
+  .cgrid .dtable th:first-child { min-width: 170px; z-index: 3; }
+  .cgrid .dtable th.col-sticky { background: var(--grad-brand); color: #fff; }
+  .cgrid .dtable td.col-sticky { font-weight: 500; }
+  @media (max-width: 560px) { .cgrid .dtable th:first-child { min-width: 140px; } .cgrid .dtable td.col-sticky { white-space: normal; min-width: 140px; } }
+  .cgrid__w { display: block; font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.02em; opacity: 0.85; margin-top: 4px; }
+  .cgrid__rank { display: inline-block; min-width: 1.4em; font-family: var(--font-mono); color: var(--ink-55); }
+  .cgrid__total { font-weight: 700; color: var(--ink); }
+  .cgrid__rules { display: grid; gap: 10px; margin: 18px 0 0; font-family: var(--font-ui); font-size: 14px; line-height: 1.55; color: var(--ink-80); }
+  .cgrid__rule dt { font-weight: 700; color: var(--ink); }
+  .cgrid__rule dt span { font-weight: 500; color: var(--ink-55); }
+  .cgrid__rule dd { margin: 2px 0 0; }
+  .cgrid__note { font-family: var(--font-ui); font-size: 13px; line-height: 1.55; color: var(--ink-55); margin: 14px 0 0; }
+  .cgrid__note a { color: var(--ink-55); }
+</style>

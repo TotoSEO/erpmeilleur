@@ -2,24 +2,24 @@
 title: "Meilleur ERP pour PME en 2026 : le classement des 8 solutions"
 seoTitle: "Meilleur ERP pour PME 2026 : classement de 8 logiciels"
 excerpt: "Une PME n'a ni le budget ni les équipes d'un grand groupe, mais ses besoins de gestion sont bien réels. Voici les huit ERP qui leur conviennent le mieux en 2026, avec leurs prix quand ils sont publics."
-description: "Meilleur ERP pour PME en 2026 : classement de 8 solutions (Divalto, Business Central, Odoo, Cegid XRP Flex, Sage 100), prix publics, forces et limites."
+description: "Meilleur ERP pour PME en 2026 : classement de 8 solutions (Divalto, Odoo, Sylob, Cegid XRP Flex, Business Central), prix publics, forces et limites."
 heroImage: "/images/meilleurs-erp-pme.webp"
 heroAlt: "Dirigeant de PME consultant son ERP sur un ordinateur portable"
 readingTime: "17 min"
 publishedDate: "12 octobre 2026"
-updatedDate: "16 novembre 2026"
+updatedDate: "16 décembre 2026"
 badges:
   - { label: "Classement 2026", tone: "blue", variant: "gradient" }
   - { label: "PME", tone: "neutral", variant: "soft", mono: true }
 ranking:
   - { name: "Divalto", editor: "Divalto", anchor: "1-divalto--le-meilleur-erp-pour-les-pme-qui-produisent-stockent-ou-interviennent" }
-  - { name: "Microsoft Dynamics 365 Business Central", editor: "Microsoft", anchor: "2-microsoft-dynamics-365-business-central--le-plus-transparent-sur-le-prix" }
-  - { name: "Odoo", editor: "Odoo SA", anchor: "3-odoo--le-plus-souple-pour-avancer-module-par-module" }
+  - { name: "Odoo", editor: "Odoo SA", anchor: "2-odoo--le-plus-souple-pour-avancer-module-par-module" }
+  - { name: "Sylob", editor: "Forterro", anchor: "3-sylob--la-meilleure-option-pour-une-pme-100--industrielle" }
   - { name: "Cegid XRP Flex", editor: "Cegid", anchor: "4-cegid-xrp-flex--lerp-cloud-dun-éditeur-français" }
-  - { name: "Sylob", editor: "Forterro", anchor: "5-sylob--la-meilleure-option-pour-une-pme-100--industrielle" }
-  - { name: "Sage 100", editor: "Sage", anchor: "6-sage-100--le-socle-comptable-et-commercial-des-pme" }
-  - { name: "Archipelia", editor: "Archipelia", anchor: "7-archipelia--le-cloud-français-tout-en-un" }
-  - { name: "SAP Business One", editor: "SAP", anchor: "8-sap-business-one--le-réflexe-des-filiales-de-groupe" }
+  - { name: "Microsoft Dynamics 365 Business Central", editor: "Microsoft", anchor: "5-microsoft-dynamics-365-business-central--le-plus-transparent-sur-le-prix" }
+  - { name: "Archipelia", editor: "Archipelia", anchor: "6-archipelia--le-cloud-français-tout-en-un" }
+  - { name: "SAP Business One", editor: "SAP", anchor: "7-sap-business-one--le-réflexe-des-filiales-de-groupe" }
+  - { name: "Sage 100", editor: "Sage", anchor: "8-sage-100--le-socle-comptable-et-commercial-des-pme" }
 faq:
   - q: "Quel ERP choisir pour une PME de 50 salariés ?"
     a: "À 50 salariés, l'enjeu est de trouver un ERP qui couvre vos opérations (stocks, production ou interventions) sans imposer un projet de grand groupe. Divalto est notre premier choix pour les PME du négoce, de l'industrie et du service terrain, grâce à ses versions métiers. Business Central convient bien aux PME plus généralistes qui veulent un prix public, et Odoo à celles qui préfèrent avancer module par module."
@@ -43,16 +43,17 @@ import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import FeatureColumns from '../../components/FeatureColumns.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, vérifié le 12 octobre 2026" ranking={[
   { name: "Divalto", text: "Le meilleur ERP pour une PME française dont le quotidien se joue dans l'entrepôt, l'atelier ou chez les clients." },
-  { name: "Microsoft Dynamics 365 Business Central", text: "Le meilleur choix pour une PME généraliste qui veut un budget sans zone d'ombre." },
   { name: "Odoo", text: "Parfait pour une PME qui grandit vite et veut garder la main sur le rythme du projet." },
-  { name: "Cegid XRP Flex", text: "Une alternative française sérieuse, surtout pour les PME du négoce et des services qui veulent un cloud sans compromis sur la conformité." },
   { name: "Sylob", text: "Le spécialiste à privilégier si votre PME est une usine, et seulement une usine." },
-  { name: "Sage 100", text: "Le bon point de départ pour structurer la gestion, pas pour piloter un atelier ou un entrepôt." },
+  { name: "Cegid XRP Flex", text: "Une alternative française sérieuse, surtout pour les PME du négoce et des services qui veulent un cloud sans compromis sur la conformité." },
+  { name: "Microsoft Dynamics 365 Business Central", text: "Le meilleur choix pour une PME généraliste qui veut un budget sans zone d'ombre." },
   { name: "Archipelia", text: "Une solution française intéressante pour les PME du commerce qui veulent simplifier leur chaîne de fournisseurs." },
   { name: "SAP Business One", text: "À considérer si votre groupe parle déjà SAP." },
+  { name: "Sage 100", text: "Le bon point de départ pour structurer la gestion, pas pour piloter un atelier ou un entrepôt." },
 ]} note="Comptez une enveloppe d'intégration en plus de l'abonnement : c'est elle qui fait souvent la différence entre deux devis." />
 
 La PME française occupe une drôle de position sur le marché des ERP. Trop structurée pour se contenter d'un logiciel de facturation, trop petite pour qu'on lui déploie un SAP S/4HANA sur dix-huit mois. Et pourtant, c'est elle qui fait tourner une bonne partie de l'économie : selon l'Insee, les 174 614 PME (hors microentreprises) recensées en 2023 représentaient 29,2 % de l'emploi salarié (en équivalent temps plein) des entreprises marchandes non agricoles et non financières.
@@ -65,13 +66,13 @@ Reste à choisir le bon. Pour ce classement, on s'en est tenu à la définition 
 
 <RankingList title="Notre classement PME 2026" items={[
   { name: "Divalto", anchor: "1-divalto--le-meilleur-erp-pour-les-pme-qui-produisent-stockent-ou-interviennent", note: "Le meilleur choix pour les PME du négoce, de l'industrie et du service terrain." },
-  { name: "Microsoft Dynamics 365 Business Central", anchor: "2-microsoft-dynamics-365-business-central--le-plus-transparent-sur-le-prix", note: "Le plus transparent sur le prix, idéal pour une PME généraliste." },
-  { name: "Odoo", anchor: "3-odoo--le-plus-souple-pour-avancer-module-par-module", note: "Le plus souple pour avancer module par module." },
+  { name: "Odoo", anchor: "2-odoo--le-plus-souple-pour-avancer-module-par-module", note: "Le plus souple pour avancer module par module." },
+  { name: "Sylob", anchor: "3-sylob--la-meilleure-option-pour-une-pme-100--industrielle", note: "La meilleure option pour une PME 100 % industrielle." },
   { name: "Cegid XRP Flex", anchor: "4-cegid-xrp-flex--lerp-cloud-dun-éditeur-français", note: "L'ERP cloud d'un éditeur français, plateforme agréée incluse." },
-  { name: "Sylob", anchor: "5-sylob--la-meilleure-option-pour-une-pme-100--industrielle", note: "La meilleure option pour une PME 100 % industrielle." },
-  { name: "Sage 100", anchor: "6-sage-100--le-socle-comptable-et-commercial-des-pme", note: "Le socle comptable et commercial des PME qui démarrent." },
-  { name: "Archipelia", anchor: "7-archipelia--le-cloud-français-tout-en-un", note: "Un ERP cloud français tout-en-un, du négoce au retail." },
-  { name: "SAP Business One", anchor: "8-sap-business-one--le-réflexe-des-filiales-de-groupe", note: "Le bon réflexe pour une filiale de groupe déjà sous SAP." },
+  { name: "Microsoft Dynamics 365 Business Central", anchor: "5-microsoft-dynamics-365-business-central--le-plus-transparent-sur-le-prix", note: "Le plus transparent sur le prix, idéal pour une PME généraliste." },
+  { name: "Archipelia", anchor: "6-archipelia--le-cloud-français-tout-en-un", note: "Un ERP cloud français tout-en-un, du négoce au retail." },
+  { name: "SAP Business One", anchor: "7-sap-business-one--le-réflexe-des-filiales-de-groupe", note: "Le bon réflexe pour une filiale de groupe déjà sous SAP." },
+  { name: "Sage 100", anchor: "8-sage-100--le-socle-comptable-et-commercial-des-pme", note: "Le socle comptable et commercial des PME qui démarrent." },
 ]} />
 
 ## Ce qu'une PME doit vraiment attendre de son ERP
@@ -89,18 +90,25 @@ Avant de comparer les solutions, un détour par les critères s'impose. Ce ne so
 
 Le premier critère pèse plus lourd que les autres, et c'est voulu. Dans une PME, chaque développement spécifique se paie trois fois : à la commande, à chaque montée de version, puis le jour où la seule personne qui le comprenait quitte l'intégrateur. Un ERP qui couvre nativement votre métier, c'est donc à la fois un projet plus court et une maintenance plus sereine. Notre guide pour [bien choisir un ERP](/comment-choisir-un-erp/) revient en détail sur la méthode.
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure l'adéquation aux PME, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-pme" />
+
 ## Les 8 ERP pour PME en détail
 
 ### 1. Divalto : le meilleur ERP pour les PME qui produisent, stockent ou interviennent
 
-<RankCard rank={1} highlight name="Divalto" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto.webp" credit="© Divalto" imageAlt="Tableau de bord d'accueil de l'ERP Divalto (suivi des ordres de fabrication)" badge="Notre choix PME" bestFor="Les PME structurées du négoce, de l'industrie ou de la maintenance, accompagnées par un intégrateur." specs={[
+<RankCard rank={1} highlight name="Divalto" badge="Notre choix PME" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto.webp" credit="© Divalto" imageAlt="Tableau de bord d'accueil de l'ERP Divalto (suivi des ordres de fabrication)" bestFor="Les PME structurées du négoce, de l'industrie ou de la maintenance, accompagnées par un intégrateur." specs={[
   { label: "Versions", value: "Business, Industry, Field Service" },
   { label: "Déploiement", value: "SaaS hébergé en France ou sur site" },
   { label: "Prix public", value: "Dès 70 €/utilisateur/mois" },
   { label: "Facture électronique", value: "PA Docoon intégrée" },
 ]} />
 
-Pourquoi Divalto en tête d'un classement PME ? Parce qu'il répond mieux que les autres au premier critère : couvrir un métier en standard. Plutôt qu'un ERP généraliste qu'il faudrait modeler pendant des mois, l'éditeur alsacien propose trois versions prêtes à l'emploi. **Divalto Business** pour le négoce et la distribution BtoB, avec la gestion des tarifs et des remises, le grand import, les points de vente et un WMS natif. **Divalto Industry** pour les ateliers, avec le calcul des besoins, l'ordonnancement, les nomenclatures multiniveaux, la sous-traitance et la gestion à l'affaire. Et **Divalto Field Service** pour les sociétés de maintenance et de SAV, avec les contrats, le parc installé et la planification des techniciens.
+Sa note globale, 4,85 sur 5, s'explique ainsi : il répond mieux que les autres au premier critère : couvrir un métier en standard. Plutôt qu'un ERP généraliste qu'il faudrait modeler pendant des mois, l'éditeur alsacien propose trois versions prêtes à l'emploi. **Divalto Business** pour le négoce et la distribution BtoB, avec la gestion des tarifs et des remises, le grand import, les points de vente et un WMS natif. **Divalto Industry** pour les ateliers, avec le calcul des besoins, l'ordonnancement, les nomenclatures multiniveaux, la sous-traitance et la gestion à l'affaire. Et **Divalto Field Service** pour les sociétés de maintenance et de SAV, avec les contrats, le parc installé et la planification des techniciens.
 
 Pour une PME, ce choix change la nature du projet. L'intégrateur ne part pas d'une page blanche : il ajuste un modèle déjà pensé pour votre activité. Les exemples publiés par l'éditeur illustrent bien ce terrain de jeu. MEDAS Instruments, négociant en optique de précision de 13 salariés, tourne sur Divalto Business en SaaS ; Bouvy, spécialiste luxembourgeois des fermetures électromécaniques d'une trentaine de salariés, gère ses interventions avec Divalto Field Service.
 
@@ -112,28 +120,9 @@ Il faut tout de même aborder Divalto avec les yeux ouverts. Ce n'est pas un out
 
 **Notre verdict.** Le meilleur ERP pour une PME française dont le quotidien se joue dans l'entrepôt, l'atelier ou chez les clients. Choisissez votre intégrateur avec autant de soin que le logiciel.
 
-### 2. Microsoft Dynamics 365 Business Central : le plus transparent sur le prix
+### 2. Odoo : le plus souple pour avancer module par module
 
-<RankCard rank={2} name="Microsoft Dynamics 365 Business Central" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365 Business Central" bestFor="Les PME généralistes qui travaillent déjà avec Outlook, Excel et Teams." specs={[
-  { label: "Déploiement", value: "SaaS ou sur site" },
-  { label: "Prix public", value: "69,30 € HT (Essentials), 95,30 € HT (Premium)" },
-  { label: "Production", value: "Incluse dans Premium" },
-  { label: "Facture électronique", value: "Connecteur vers une PA tierce" },
-]} />
-
-Si votre premier réflexe face à un ERP est de demander « combien ? », Business Central a une réponse immédiate : 69,30 € HT par utilisateur et par mois en licence Essentials, 95,30 € en Premium, 6,90 € pour un utilisateur occasionnel en « Team Members ». Pour une PME de 15 utilisateurs complets, l'abonnement annuel se calcule en une ligne, ce qui reste exceptionnel sur ce marché.
-
-Le contenu suit. Finance, ventes, achats, stocks, projets et entrepôts sont inclus dès Essentials ; Premium ajoute la fabrication et la gestion des services. La localisation française couvre l'export des écritures pour les contrôles fiscaux, la DEB, le lettrage, et désormais la facturation électronique aux formats UBL et Factur-X. Pour l'acheminement des factures, il faut toutefois brancher une plateforme agréée tierce via un connecteur.
-
-Sa limite pour une PME tient à la profondeur métier. Business Central est un excellent généraliste ; pour un négociant avec un entrepôt adressé ou un industriel qui planifie finement son atelier, il faudra souvent ajouter des extensions développées par des partenaires, ce qui alourdit le projet.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un prix public par utilisateur, simple à budgéter", "L'intégration naturelle à l'environnement Microsoft", "Copilot inclus dans les licences" ]} cons={[ "Une profondeur métier qui dépend souvent d'extensions de partenaires", "Une PA tierce à choisir et à connecter", "Certains agents IA facturés en crédits supplémentaires" ]} />
-
-**Notre verdict.** Le meilleur choix pour une PME généraliste qui veut un budget sans zone d'ombre. Il cède la première place à Divalto dès que le métier devient pointu.
-
-### 3. Odoo : le plus souple pour avancer module par module
-
-<RankCard rank={3} name="Odoo" editor="Odoo SA" origin="Belgique" image="/images/erp/odoo.webp" credit="© Odoo" imageAlt="Interface d'Odoo" bestFor="Les PME en croissance qui veulent démarrer avec deux ou trois applications et étoffer ensuite." specs={[
+<RankCard rank={2} name="Odoo" editor="Odoo SA" origin="Belgique" image="/images/erp/odoo.webp" credit="© Odoo" imageAlt="Interface d'Odoo" bestFor="Les PME en croissance qui veulent démarrer avec deux ou trois applications et étoffer ensuite." specs={[
   { label: "Éditions", value: "Community (libre), Enterprise" },
   { label: "Déploiement", value: "Odoo Online, Odoo.sh, sur site" },
   { label: "Prix public", value: "1 app gratuite, puis par utilisateur" },
@@ -147,6 +136,23 @@ Pour une PME française, deux points méritent l'attention. D'abord, l'édition 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une modularité idéale pour avancer par étapes", "Des tarifs publics et une entrée gratuite", "Plateforme agréée en propre" ]} cons={[ "Comptabilité complète réservée à l'édition Enterprise", "Implémentation non incluse dans la licence", "Un risque d'éparpillement si le projet n'est pas cadré" ]} />
 
 **Notre verdict.** Parfait pour une PME qui grandit vite et veut garder la main sur le rythme du projet. Moins adapté à une PME qui a besoin d'une couverture métier profonde dès le premier jour.
+
+### 3. Sylob : la meilleure option pour une PME 100 % industrielle
+
+<RankCard rank={3} name="Sylob" editor="Forterro" origin="France" image="/images/erp/sylob.webp" credit="© Sylob" imageAlt="Interface de l'ERP Sylob" bestFor="Les PME industrielles (mécanique, plasturgie, électronique, aéronautique) qui veulent un ERP centré sur l'atelier." specs={[
+  { label: "Déploiement", value: "Cloud (AWS)" },
+  { label: "Offres", value: "Essentiel, Avancé, Expert" },
+  { label: "Prix public", value: "80 € HT et 125 € HT/utilisateur/mois" },
+  { label: "Facture électronique", value: "PA partenaire" },
+]} />
+
+Sylob ne s'adresse qu'à l'industrie, et c'est sa force. Depuis 1991, l'éditeur né à Albi, aujourd'hui intégré au groupe Forterro, développe un ERP qui couvre l'atelier de bout en bout : configurateur, données techniques, calcul des besoins, planification avancée, suivi de production, qualité, traçabilité et maintenance. Les tarifs sont publics : 80 € HT par utilisateur et par mois en offre Essentiel, 125 € en Avancé, l'offre Expert étant sur devis.
+
+Sylob couvre aussi le SAV et le négoce industriel. Mais pour une PME dont le négoce ou les interventions chez les clients pèsent autant que la fabrication, les versions métiers dédiées de Divalto offrent une alternative plus directe.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une profondeur industrielle remarquable pour une PME", "Des prix publics clairs", "Un ERP cloud-natif" ]} cons={[ "Peu pertinent hors industrie", "Intégration facturée en plus de l'abonnement" ]} />
+
+**Notre verdict.** Le spécialiste à privilégier si votre PME est une usine, et seulement une usine. Notre [classement des ERP pour l'industrie](/meilleurs-erp-industrie/) le compare en détail aux autres solutions industrielles.
 
 ### 4. Cegid XRP Flex : l'ERP cloud d'un éditeur français
 
@@ -165,43 +171,28 @@ L'argument différenciant en 2026, c'est la conformité clé en main : Cegid est
 
 **Notre verdict.** Une alternative française sérieuse, surtout pour les PME du négoce et des services qui veulent un cloud sans compromis sur la conformité.
 
-### 5. Sylob : la meilleure option pour une PME 100 % industrielle
+### 5. Microsoft Dynamics 365 Business Central : le plus transparent sur le prix
 
-<RankCard rank={5} name="Sylob" editor="Forterro" origin="France" image="/images/erp/sylob.webp" credit="© Sylob" imageAlt="Interface de l'ERP Sylob" bestFor="Les PME industrielles (mécanique, plasturgie, électronique, aéronautique) qui veulent un ERP centré sur l'atelier." specs={[
-  { label: "Déploiement", value: "Cloud (AWS)" },
-  { label: "Offres", value: "Essentiel, Avancé, Expert" },
-  { label: "Prix public", value: "80 € HT et 125 € HT/utilisateur/mois" },
-  { label: "Facture électronique", value: "PA partenaire" },
+<RankCard rank={5} name="Microsoft Dynamics 365 Business Central" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365 Business Central" bestFor="Les PME généralistes qui travaillent déjà avec Outlook, Excel et Teams." specs={[
+  { label: "Déploiement", value: "SaaS ou sur site" },
+  { label: "Prix public", value: "69,30 € HT (Essentials), 95,30 € HT (Premium)" },
+  { label: "Production", value: "Incluse dans Premium" },
+  { label: "Facture électronique", value: "Connecteur vers une PA tierce" },
 ]} />
 
-Sylob ne s'adresse qu'à l'industrie, et c'est sa force. Depuis 1991, l'éditeur né à Albi, aujourd'hui intégré au groupe Forterro, développe un ERP qui couvre l'atelier de bout en bout : configurateur, données techniques, calcul des besoins, planification avancée, suivi de production, qualité, traçabilité et maintenance. Les tarifs sont publics : 80 € HT par utilisateur et par mois en offre Essentiel, 125 € en Avancé, l'offre Expert étant sur devis.
+Si votre premier réflexe face à un ERP est de demander « combien ? », Business Central a une réponse immédiate : 69,30 € HT par utilisateur et par mois en licence Essentials, 95,30 € en Premium, 6,90 € pour un utilisateur occasionnel en « Team Members ». Pour une PME de 15 utilisateurs complets, l'abonnement annuel se calcule en une ligne, ce qui reste exceptionnel sur ce marché.
 
-Sylob couvre aussi le SAV et le négoce industriel. Mais pour une PME dont le négoce ou les interventions chez les clients pèsent autant que la fabrication, les versions métiers dédiées de Divalto offrent une alternative plus directe.
+Le contenu suit. Finance, ventes, achats, stocks, projets et entrepôts sont inclus dès Essentials ; Premium ajoute la fabrication et la gestion des services. La localisation française couvre l'export des écritures pour les contrôles fiscaux, la DEB, le lettrage, et désormais la facturation électronique aux formats UBL et Factur-X. Pour l'acheminement des factures, il faut toutefois brancher une plateforme agréée tierce via un connecteur.
 
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une profondeur industrielle remarquable pour une PME", "Des prix publics clairs", "Un ERP cloud-natif" ]} cons={[ "Peu pertinent hors industrie", "Intégration facturée en plus de l'abonnement" ]} />
+Sa limite pour une PME tient à la profondeur métier. Business Central est un excellent généraliste ; pour un négociant avec un entrepôt adressé ou un industriel qui planifie finement son atelier, il faudra souvent ajouter des extensions développées par des partenaires, ce qui alourdit le projet.
 
-**Notre verdict.** Le spécialiste à privilégier si votre PME est une usine, et seulement une usine. Notre [classement des ERP pour l'industrie](/meilleurs-erp-industrie/) le compare en détail aux autres solutions industrielles.
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un prix public par utilisateur, simple à budgéter", "L'intégration naturelle à l'environnement Microsoft", "Copilot inclus dans les licences" ]} cons={[ "Une profondeur métier qui dépend souvent d'extensions de partenaires", "Une PA tierce à choisir et à connecter", "Certains agents IA facturés en crédits supplémentaires" ]} />
 
-### 6. Sage 100 : le socle comptable et commercial des PME
+**Notre verdict.** Le meilleur choix pour une PME généraliste qui veut un budget sans zone d'ombre. Divalto le devance dès que le métier devient pointu.
 
-<RankCard rank={6} name="Sage 100" editor="Sage" origin="Royaume-Uni" imageAlt="Interface de Sage 100" bestFor="Les PME qui structurent d'abord leur comptabilité et leur gestion commerciale." specs={[
-  { label: "Déploiement", value: "Cloud Microsoft Azure" },
-  { label: "Gammes", value: "Essential, Standard, Premium" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "Sage est plateforme agréée" },
-]} />
+### 6. Archipelia : le cloud français tout-en-un
 
-Plus de 40 000 PME utilisent Sage 100, selon l'éditeur. La solution s'articule autour de la comptabilité et de la gestion commerciale (devis, factures, stocks, achats), réunies dans le pack Sage 100 Entreprise, avec des options pour la trésorerie, les immobilisations, le recouvrement ou le reporting. Elle est désormais hébergée sur Microsoft Azure, avec une interface web et un assistant IA inclus dans tous les packs.
-
-C'est un choix rassurant : votre expert-comptable la connaît sûrement, et Sage est plateforme agréée. Mais ce n'est pas un ERP industriel ou logistique complet. Pour une PME qui fabrique ou qui gère un entrepôt, Sage 100 sera vite trop court.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une référence que connaissent tous les experts-comptables", "Une gestion comptable et commerciale éprouvée", "Sage est plateforme agréée" ]} cons={[ "Un périmètre centré sur la gestion, pas sur les opérations", "Pas de prix public" ]} />
-
-**Notre verdict.** Le bon point de départ pour structurer la gestion, pas pour piloter un atelier ou un entrepôt.
-
-### 7. Archipelia : le cloud français tout-en-un
-
-<RankCard rank={7} name="Archipelia" editor="Archipelia" origin="France (Villeneuve-d'Ascq)" image="/images/erp/archipelia.webp" credit="© Archipelia" imageAlt="Interface de l'ERP Archipelia" bestFor="Les PME du négoce, du retail et de l'e-commerce qui veulent un seul interlocuteur." specs={[
+<RankCard rank={6} name="Archipelia" editor="Archipelia" origin="France (Villeneuve-d'Ascq)" image="/images/erp/archipelia.webp" credit="© Archipelia" imageAlt="Interface de l'ERP Archipelia" bestFor="Les PME du négoce, du retail et de l'e-commerce qui veulent un seul interlocuteur." specs={[
   { label: "Déploiement", value: "SaaS hébergé en France" },
   { label: "Modèle", value: "Éditeur, intégrateur et hébergeur" },
   { label: "Prix public", value: "Sur devis" },
@@ -216,9 +207,9 @@ Pour une PME du négoce ou du retail qui vend aussi en ligne, c'est une option c
 
 **Notre verdict.** Une solution française intéressante pour les PME du commerce qui veulent simplifier leur chaîne de fournisseurs.
 
-### 8. SAP Business One : le réflexe des filiales de groupe
+### 7. SAP Business One : le réflexe des filiales de groupe
 
-<RankCard rank={8} name="SAP Business One" editor="SAP" origin="Allemagne" image="/images/erp/sap-business-one.webp" credit="© SAP" imageAlt="Interface de SAP Business One" bestFor="Les PME filiales d'un groupe déjà équipé en SAP." specs={[
+<RankCard rank={7} name="SAP Business One" editor="SAP" origin="Allemagne" image="/images/erp/sap-business-one.webp" credit="© SAP" imageAlt="Interface de SAP Business One" bestFor="Les PME filiales d'un groupe déjà équipé en SAP." specs={[
   { label: "Déploiement", value: "Cloud ou sur site" },
   { label: "Clients", value: "Plus de 85 000 dans le monde" },
   { label: "Prix public", value: "Sur devis" },
@@ -231,19 +222,36 @@ Pour une PME française indépendante, il présente moins d'intérêt que les so
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "La cohérence avec l'écosystème SAP", "Une base installée considérable", "SAP est plateforme agréée" ]} cons={[ "Pas de prix public", "Des extensions nécessaires pour les métiers pointus" ]} />
 
-**Notre verdict.** À considérer si votre groupe parle déjà SAP. Sinon, les sept premiers du classement offrent davantage pour une PME.
+**Notre verdict.** À considérer si votre groupe parle déjà SAP. Sinon, les solutions mieux notées de ce classement offrent davantage pour une PME.
+
+### 8. Sage 100 : le socle comptable et commercial des PME
+
+<RankCard rank={8} name="Sage 100" editor="Sage" origin="Royaume-Uni" imageAlt="Interface de Sage 100" bestFor="Les PME qui structurent d'abord leur comptabilité et leur gestion commerciale." specs={[
+  { label: "Déploiement", value: "Cloud Microsoft Azure" },
+  { label: "Gammes", value: "Essential, Standard, Premium" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "Sage est plateforme agréée" },
+]} />
+
+Plus de 40 000 PME utilisent Sage 100, selon l'éditeur. La solution s'articule autour de la comptabilité et de la gestion commerciale (devis, factures, stocks, achats), réunies dans le pack Sage 100 Entreprise, avec des options pour la trésorerie, les immobilisations, le recouvrement ou le reporting. Elle est désormais hébergée sur Microsoft Azure, avec une interface web et un assistant IA inclus dans tous les packs.
+
+C'est un choix rassurant : votre expert-comptable la connaît sûrement, et Sage est plateforme agréée. Mais ce n'est pas un ERP industriel ou logistique complet. Pour une PME qui fabrique ou qui gère un entrepôt, Sage 100 sera vite trop court.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une référence que connaissent tous les experts-comptables", "Une gestion comptable et commerciale éprouvée", "Sage est plateforme agréée" ]} cons={[ "Un périmètre centré sur la gestion, pas sur les opérations", "Pas de prix public" ]} />
+
+**Notre verdict.** Le bon point de départ pour structurer la gestion, pas pour piloter un atelier ou un entrepôt.
 
 ## Le comparatif des ERP pour PME
 
 <DataTable sites caption="ERP pour PME : comparatif (informations vérifiées le 12 octobre 2026)" columns={["ERP", "Point fort pour une PME", "Déploiement", "Prix public", "Facture électronique"]} rows={[
   { 0: "Divalto", 1: "Versions métiers négoce, industrie, SAV", 2: "SaaS (France) ou sur site", 3: "Dès 70 €/util./mois", 4: "PA partenaire intégrée", _best: true },
-  ["Business Central", "Prix public, écosystème Microsoft", "SaaS ou sur site", "69,30 € HT/util./mois", "PA tierce via connecteur"],
   ["Odoo", "Modularité, entrée gratuite", "Online, Odoo.sh, sur site", "1 app gratuite, puis par util.", "Éditeur PA"],
-  ["Cegid XRP Flex", "Cloud et PA intégrée", "Cloud", "Sur devis", "Éditeur PA"],
   ["Sylob", "Profondeur industrielle", "Cloud", "80 à 125 € HT/util./mois", "PA partenaire"],
-  ["Sage 100", "Comptabilité et gestion commerciale", "Cloud Azure", "Sur devis", "Éditeur PA"],
+  ["Cegid XRP Flex", "Cloud et PA intégrée", "Cloud", "Sur devis", "Éditeur PA"],
+  ["Business Central", "Prix public, écosystème Microsoft", "SaaS ou sur site", "69,30 € HT/util./mois", "PA tierce via connecteur"],
   ["Archipelia", "Interlocuteur unique", "SaaS (France)", "Sur devis", "PA partenaire"],
   ["SAP Business One", "Cohérence groupe SAP", "Cloud ou sur site", "Sur devis", "Éditeur PA"],
+  ["Sage 100", "Comptabilité et gestion commerciale", "Cloud Azure", "Sur devis", "Éditeur PA"],
 ]} />
 
 

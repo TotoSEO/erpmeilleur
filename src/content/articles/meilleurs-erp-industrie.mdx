@@ -2,23 +2,23 @@
 title: "Meilleur ERP industriel en 2026 : les 8 ERP de production comparés"
 seoTitle: "Meilleur ERP industriel 2026 : classement de 8 ERP GPAO"
 excerpt: "Calcul des besoins, ordonnancement, nomenclatures, sous-traitance, traçabilité : un ERP industriel se juge à l'atelier. Voici les huit solutions qui tiennent la route en 2026, de la PME mécanique à l'ETI multi-sites."
-description: "Meilleur ERP industriel 2026 : Divalto Industry, Sylob, Sage X3, Silog, Clipper… Classement de 8 ERP de production (GPAO) par mode de production, et prix."
+description: "Meilleur ERP industriel 2026 : Divalto Industry, Sylob, Odoo, Clipper, Business Central… Classement de 8 ERP de production (GPAO) et prix."
 heroImage: "/images/meilleurs-erp-industrie.webp"
 heroAlt: "Opérateur d'usine consultant le planning de production sur une tablette"
 readingTime: "17 min"
 publishedDate: "12 octobre 2026"
-updatedDate: "16 novembre 2026"
+updatedDate: "16 décembre 2026"
 badges:
   - { label: "Classement 2026", tone: "blue", variant: "gradient" }
   - { label: "Industrie", tone: "neutral", variant: "soft", mono: true }
 ranking:
   - { name: "Divalto Industry", editor: "Divalto", anchor: "1-divalto-industry--le-plus-complet-pour-les-pme-et-eti-industrielles" }
   - { name: "Sylob", editor: "Forterro", anchor: "2-sylob--le-spécialiste-de-lusine" }
-  - { name: "Sage X3", editor: "Sage", anchor: "3-sage-x3--le-choix-des-industriels-multi-pays" }
-  - { name: "Silog", editor: "Forterro", anchor: "4-silog--lerp-industriel-français-éprouvé" }
-  - { name: "Clipper", editor: "Forterro", anchor: "5-clipper--la-référence-de-la-métallurgie" }
-  - { name: "Microsoft Dynamics 365 Business Central", editor: "Microsoft", anchor: "6-microsoft-dynamics-365-business-central--une-gpao-simple-au-prix-connu" }
-  - { name: "Odoo", editor: "Odoo SA", anchor: "7-odoo--une-gpao-modulaire" }
+  - { name: "Odoo", editor: "Odoo SA", anchor: "3-odoo--une-gpao-modulaire" }
+  - { name: "Clipper", editor: "Forterro", anchor: "4-clipper--la-référence-de-la-métallurgie" }
+  - { name: "Microsoft Dynamics 365 Business Central", editor: "Microsoft", anchor: "5-microsoft-dynamics-365-business-central--une-gpao-simple-au-prix-connu" }
+  - { name: "Sage X3", editor: "Sage", anchor: "6-sage-x3--le-choix-des-industriels-multi-pays" }
+  - { name: "Silog", editor: "Forterro", anchor: "7-silog--lerp-industriel-français-éprouvé" }
   - { name: "Infor CloudSuite Industrial", editor: "Infor", anchor: "8-infor-cloudsuite-industrial--linternational-natif-cloud" }
 faq:
   - q: "Quel est le meilleur ERP pour une PME industrielle ?"
@@ -41,15 +41,16 @@ import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import FeatureColumns from '../../components/FeatureColumns.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, vérifié le 12 octobre 2026" ranking={[
   { name: "Divalto Industry", text: "Le meilleur ERP industriel pour une PME ou une ETI dont l'activité déborde de l'atelier." },
   { name: "Sylob", text: "Le meilleur choix pour une usine pure, surtout si vous fabriquez des produits configurables." },
-  { name: "Sage X3", text: "Le bon calibre pour une ETI industrielle internationale." },
-  { name: "Silog", text: "Une valeur sûre pour les sous-traitants industriels, à condition de bien cadrer le mode de déploiement." },
+  { name: "Odoo", text: "Une bonne porte d'entrée pour un petit atelier, moins pour une usine aux processus complexes." },
   { name: "Clipper", text: "Le spécialiste à rencontrer si votre atelier découpe, plie, soude ou usine." },
   { name: "Microsoft Dynamics 365 Business Central", text: "Pertinent pour une production simple au sein d'une PME généraliste." },
-  { name: "Odoo", text: "Une bonne porte d'entrée pour un petit atelier, moins pour une usine aux processus complexes." },
+  { name: "Sage X3", text: "Le bon calibre pour une ETI industrielle internationale." },
+  { name: "Silog", text: "Une valeur sûre pour les sous-traitants industriels, à condition de bien cadrer le mode de déploiement." },
   { name: "Infor CloudSuite Industrial", text: "À envisager pour un groupe industriel international." },
 ]} note="Le premier critère de choix est votre mode de production : à l'affaire, à la commande, sur stock, en série ou en process." />
 
@@ -62,11 +63,11 @@ Mais un ERP industriel se juge à l'atelier, pas sur une plaquette. Les fonction
 <RankingList title="Notre classement industrie 2026" items={[
   { name: "Divalto Industry", anchor: "1-divalto-industry--le-plus-complet-pour-les-pme-et-eti-industrielles", note: "Le plus complet pour les PME et ETI industrielles aux activités multiples." },
   { name: "Sylob", anchor: "2-sylob--le-spécialiste-de-lusine", note: "Le spécialiste de l'usine, configurateur et planification avancée compris." },
-  { name: "Sage X3", anchor: "3-sage-x3--le-choix-des-industriels-multi-pays", note: "Le choix des industriels multi-pays, en discret comme en process." },
-  { name: "Silog", anchor: "4-silog--lerp-industriel-français-éprouvé", note: "Un ERP industriel français éprouvé, du configurateur à l'EDI automobile." },
-  { name: "Clipper", anchor: "5-clipper--la-référence-de-la-métallurgie", note: "La référence de la métallurgie, de la tôlerie et de l'usinage." },
-  { name: "Microsoft Dynamics 365 Business Central", anchor: "6-microsoft-dynamics-365-business-central--une-gpao-simple-au-prix-connu", note: "La fabrication en version Premium, pour une production simple." },
-  { name: "Odoo", anchor: "7-odoo--une-gpao-modulaire", note: "Une GPAO modulaire pour les ateliers en croissance." },
+  { name: "Odoo", anchor: "3-odoo--une-gpao-modulaire", note: "Une GPAO modulaire pour les ateliers en croissance." },
+  { name: "Clipper", anchor: "4-clipper--la-référence-de-la-métallurgie", note: "La référence de la métallurgie, de la tôlerie et de l'usinage." },
+  { name: "Microsoft Dynamics 365 Business Central", anchor: "5-microsoft-dynamics-365-business-central--une-gpao-simple-au-prix-connu", note: "La fabrication en version Premium, pour une production simple." },
+  { name: "Sage X3", anchor: "6-sage-x3--le-choix-des-industriels-multi-pays", note: "Le choix des industriels multi-pays, en discret comme en process." },
+  { name: "Silog", anchor: "7-silog--lerp-industriel-français-éprouvé", note: "Un ERP industriel français éprouvé, du configurateur à l'EDI automobile." },
   { name: "Infor CloudSuite Industrial", anchor: "8-infor-cloudsuite-industrial--linternational-natif-cloud", note: "Un ERP industriel international, natif cloud." },
 ]} />
 
@@ -83,11 +84,18 @@ Avant de passer aux fiches, voici la grille avec laquelle nous avons lu chaque s
 
 Un dernier point, souvent décisif : **le mode de production**. Production à la commande, sur stock, à l'affaire, unitaire, en série, en process… Certains ERP excellent dans un mode et peinent dans les autres. Si vous en combinez plusieurs, ce qui est fréquent dans les PME, posez la question très tôt. Pour un rappel sur la façon dont tout cela s'articule, voyez notre guide sur [le module de production (GPAO)](/erp-production-gpao/).
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure l'adéquation au métier, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-industrie" />
+
 ## Les 8 ERP industriels en détail
 
 ### 1. Divalto Industry : le plus complet pour les PME et ETI industrielles
 
-<RankCard rank={1} highlight name="Divalto Industry" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Plan de charge d'un centre de production dans Divalto Industry" badge="Notre choix industrie" bestFor="Les PME et ETI industrielles qui fabriquent à la commande, à l'affaire ou en série, et gèrent aussi négoce, SAV ou maintenance." specs={[
+<RankCard rank={1} highlight name="Divalto Industry" badge="Notre choix industrie" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Plan de charge d'un centre de production dans Divalto Industry" bestFor="Les PME et ETI industrielles qui fabriquent à la commande, à l'affaire ou en série, et gèrent aussi négoce, SAV ou maintenance." specs={[
   { label: "Modes de production", value: "Commande, stock, affaire, unitaire, série" },
   { label: "Déploiement", value: "SaaS (France) ou sur site" },
   { label: "Prix public", value: "Dès 80 €/utilisateur/mois" },
@@ -119,49 +127,32 @@ Sylob ne fait que de l'industrie, depuis 1991. L'éditeur né à Albi, propriét
 
 Sa couverture est l'une des plus profondes de ce classement côté atelier : CAO et données techniques, **configurateur**, calcul des besoins, **planification avancée (APS)**, suivi d'atelier, qualité et traçabilité, maintenance, gestion des compétences. L'éditeur pousse aussi des briques d'IA et d'IoT. L'ERP est cloud-natif, hébergé chez AWS, et ses tarifs sont publics : 80 € HT par utilisateur et par mois en Essentiel, 125 € HT en Avancé, l'offre Expert étant sur devis.
 
-Pourquoi deuxième ? Sylob couvre aussi le SAV, la logistique et le négoce industriel, mais il reste avant tout centré sur la production. Divalto propose en plus des versions dédiées au négoce (avec WMS natif) et au service terrain, un avantage pour les PME dont ces activités pèsent lourd.
+Sa note globale, 4,45 sur 5, s'explique ainsi : Sylob couvre aussi le SAV, la logistique et le négoce industriel, mais il reste avant tout centré sur la production. Divalto propose en plus des versions dédiées au négoce (avec WMS natif) et au service terrain, un avantage pour les PME dont ces activités pèsent lourd.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Configurateur et planification avancée intégrés", "Une expertise sectorielle très large dans l'industrie", "Des prix publics" ]} cons={[ "Centré d'abord sur la production", "Pas de plateforme agréée en propre (partenariat Esker)" ]} />
 
 **Notre verdict.** Le meilleur choix pour une usine pure, surtout si vous fabriquez des produits configurables.
 
-### 3. Sage X3 : le choix des industriels multi-pays
+### 3. Odoo : une GPAO modulaire
 
-<RankCard rank={3} name="Sage X3" editor="Sage" origin="Royaume-Uni (origine française)" image="/images/erp/sage-x3.webp" credit="© Sage" imageAlt="Interface de Sage X3" bestFor="Les ETI industrielles qui produisent dans plusieurs pays, en discret, en process ou en mixte." specs={[
-  { label: "Production", value: "Discrète, process et mixte" },
-  { label: "Déploiement", value: "Cloud ou sur site" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "Sage est plateforme agréée" },
+<RankCard rank={3} name="Odoo" editor="Odoo SA" origin="Belgique" image="/images/erp/odoo.webp" credit="© Odoo" imageAlt="Interface d'Odoo" bestFor="Les ateliers en croissance qui veulent ajouter la fabrication à un ERP modulaire." specs={[
+  { label: "Production", value: "Fabrication, PLM, qualité (Enterprise)" },
+  { label: "Déploiement", value: "Online, Odoo.sh, sur site" },
+  { label: "Prix public", value: "Par utilisateur, selon le plan" },
+  { label: "Facture électronique", value: "Odoo est plateforme agréée" },
 ]} />
 
-Sage X3 prend en charge la production discrète, la production de process et les modèles mixtes, avec une gestion fine des lots et des numéros de série. Pour un industriel qui fabrique à la fois des produits assemblés et des produits formulés, c'est un atout rare. L'outil gère aussi nativement le multi-sociétés, le multi-devises et le multi-pays, d'où sa popularité auprès des ETI qui ont des usines ou des filiales à l'étranger.
+Odoo propose une application de fabrication qui gère les nomenclatures et les ordres de fabrication, complétée dans l'édition Enterprise par la planification d'atelier, le PLM, le contrôle qualité et la lecture de codes-barres. Pour un petit industriel qui démarre avec la vente et les stocks et veut ajouter la production ensuite, la progression est naturelle.
 
-Sage le décrit comme conçu « pour les entreprises qui ont atteint les limites des ERP généralistes ». C'est juste, mais cela se paie : le prix est sur devis, le projet passe par un partenaire, et certaines nouvelles fonctions de planification de production sont livrées via l'écosystème de partenaires.
+Attention : ces fonctions avancées ne sont pas dans l'édition Community, et un atelier complexe demandera un intégrateur rompu à l'industrie.
 
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Discret, process et mixte dans le même outil", "Multi-pays et multi-sociétés en standard", "Sage est plateforme agréée" ]} cons={[ "Prix sur devis", "Surdimensionné pour une PME mono-site" ]} />
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une montée en puissance progressive", "Plateforme agréée en propre" ]} cons={[ "Planification, PLM et qualité réservés à Enterprise", "Une profondeur industrielle inférieure aux spécialistes" ]} />
 
-**Notre verdict.** Le bon calibre pour une ETI industrielle internationale. Pour une PME française, les deux premiers du classement sont plus adaptés.
+**Notre verdict.** Une bonne porte d'entrée pour un petit atelier, moins pour une usine aux processus complexes.
 
-### 4. Silog : l'ERP industriel français éprouvé
+### 4. Clipper : la référence de la métallurgie
 
-<RankCard rank={4} name="Silog" editor="Forterro" origin="France" image="/images/erp/silog.webp" credit="© Silog" imageAlt="Interface de l'ERP Silog" bestFor="Les PME industrielles françaises, y compris les sous-traitants automobiles qui échangent en EDI." specs={[
-  { label: "Points forts", value: "Configurateur, EDI Odette/Galia" },
-  { label: "Secteurs", value: "Mécanique, plasturgie, agro, aéro…" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "PA partenaire via Forterro" },
-]} />
-
-Créé en 1984, Silog fait lui aussi partie du groupe Forterro depuis 2018. Il se présente comme un « véritable ERP au service des PME industrielles françaises » et couvre un large éventail de secteurs, de la mécanique à l'agroalimentaire en passant par la fonderie et la menuiserie.
-
-Ses modules suivent le cycle industriel complet : données techniques, ventes, achats, stocks, GPAO et calcul des besoins, configurateur, SAV, maintenance, gestion d'affaires, finance, BI et un outil de planification. Son support des normes EDI Odette et Galia est précieux pour les sous-traitants de l'automobile. En revanche, l'éditeur communique peu sur le mode de déploiement, un point à éclaircir en rendez-vous. Pour la facturation électronique, Forterro indique s'appuyer sur un partenaire plateforme reconnu, vraisemblablement Esker, partenaire du groupe.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une couverture industrielle complète", "EDI Odette et Galia pour les sous-traitants", "Une longue expérience des PME françaises" ]} cons={[ "Peu d'informations publiques sur le mode de déploiement", "Pas de prix public" ]} />
-
-**Notre verdict.** Une valeur sûre pour les sous-traitants industriels, à condition de bien cadrer le mode de déploiement.
-
-### 5. Clipper : la référence de la métallurgie
-
-<RankCard rank={5} name="Clipper" editor="Forterro" origin="France" image="/images/erp/clipper.webp" credit="© Clipper" imageAlt="Interface de l'ERP Clipper" bestFor="Les TPE et PME de la métallurgie, de la chaudronnerie, de la tôlerie, du décolletage et de l'usinage." specs={[
+<RankCard rank={4} name="Clipper" editor="Forterro" origin="France" image="/images/erp/clipper.webp" credit="© Clipper" imageAlt="Interface de l'ERP Clipper" bestFor="Les TPE et PME de la métallurgie, de la chaudronnerie, de la tôlerie, du décolletage et de l'usinage." specs={[
   { label: "Déploiement", value: "Sur site, option cloud" },
   { label: "Clients", value: "Plus de 2 000 TPE et PME" },
   { label: "Prix affiché", value: "À partir de 4 000 € pour 3 utilisateurs" },
@@ -176,9 +167,9 @@ L'éditeur affiche un tarif d'entrée « à partir de 4 000 € pour 3 utilisate
 
 **Notre verdict.** Le spécialiste à rencontrer si votre atelier découpe, plie, soude ou usine.
 
-### 6. Microsoft Dynamics 365 Business Central : une GPAO simple, au prix connu
+### 5. Microsoft Dynamics 365 Business Central : une GPAO simple, au prix connu
 
-<RankCard rank={6} name="Microsoft Dynamics 365 Business Central" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365 Business Central" bestFor="Les PME à la production simple (assemblage, fabrication légère) qui veulent un budget prévisible." specs={[
+<RankCard rank={5} name="Microsoft Dynamics 365 Business Central" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365 Business Central" bestFor="Les PME à la production simple (assemblage, fabrication légère) qui veulent un budget prévisible." specs={[
   { label: "Production", value: "Incluse en licence Premium" },
   { label: "Déploiement", value: "SaaS ou sur site" },
   { label: "Prix public", value: "95,30 € HT/utilisateur/mois (Premium)" },
@@ -191,22 +182,39 @@ Business Central intègre la fabrication dans sa licence Premium, à 95,30 € H
 
 **Notre verdict.** Pertinent pour une production simple au sein d'une PME généraliste. Insuffisant seul pour un atelier exigeant.
 
-### 7. Odoo : une GPAO modulaire
+### 6. Sage X3 : le choix des industriels multi-pays
 
-<RankCard rank={7} name="Odoo" editor="Odoo SA" origin="Belgique" image="/images/erp/odoo.webp" credit="© Odoo" imageAlt="Interface d'Odoo" bestFor="Les ateliers en croissance qui veulent ajouter la fabrication à un ERP modulaire." specs={[
-  { label: "Production", value: "Fabrication, PLM, qualité (Enterprise)" },
-  { label: "Déploiement", value: "Online, Odoo.sh, sur site" },
-  { label: "Prix public", value: "Par utilisateur, selon le plan" },
-  { label: "Facture électronique", value: "Odoo est plateforme agréée" },
+<RankCard rank={6} name="Sage X3" editor="Sage" origin="Royaume-Uni (origine française)" image="/images/erp/sage-x3.webp" credit="© Sage" imageAlt="Interface de Sage X3" bestFor="Les ETI industrielles qui produisent dans plusieurs pays, en discret, en process ou en mixte." specs={[
+  { label: "Production", value: "Discrète, process et mixte" },
+  { label: "Déploiement", value: "Cloud ou sur site" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "Sage est plateforme agréée" },
 ]} />
 
-Odoo propose une application de fabrication qui gère les nomenclatures et les ordres de fabrication, complétée dans l'édition Enterprise par la planification d'atelier, le PLM, le contrôle qualité et la lecture de codes-barres. Pour un petit industriel qui démarre avec la vente et les stocks et veut ajouter la production ensuite, la progression est naturelle.
+Sage X3 prend en charge la production discrète, la production de process et les modèles mixtes, avec une gestion fine des lots et des numéros de série. Pour un industriel qui fabrique à la fois des produits assemblés et des produits formulés, c'est un atout rare. L'outil gère aussi nativement le multi-sociétés, le multi-devises et le multi-pays, d'où sa popularité auprès des ETI qui ont des usines ou des filiales à l'étranger.
 
-Attention : ces fonctions avancées ne sont pas dans l'édition Community, et un atelier complexe demandera un intégrateur rompu à l'industrie.
+Sage le décrit comme conçu « pour les entreprises qui ont atteint les limites des ERP généralistes ». C'est juste, mais cela se paie : le prix est sur devis, le projet passe par un partenaire, et certaines nouvelles fonctions de planification de production sont livrées via l'écosystème de partenaires.
 
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une montée en puissance progressive", "Plateforme agréée en propre" ]} cons={[ "Planification, PLM et qualité réservés à Enterprise", "Une profondeur industrielle inférieure aux spécialistes" ]} />
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Discret, process et mixte dans le même outil", "Multi-pays et multi-sociétés en standard", "Sage est plateforme agréée" ]} cons={[ "Prix sur devis", "Surdimensionné pour une PME mono-site" ]} />
 
-**Notre verdict.** Une bonne porte d'entrée pour un petit atelier, moins pour une usine aux processus complexes.
+**Notre verdict.** Le bon calibre pour une ETI industrielle internationale. Pour une PME française, Divalto Industry et Sylob sont plus adaptés.
+
+### 7. Silog : l'ERP industriel français éprouvé
+
+<RankCard rank={7} name="Silog" editor="Forterro" origin="France" image="/images/erp/silog.webp" credit="© Silog" imageAlt="Interface de l'ERP Silog" bestFor="Les PME industrielles françaises, y compris les sous-traitants automobiles qui échangent en EDI." specs={[
+  { label: "Points forts", value: "Configurateur, EDI Odette/Galia" },
+  { label: "Secteurs", value: "Mécanique, plasturgie, agro, aéro…" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "PA partenaire via Forterro" },
+]} />
+
+Créé en 1984, Silog fait lui aussi partie du groupe Forterro depuis 2018. Il se présente comme un « véritable ERP au service des PME industrielles françaises » et couvre un large éventail de secteurs, de la mécanique à l'agroalimentaire en passant par la fonderie et la menuiserie.
+
+Ses modules suivent le cycle industriel complet : données techniques, ventes, achats, stocks, GPAO et calcul des besoins, configurateur, SAV, maintenance, gestion d'affaires, finance, BI et un outil de planification. Son support des normes EDI Odette et Galia est précieux pour les sous-traitants de l'automobile. En revanche, l'éditeur communique peu sur le mode de déploiement, un point à éclaircir en rendez-vous. Pour la facturation électronique, Forterro indique s'appuyer sur un partenaire plateforme reconnu, vraisemblablement Esker, partenaire du groupe.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une couverture industrielle complète", "EDI Odette et Galia pour les sous-traitants", "Une longue expérience des PME françaises" ]} cons={[ "Peu d'informations publiques sur le mode de déploiement", "Pas de prix public" ]} />
+
+**Notre verdict.** Une valeur sûre pour les sous-traitants industriels, à condition de bien cadrer le mode de déploiement.
 
 ### 8. Infor CloudSuite Industrial : l'international natif cloud
 
@@ -230,11 +238,11 @@ C'est un outil puissant, mais pensé d'abord pour l'international. En France, le
 <DataTable sites caption="ERP pour l'industrie : comparatif (informations vérifiées le 12 octobre 2026)" columns={["ERP", "Idéal pour", "Configurateur", "Déploiement", "Prix public"]} rows={[
   { 0: "Divalto Industry", 1: "PME/ETI multi-activités, production à l'affaire", 2: "Non mis en avant", 3: "SaaS ou sur site", 4: "Dès 80 €/util./mois", _best: true },
   ["Sylob", "Usine pure, produits configurables", "Oui", "Cloud", "80 à 125 € HT/util./mois"],
-  ["Sage X3", "ETI multi-pays, discret et process", "Non détaillé", "Cloud ou sur site", "Sur devis"],
-  ["Silog", "Sous-traitance, EDI automobile", "Oui", "Non précisé", "Sur devis"],
+  ["Odoo", "Petit atelier en croissance", "Non détaillé", "Online, Odoo.sh, sur site", "Par utilisateur"],
   ["Clipper", "Métallurgie, tôlerie, usinage", "Non détaillé", "Sur site, option cloud", "Dès 4 000 € / 3 util."],
   ["Business Central", "Production simple", "Non", "SaaS ou sur site", "95,30 € HT/util./mois"],
-  ["Odoo", "Petit atelier en croissance", "Non détaillé", "Online, Odoo.sh, sur site", "Par utilisateur"],
+  ["Sage X3", "ETI multi-pays, discret et process", "Non détaillé", "Cloud ou sur site", "Sur devis"],
+  ["Silog", "Sous-traitance, EDI automobile", "Oui", "Non précisé", "Sur devis"],
   ["Infor CSI", "Groupes internationaux", "Non détaillé", "Cloud (AWS)", "Sur devis"],
 ]} />
 

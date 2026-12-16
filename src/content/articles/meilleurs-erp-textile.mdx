@@ -2,19 +2,20 @@
 title: "Meilleur ERP pour le textile et l'habillement en 2026 : le classement des 8 solutions"
 seoTitle: "Meilleur ERP textile 2026 : classement de 8 logiciels"
 excerpt: "Tailles et coloris, laize et bain, façonniers, collections, loi AGEC et facture électronique : une entreprise du textile et de l'habillement demande beaucoup à son ERP. Voici les huit solutions qui tiennent la route en 2026."
-description: "ERP textile 2026 : Divalto Fashion, Cegid Orli, Proginov, Dynamics 365 + K3, Sylob, SAP, Odoo, Datatex. Tailles, coloris, façonnage, prix comparés."
+description: "ERP textile 2026 : Divalto Fashion, Odoo, Cegid Orli, Sylob, Proginov, SAP, Dynamics 365 + K3, Datatex. Tailles, coloris, façonnage, prix comparés."
 heroImage: "/images/meilleurs-erp-textile.webp"
 heroAlt: "Visuel du classement des ERP pour le textile, l'habillement et la mode"
 readingTime: "15 min"
+updatedDate: "16 décembre 2026"
 publishedDate: "8 décembre 2026"
 ranking:
   - { name: "Divalto Fashion", editor: "Divalto", anchor: "1-divalto-fashion--lerp-des-confectionneurs-et-des-façonniers" }
-  - { name: "Cegid Orli", editor: "Cegid", anchor: "2-cegid-orli--lerp-saas-100--mode-des-marques" }
-  - { name: "Proginov ERP Textile", editor: "Proginov", anchor: "3-proginov-erp-textile--du-fabricant-à-la-boutique-tailles-et-coloris-dans-chaque-écran" }
-  - { name: "Microsoft Dynamics 365 avec K3", editor: "Microsoft et K3", anchor: "4-microsoft-dynamics-365-avec-k3--la-mode-dans-lécosystème-microsoft" }
-  - { name: "Sylob", editor: "Forterro", anchor: "5-sylob--le-spécialiste-du-linge-de-maison-et-de-la-literie" }
+  - { name: "Odoo", editor: "Odoo SA", anchor: "2-odoo--la-porte-dentrée-souple-des-ateliers-et-des-petites-marques" }
+  - { name: "Cegid Orli", editor: "Cegid", anchor: "3-cegid-orli--lerp-saas-100--mode-des-marques" }
+  - { name: "Sylob", editor: "Forterro", anchor: "4-sylob--le-spécialiste-du-linge-de-maison-et-de-la-literie" }
+  - { name: "Proginov ERP Textile", editor: "Proginov", anchor: "5-proginov-erp-textile--du-fabricant-à-la-boutique-tailles-et-coloris-dans-chaque-écran" }
   - { name: "SAP S/4HANA pour la mode", editor: "SAP", anchor: "6-sap-s4hana-pour-la-mode--la-plateforme-des-groupes-intégrés" }
-  - { name: "Odoo", editor: "Odoo SA", anchor: "7-odoo--la-porte-dentrée-souple-des-ateliers-et-des-petites-marques" }
+  - { name: "Microsoft Dynamics 365 avec K3", editor: "Microsoft et K3", anchor: "7-microsoft-dynamics-365-avec-k3--la-mode-dans-lécosystème-microsoft" }
   - { name: "Datatex NOW", editor: "Datatex", anchor: "8-datatex-now--de-la-fibre-au-vêtement-pour-lamont-textile" }
 faq:
   - q: "Quel est le meilleur ERP pour le textile ?"
@@ -39,15 +40,16 @@ import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import FeatureColumns from '../../components/FeatureColumns.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, vérifié le 8 décembre 2026" ranking={[
   { name: "Divalto Fashion", text: "Le meilleur ERP pour un confectionneur ou un façonnier français : tailles, laize, bain et sous-traitance gérés jusqu'à l'atelier." },
-  { name: "Cegid Orli", text: "Le meilleur choix pour une marque de mode qui pilote collections, sourcing et ventes B2B." },
-  { name: "Proginov ERP Textile", text: "L'ERP français le plus complet du fabricant à la boutique, tailles et coloris dans chaque écran." },
-  { name: "Microsoft Dynamics 365 avec K3", text: "Le bon choix pour une marque ou un grossiste déjà installé dans l'écosystème Microsoft." },
-  { name: "Sylob", text: "Le spécialiste du linge de maison et de la literie, avec des prix publics." },
-  { name: "SAP S/4HANA pour la mode", text: "Pour les groupes qui réunissent production textile, commerce de gros et magasins." },
   { name: "Odoo", text: "Une porte d'entrée souple pour un atelier ou une petite marque, à condition de bien choisir son intégrateur." },
+  { name: "Cegid Orli", text: "Le meilleur choix pour une marque de mode qui pilote collections, sourcing et ventes B2B." },
+  { name: "Sylob", text: "Le spécialiste du linge de maison et de la literie, avec des prix publics." },
+  { name: "Proginov ERP Textile", text: "L'ERP français le plus complet du fabricant à la boutique, tailles et coloris dans chaque écran." },
+  { name: "SAP S/4HANA pour la mode", text: "Pour les groupes qui réunissent production textile, commerce de gros et magasins." },
+  { name: "Microsoft Dynamics 365 avec K3", text: "Le bon choix pour une marque ou un grossiste déjà installé dans l'écosystème Microsoft." },
   { name: "Datatex NOW", text: "Le spécialiste international de l'amont textile, sans implantation en France." },
 ]} note="Traçabilité AGEC, invendus, facture électronique : trois sujets à inscrire dans votre cahier des charges dès 2027." />
 
@@ -61,12 +63,12 @@ Nous avons donc cherché des ERP qui comprennent ces métiers, du modèle décli
 
 <RankingList title="Notre classement textile 2026" items={[
   { name: "Divalto Fashion", anchor: "1-divalto-fashion--lerp-des-confectionneurs-et-des-façonniers", note: "Tailles, laize, bain, sous-traitance multi-façonniers et déclaration de production, en SaaS hébergé en France." },
-  { name: "Cegid Orli", anchor: "2-cegid-orli--lerp-saas-100--mode-des-marques", note: "L'ERP SaaS 100 % mode des marques : collections, sourcing, production, B2B." },
-  { name: "Proginov ERP Textile", anchor: "3-proginov-erp-textile--du-fabricant-à-la-boutique-tailles-et-coloris-dans-chaque-écran", note: "Tailles et coloris natifs, saisons, EDI, e-commerce et magasins intégrés." },
-  { name: "Microsoft Dynamics 365 avec K3", anchor: "4-microsoft-dynamics-365-avec-k3--la-mode-dans-lécosystème-microsoft", note: "L'extension mode K3 sur Business Central ou Dynamics 365 Supply Chain." },
-  { name: "Sylob", anchor: "5-sylob--le-spécialiste-du-linge-de-maison-et-de-la-literie", note: "Linge de maison et literie : configurateur, lots de tissus, bains de teinture." },
+  { name: "Odoo", anchor: "2-odoo--la-porte-dentrée-souple-des-ateliers-et-des-petites-marques", note: "Packages fabrication textile et magasin de vêtements, à adapter avec un intégrateur." },
+  { name: "Cegid Orli", anchor: "3-cegid-orli--lerp-saas-100--mode-des-marques", note: "L'ERP SaaS 100 % mode des marques : collections, sourcing, production, B2B." },
+  { name: "Sylob", anchor: "4-sylob--le-spécialiste-du-linge-de-maison-et-de-la-literie", note: "Linge de maison et literie : configurateur, lots de tissus, bains de teinture." },
+  { name: "Proginov ERP Textile", anchor: "5-proginov-erp-textile--du-fabricant-à-la-boutique-tailles-et-coloris-dans-chaque-écran", note: "Tailles et coloris natifs, saisons, EDI, e-commerce et magasins intégrés." },
   { name: "SAP S/4HANA pour la mode", anchor: "6-sap-s4hana-pour-la-mode--la-plateforme-des-groupes-intégrés", note: "Styles, couleurs, tailles et saisons pour les groupes intégrés." },
-  { name: "Odoo", anchor: "7-odoo--la-porte-dentrée-souple-des-ateliers-et-des-petites-marques", note: "Packages fabrication textile et magasin de vêtements, à adapter avec un intégrateur." },
+  { name: "Microsoft Dynamics 365 avec K3", anchor: "7-microsoft-dynamics-365-avec-k3--la-mode-dans-lécosystème-microsoft", note: "L'extension mode K3 sur Business Central ou Dynamics 365 Supply Chain." },
   { name: "Datatex NOW", anchor: "8-datatex-now--de-la-fibre-au-vêtement-pour-lamont-textile", note: "De la fibre au vêtement : l'ERP des filatures, tissages et ennoblisseurs." },
 ]} />
 
@@ -85,11 +87,18 @@ Un ERP qui gère bien des vis ou des palettes n'est pas forcément à l'aise ave
 
 Pour cadrer ces attentes avant de consulter les éditeurs, nos guides sur [le choix d'un ERP](/comment-choisir-un-erp/) et sur [le cahier des charges](/cahier-des-charges-erp/) vous aideront à formuler des exigences vérifiables en démonstration.
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure l'adéquation au métier, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-textile" />
+
 ## Les 8 ERP pour le textile en détail
 
 ### 1. Divalto Fashion : l'ERP des confectionneurs et des façonniers
 
-<RankCard rank={1} highlight name="Divalto Fashion" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto" badge="Notre choix textile" bestFor="Les confectionneurs, façonniers et fabricants de vêtements, de lingerie, de maillots de bain, de chaussures et de vêtements professionnels." specs={[
+<RankCard rank={1} highlight name="Divalto Fashion" badge="Notre choix textile" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto" bestFor="Les confectionneurs, façonniers et fabricants de vêtements, de lingerie, de maillots de bain, de chaussures et de vêtements professionnels." specs={[
   { label: "Couverture", value: "Tailles, laize, bain, nomenclatures, sous-traitance" },
   { label: "Déploiement", value: "SaaS, données hébergées en France" },
   { label: "Prix public", value: "Dès 80 €/utilisateur/mois (Divalto industry)" },
@@ -98,7 +107,7 @@ Pour cadrer ces attentes avant de consulter les éditeurs, nos guides sur [le ch
 
 Divalto Fashion est la solution métier textile construite sur l'ERP Divalto, un « progiciel enrichi de fonctions métier » selon l'éditeur alsacien. Elle s'adresse aux façonniers et aux fabricants de vêtements, de vêtements de luxe, de lingerie, de maillots de bain, de chaussures et de vêtements professionnels. C'est la plus « atelier » du classement : variantes d'article par taille, couleur, profondeur, numéro de laize et numéro de bain, grille de coefficients pour les articles gradables, configurateur qui génère la référence selon la collection, le modèle ou la marque du client.
 
-Pourquoi la première place ? Parce que la page détaille ce qui fait le quotidien d'un confectionneur et que les ERP orientés marques survolent. Les nomenclatures se déclinent par taille, couleur et profondeur, avec des quantités de composants qui varient selon la taille, des pourcentages de perte et la laize par référence. La fabrication à la commande choisit son circuit, interne ou sous-traité ; les opérations de coupe et de montage peuvent être confiées à plusieurs sous-traitants, et les matières sont consommées dans le dépôt du façonnier. Un bon de regroupement permet une seule déclaration de temps par opération, répartie ensuite au prorata sur chaque ordre de fabrication ; la liste de préparation pointe les matières par lot, laize et bain ; la déclaration journalière gère les consommations, le bon du premier coût et les retouches. Les affaires suivent les étapes de chaque collection, du bureau d'études au prototype puis à la fabrication, avec un bilan des temps.
+Sa note globale, 4,85 sur 5, s'explique ainsi : la page détaille ce qui fait le quotidien d'un confectionneur et que les ERP orientés marques survolent. Les nomenclatures se déclinent par taille, couleur et profondeur, avec des quantités de composants qui varient selon la taille, des pourcentages de perte et la laize par référence. La fabrication à la commande choisit son circuit, interne ou sous-traité ; les opérations de coupe et de montage peuvent être confiées à plusieurs sous-traitants, et les matières sont consommées dans le dépôt du façonnier. Un bon de regroupement permet une seule déclaration de temps par opération, répartie ensuite au prorata sur chaque ordre de fabrication ; la liste de préparation pointe les matières par lot, laize et bain ; la déclaration journalière gère les consommations, le bon du premier coût et les retouches. Les affaires suivent les étapes de chaque collection, du bureau d'études au prototype puis à la fabrication, avec un bilan des temps.
 
 Deux clients textiles sont publiés par l'éditeur. DMC, leader mondial du fil à broder installé à Mulhouse, utilise Divalto depuis 2009 avec 114 utilisateurs, pour plus de 25 000 références et 50 millions d'euros de chiffre d'affaires, et migre vers le SaaS. Balas Textile, spécialiste des textiles techniques pour la défense et le luxe, a déployé une solution métier textile basée sur l'ERP Divalto en SaaS avec Sig-aL, partenaire spécialisé. Le SaaS est hébergé en France pour les clients européens, l'éditeur est certifié ISO 27001 et ISO 9001, et la plateforme agréée Docoon est connectée nativement pour la facture électronique. Divalto ne publie pas de prix propre à Fashion ; l'ERP Divalto industry, qui porte la gestion de production, démarre à 80 € par utilisateur et par mois (tarif au 1er janvier 2026, abonnement à la plateforme et options en sus). Les limites : la page Fashion ne parle ni de saisons au sens du commerce de détail, ni de saisie des commandes en grille taille par coloris, ni de PLM, ni d'e-commerce ; l'EDI et l'interface avec Magento ou PrestaShop figurent sur d'autres pages Divalto. Le déploiement passe par un partenaire, à choisir parmi ceux qui ont ce métier.
 
@@ -106,9 +115,26 @@ Deux clients textiles sont publiés par l'éditeur. DMC, leader mondial du fil �
 
 **Notre verdict.** Le meilleur ERP pour une entreprise française qui fabrique ou façonne, de l'atelier de confection au fabricant de textiles techniques. Une marque qui ne produit pas elle-même comparera avec Cegid Orli.
 
-### 2. Cegid Orli : l'ERP SaaS 100 % mode des marques
+### 2. Odoo : la porte d'entrée souple des ateliers et des petites marques
 
-<RankCard rank={2} name="Cegid Orli" editor="Cegid" origin="France (Lyon)" bestFor="Les marques de mode, de textile et de luxe qui structurent leurs collections et font produire chez des sous-traitants." specs={[
+<RankCard rank={2} name="Odoo" editor="Odoo SA" origin="Belgique" bestFor="Les ateliers, les petits fabricants et les boutiques qui veulent démarrer vite et faire évoluer leur ERP." specs={[
+  { label: "Packages", value: "Fabrication textile, magasin de vêtements" },
+  { label: "Déploiement", value: "Odoo Online, Odoo.sh ou sur site" },
+  { label: "Prix public", value: "Grille publique par utilisateur et par mois" },
+  { label: "Facture électronique", value: "Odoo est plateforme agréée" },
+]} />
+
+Odoo propose deux packages sectoriels. « Fabrication textile » vise les producteurs textiles, fabricants de tapis et producteurs de maroquinerie : devis, conception des produits, expédition des échantillons, ordres de production, nomenclatures, application Atelier pour valider chaque étape de production et de qualité, suivi des lots et des colis, achats et sous-traitance. « Magasin de vêtements » s'adresse aux détaillants, avec une grille de variantes par taille et couleur, la lecture de codes-barres RFID, le point de vente et l'e-commerce.
+
+Sa note globale, 4,15 sur 5, tient à ses prix publics, à son statut de plateforme agréée et à ses packages dédiés au textile. Ses limites : le package textile, qui exige l'édition Enterprise, repose sur plusieurs applications, dont Studio, et sur du code de paramétrage, ce qui entraîne selon Odoo lui-même des frais de maintenance ; et aucune fonction de laize ou de bain n'est annoncée. La réussite dépend beaucoup de l'intégrateur.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Packages fabrication textile et magasin de vêtements prêts à l'emploi", "Grille de variantes, RFID, point de vente et e-commerce", "Odoo est plateforme agréée" ]} cons={[ "Package textile fondé sur Studio et du code, avec des frais de maintenance", "Ni laize ni bain de teinture annoncés", "Réussite très dépendante de l'intégrateur" ]} />
+
+**Notre verdict.** Une bonne porte d'entrée pour un atelier ou une petite marque, à condition de choisir un intégrateur qui connaît le textile.
+
+### 3. Cegid Orli : l'ERP SaaS 100 % mode des marques
+
+<RankCard rank={3} name="Cegid Orli" editor="Cegid" origin="France (Lyon)" bestFor="Les marques de mode, de textile et de luxe qui structurent leurs collections et font produire chez des sous-traitants." specs={[
   { label: "Références", value: "Lacoste, The Kooples, Millet, Fusalp…" },
   { label: "Déploiement", value: "SaaS" },
   { label: "Prix public", value: "Sur devis" },
@@ -117,49 +143,15 @@ Deux clients textiles sont publiés par l'éditeur. DMC, leader mondial du fil �
 
 Cegid présente Orli comme « un ERP SaaS 100 % fashion qui couvre toute la chaîne de valeur : structuration des collections, sourcing, production, sous-traitance, logistique et négoce BtoB », dédié aux marques de mode, de textile et de luxe. Les articles se gèrent au niveau du modèle, avec des nomenclatures et des données techniques qui ne se répètent pas pour chaque taille et des commandes saisies sur une ligne aux quantités ventilées par taille. La structuration des collections permet d'élaborer prix de revient et prix de vente cibles, la production et la sous-traitance suivent les besoins en matières, l'avancement et les retards, et un rétroplanning automatique cadre chaque saison. Côté ventes, Orli s'interface avec les plateformes e-commerce et le logiciel de caisse omnicanal, et gère la prise d'ordre en ligne ou en showroom.
 
-Pourquoi la deuxième place ? Pour la profondeur de son approche marque et des références qui parlent d'elles-mêmes : Lacoste, The Kooples, Millet, Balibaris, Banana Moon, Carreblanc, Fusalp, et un témoignage du Temps des Cerises. Mais l'atelier est moins détaillé que chez Divalto : rien sur les ordres de fabrication par opération, la laize ou le bain. Le prix n'est pas publié. Cegid est plateforme agréée et annonce un accès gratuit à sa plateforme depuis ses solutions de gestion, sans détailler publiquement le raccordement d'Orli.
+Sa note globale, 4,05 sur 5, s'explique par la profondeur de son approche marque et des références qui parlent d'elles-mêmes : Lacoste, The Kooples, Millet, Balibaris, Banana Moon, Carreblanc, Fusalp, et un témoignage du Temps des Cerises. Mais l'atelier est moins détaillé que chez Divalto : rien sur les ordres de fabrication par opération, la laize ou le bain. Le prix n'est pas publié. Cegid est plateforme agréée et annonce un accès gratuit à sa plateforme depuis ses solutions de gestion, sans détailler publiquement le raccordement d'Orli.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Gestion au niveau du modèle, quantités ventilées par taille", "Collections, rétroplanning de saison, sourcing et sous-traitance", "Des références de marques reconnues, un éditeur plateforme agréée" ]} cons={[ "Atelier (opérations, laize, bain) peu détaillé", "Aucun prix publié", "Raccordement d'Orli à la plateforme agréée Cegid non détaillé publiquement" ]} />
 
 **Notre verdict.** La référence pour une marque de mode qui conçoit et fait fabriquer. Pour un fabricant qui produit lui-même, Divalto Fashion va plus loin à l'atelier.
 
-### 3. Proginov ERP Textile : du fabricant à la boutique, tailles et coloris dans chaque écran
+### 4. Sylob : le spécialiste du linge de maison et de la literie
 
-<RankCard rank={3} name="Proginov ERP Textile" editor="Proginov" origin="France (La Chevrolière, Loire-Atlantique)" bestFor="Les fabricants, donneurs d'ordre, façonniers, négociants et réseaux de boutiques de l'habillement, de la chaussure et des accessoires." specs={[
-  { label: "Éditeur", value: "Près de 1 300 entreprises utilisatrices" },
-  { label: "Hébergement", value: "Cloud privé en France, ISO 27001 et HDS" },
-  { label: "Prix public", value: "Non communiqué" },
-  { label: "Facture électronique", value: "PA partenaire AGENA3000" },
-]} />
-
-Proginov, éditeur nantais fondé en 1996 et utilisé par près de 1 300 entreprises, propose une filière Textile de son ERP pour « un fabricant, un sous-traitant, un donneur d'ordre, un façonneur, un négociant, un franchiseur, une centrale d'achat ». Les tailles et les coloris y sont natifs : « tous les écrans et toutes les grilles sont conçus avec cette spécificité ». La saisonnalité est traitée avec l'avant-saison, le réassort, les séries, coloris et cartons par modèle et par saison, les assortiments et le colisage par taille. La chaîne métier va des prototypes, échantillons et collections au cycle de vie du produit, en passant par la fabrication et la sous-traitance, le prix de revient, le dossier de fret, le suivi qualité, la réception, le cintrage et l'étiquetage.
-
-Pourquoi la troisième place ? Parce que c'est l'ERP le plus complet du classement pour une entreprise qui fabrique et vend sur tous les canaux : EDI (intégration des commandes, envoi des bons de livraison et des factures), sites e-commerce intégrés à l'ERP, encaissement en magasin avec retours, échanges et démarques, WMS et paie. L'hébergement se fait dans le cloud privé de l'éditeur, en France, certifié ISO 27001 et HDS. En revanche, Proginov ne publie aucun prix, intègre lui-même ses solutions, et son information sur la facture électronique vient de son partenaire, la plateforme agréée AGENA3000.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Tailles et coloris natifs dans tous les écrans", "Saisons, réassort, assortiments, EDI, e-commerce et magasins intégrés", "Cloud privé en France, certifié ISO 27001 et HDS" ]} cons={[ "Aucun prix publié", "Un éditeur qui intègre lui-même : capacité de déploiement à vérifier", "Facture électronique documentée par le partenaire AGENA3000, pas par Proginov" ]} />
-
-**Notre verdict.** Le meilleur choix pour une entreprise textile intégrée, de la fabrication à la vente en boutique et en ligne.
-
-### 4. Microsoft Dynamics 365 avec K3 : la mode dans l'écosystème Microsoft
-
-<RankCard rank={4} name="Microsoft Dynamics 365 avec K3" editor="Microsoft et K3" origin="États-Unis (Microsoft)" bestFor="Les marques, grossistes et fabricants qui veulent un ERP Microsoft complété d'une couche mode." specs={[
-  { label: "Couche mode", value: "K3 Pebblestone ou K3 Fashion" },
-  { label: "Partenaire en France", value: "Groupe Calliope" },
-  { label: "Prix public", value: "Business Central dès 69,30 € HT/util./mois, K3 sur devis" },
-  { label: "Facture électronique", value: "Connecteurs vers une PA tierce" },
-]} />
-
-Dynamics 365 ne gère pas la mode seul : il faut une extension. K3 en propose deux, K3 Pebblestone, « entièrement intégré à Dynamics 365 Business Central » pour les marques qui veulent un ERP léger, et K3 Fashion, intégré à Dynamics 365 Finance, Supply Chain Management et Commerce pour les besoins plus complexes. La cible : propriétaires de marques, grossistes et fabricants. Les fonctions annoncées couvrent les grilles couleur-taille-seconde taille et la vue matricielle des variantes, les filtres saisonniers, les articles permanents et les préemballages, le calcul des coûts d'acquisition, la production en matrice et des règles RSE pour les fournisseurs. En France, le Groupe Calliope figure parmi les partenaires de K3 et cible les grossistes, les marques privées et les ateliers de coupe, couture et finition.
-
-Pourquoi la quatrième place ? Le socle a des prix publics, Business Central Essentials à 69,30 € HT et Premium à 95,30 € HT par utilisateur et par mois, Supply Chain Management à 182 € HT, mais la couche K3 est sur devis, et le projet réunit deux éditeurs et un intégrateur. Pour la facture électronique, Microsoft n'est pas plateforme agréée : Business Central se connecte à une plateforme tierce, avec une fonction France disponible depuis le 3 août 2026.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Grilles couleur-taille-seconde taille et vue matricielle", "Deux niveaux selon la taille de l'entreprise, sur un socle Microsoft répandu", "Prix publics du socle Business Central" ]} cons={[ "Extension mode indispensable, sur devis", "Deux éditeurs et un intégrateur à coordonner", "Plateforme agréée tierce à choisir et à connecter" ]} />
-
-**Notre verdict.** Pertinent pour une marque ou un grossiste déjà équipé en Microsoft. Comparez le coût complet, extension et intégration comprises.
-
-### 5. Sylob : le spécialiste du linge de maison et de la literie
-
-<RankCard rank={5} name="Sylob" editor="Forterro" origin="France (Albi)" bestFor="Les industriels du textile d'ameublement et du linge de maison : matelas, couettes, oreillers, linge de lit, de bain et de table." specs={[
+<RankCard rank={4} name="Sylob" editor="Forterro" origin="France (Albi)" bestFor="Les industriels du textile d'ameublement et du linge de maison : matelas, couettes, oreillers, linge de lit, de bain et de table." specs={[
   { label: "Référence", value: "DODO (couettes et oreillers)" },
   { label: "Déploiement", value: "Cloud (Forterro Cloud, sur AWS)" },
   { label: "Prix public", value: "80 ou 125 € HT/util./mois, Expert sur devis" },
@@ -168,11 +160,28 @@ Pourquoi la quatrième place ? Le socle a des prix publics, Business Central Ess
 
 Sylob, éditeur albigeois du groupe Forterro, consacre une page à « l'industrie du textile d'ameublement et du linge de maison ». Son configurateur gère les nombreuses variantes des collections, coloris, dimensions, motifs et options de finition ; la traçabilité couvre les lots de tissus, les bains de teinture et les opérations de coupe, de confection et de finition ; les stocks sont multisites, multidépôts et multi-unités, en poids, en mètres, en rouleaux ou en colis ; les gammes opératoires décrivent le matelassage, l'ouatinage, la découpe, la couture et les finitions. Le fabricant de couettes et d'oreillers DODO, 350 collaborateurs et près de 80 millions d'euros de chiffre d'affaires, a choisi Sylob en 2020.
 
-Pourquoi la cinquième place ? Pour des prix publics rares dans ce secteur, 80 € HT par utilisateur et par mois en formule Essentiel, 125 € HT en Avancé, et une vraie expertise du textile de maison. Mais la page ne dit rien de l'habillement (grilles de tailles, collections B2B, magasins), et la plateforme agréée n'est pas nommée sur le site : Sylob s'appuie sur un partenariat avec une plateforme de dématérialisation, dans le cadre de l'alliance conclue en 2023 entre Forterro et Esker, plateforme agréée.
+Sa note globale, 4,00 sur 5, s'explique par des prix publics rares dans ce secteur, 80 € HT par utilisateur et par mois en formule Essentiel, 125 € HT en Avancé, et une vraie expertise du textile de maison. Mais la page ne dit rien de l'habillement (grilles de tailles, collections B2B, magasins), et la plateforme agréée n'est pas nommée sur le site : Sylob s'appuie sur un partenariat avec une plateforme de dématérialisation, dans le cadre de l'alliance conclue en 2023 entre Forterro et Esker, plateforme agréée.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Configurateur coloris, dimensions, motifs et finitions", "Traçabilité des lots de tissus et des bains de teinture", "Prix publics, référence DODO" ]} cons={[ "Rien sur l'habillement et le prêt-à-porter", "Plateforme agréée non nommée sur le site", "Hébergement sur une infrastructure américaine (AWS)" ]} />
 
 **Notre verdict.** Le meilleur choix pour un fabricant de linge de maison ou de literie. Pour l'habillement, regardez plus haut.
+
+### 5. Proginov ERP Textile : du fabricant à la boutique, tailles et coloris dans chaque écran
+
+<RankCard rank={5} name="Proginov ERP Textile" editor="Proginov" origin="France (La Chevrolière, Loire-Atlantique)" bestFor="Les fabricants, donneurs d'ordre, façonniers, négociants et réseaux de boutiques de l'habillement, de la chaussure et des accessoires." specs={[
+  { label: "Éditeur", value: "Près de 1 300 entreprises utilisatrices" },
+  { label: "Hébergement", value: "Cloud privé en France, ISO 27001 et HDS" },
+  { label: "Prix public", value: "Non communiqué" },
+  { label: "Facture électronique", value: "PA partenaire AGENA3000" },
+]} />
+
+Proginov, éditeur nantais fondé en 1996 et utilisé par près de 1 300 entreprises, propose une filière Textile de son ERP pour « un fabricant, un sous-traitant, un donneur d'ordre, un façonneur, un négociant, un franchiseur, une centrale d'achat ». Les tailles et les coloris y sont natifs : « tous les écrans et toutes les grilles sont conçus avec cette spécificité ». La saisonnalité est traitée avec l'avant-saison, le réassort, les séries, coloris et cartons par modèle et par saison, les assortiments et le colisage par taille. La chaîne métier va des prototypes, échantillons et collections au cycle de vie du produit, en passant par la fabrication et la sous-traitance, le prix de revient, le dossier de fret, le suivi qualité, la réception, le cintrage et l'étiquetage.
+
+Sa note globale, 3,70 sur 5, s'explique ainsi : c'est l'un des ERP les plus complets du classement pour une entreprise qui fabrique et vend sur tous les canaux : EDI (intégration des commandes, envoi des bons de livraison et des factures), sites e-commerce intégrés à l'ERP, encaissement en magasin avec retours, échanges et démarques, WMS et paie. L'hébergement se fait dans le cloud privé de l'éditeur, en France, certifié ISO 27001 et HDS. En revanche, Proginov ne publie aucun prix, intègre lui-même ses solutions, et son information sur la facture électronique vient de son partenaire, la plateforme agréée AGENA3000.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Tailles et coloris natifs dans tous les écrans", "Saisons, réassort, assortiments, EDI, e-commerce et magasins intégrés", "Cloud privé en France, certifié ISO 27001 et HDS" ]} cons={[ "Aucun prix publié", "Un éditeur qui intègre lui-même : capacité de déploiement à vérifier", "Facture électronique documentée par le partenaire AGENA3000, pas par Proginov" ]} />
+
+**Notre verdict.** Le meilleur choix pour une entreprise textile intégrée, de la fabrication à la vente en boutique et en ligne.
 
 ### 6. SAP S/4HANA pour la mode : la plateforme des groupes intégrés
 
@@ -185,28 +194,28 @@ Pourquoi la cinquième place ? Pour des prix publics rares dans ce secteur, 80 �
 
 SAP S/4HANA pour l'industrie de la mode et ses activités verticales vise les entreprises qui gèrent « de la production au commerce de gros et au retail » sur une seule plateforme. La gestion des styles, des couleurs et des tailles est intégrée, les produits se rattachent à plusieurs saisons, collections et thèmes, les engagements d'achat peuvent reporter les décisions de style, de couleur et de taille, et l'allocation de l'offre tient compte du pays d'origine ou de la qualité. La sous-traitance et la fabrication de vêtements s'intègrent aux processus de fabrication textile.
 
-Pourquoi la sixième place ? Parce que c'est une plateforme calibrée pour les groupes, déployée par un intégrateur SAP, sans prix ni référence client sur la page française. SAP est en revanche plateforme agréée pour la facture électronique et l'e-reporting depuis février 2026.
+Sa note globale, 3,65 sur 5, s'explique ainsi : c'est une plateforme calibrée pour les groupes, déployée par un intégrateur SAP, sans prix ni référence client sur la page française. SAP est en revanche plateforme agréée pour la facture électronique et l'e-reporting depuis février 2026.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Styles, couleurs, tailles, saisons et thèmes intégrés", "Production textile, gros et retail sur une seule plateforme", "SAP est plateforme agréée" ]} cons={[ "Aucun prix ni référence client sur la page", "Un projet d'intégrateur, calibré pour les groupes" ]} />
 
 **Notre verdict.** Une option pour un groupe de mode intégré ; démesurée pour une PME.
 
-### 7. Odoo : la porte d'entrée souple des ateliers et des petites marques
+### 7. Microsoft Dynamics 365 avec K3 : la mode dans l'écosystème Microsoft
 
-<RankCard rank={7} name="Odoo" editor="Odoo SA" origin="Belgique" bestFor="Les ateliers, les petits fabricants et les boutiques qui veulent démarrer vite et faire évoluer leur ERP." specs={[
-  { label: "Packages", value: "Fabrication textile, magasin de vêtements" },
-  { label: "Déploiement", value: "Odoo Online, Odoo.sh ou sur site" },
-  { label: "Prix public", value: "Grille publique par utilisateur et par mois" },
-  { label: "Facture électronique", value: "Odoo est plateforme agréée" },
+<RankCard rank={7} name="Microsoft Dynamics 365 avec K3" editor="Microsoft et K3" origin="États-Unis (Microsoft)" bestFor="Les marques, grossistes et fabricants qui veulent un ERP Microsoft complété d'une couche mode." specs={[
+  { label: "Couche mode", value: "K3 Pebblestone ou K3 Fashion" },
+  { label: "Partenaire en France", value: "Groupe Calliope" },
+  { label: "Prix public", value: "Business Central dès 69,30 € HT/util./mois, K3 sur devis" },
+  { label: "Facture électronique", value: "Connecteurs vers une PA tierce" },
 ]} />
 
-Odoo propose deux packages sectoriels. « Fabrication textile » vise les producteurs textiles, fabricants de tapis et producteurs de maroquinerie : devis, conception des produits, expédition des échantillons, ordres de production, nomenclatures, application Atelier pour valider chaque étape de production et de qualité, suivi des lots et des colis, achats et sous-traitance. « Magasin de vêtements » s'adresse aux détaillants, avec une grille de variantes par taille et couleur, la lecture de codes-barres RFID, le point de vente et l'e-commerce.
+Dynamics 365 ne gère pas la mode seul : il faut une extension. K3 en propose deux, K3 Pebblestone, « entièrement intégré à Dynamics 365 Business Central » pour les marques qui veulent un ERP léger, et K3 Fashion, intégré à Dynamics 365 Finance, Supply Chain Management et Commerce pour les besoins plus complexes. La cible : propriétaires de marques, grossistes et fabricants. Les fonctions annoncées couvrent les grilles couleur-taille-seconde taille et la vue matricielle des variantes, les filtres saisonniers, les articles permanents et les préemballages, le calcul des coûts d'acquisition, la production en matrice et des règles RSE pour les fournisseurs. En France, le Groupe Calliope figure parmi les partenaires de K3 et cible les grossistes, les marques privées et les ateliers de coupe, couture et finition.
 
-Pourquoi la septième place ? Parce que le package textile, qui exige l'édition Enterprise, repose sur plusieurs applications, dont Studio, et sur du code de paramétrage, ce qui entraîne selon Odoo lui-même des frais de maintenance. Et parce qu'aucune fonction de laize ou de bain n'est annoncée. La réussite dépend beaucoup de l'intégrateur. Odoo est plateforme agréée pour la facture électronique.
+Sa note globale, 3,50 sur 5, s'explique ainsi : le socle a des prix publics, Business Central Essentials à 69,30 € HT et Premium à 95,30 € HT par utilisateur et par mois, Supply Chain Management à 182 € HT, mais la couche K3 est sur devis, et le projet réunit deux éditeurs et un intégrateur. Pour la facture électronique, Microsoft n'est pas plateforme agréée : Business Central se connecte à une plateforme tierce, avec une fonction France disponible depuis le 3 août 2026.
 
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Packages fabrication textile et magasin de vêtements prêts à l'emploi", "Grille de variantes, RFID, point de vente et e-commerce", "Odoo est plateforme agréée" ]} cons={[ "Package textile fondé sur Studio et du code, avec des frais de maintenance", "Ni laize ni bain de teinture annoncés", "Réussite très dépendante de l'intégrateur" ]} />
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Grilles couleur-taille-seconde taille et vue matricielle", "Deux niveaux selon la taille de l'entreprise, sur un socle Microsoft répandu", "Prix publics du socle Business Central" ]} cons={[ "Extension mode indispensable, sur devis", "Deux éditeurs et un intégrateur à coordonner", "Plateforme agréée tierce à choisir et à connecter" ]} />
 
-**Notre verdict.** Une bonne porte d'entrée pour un atelier ou une petite marque, à condition de choisir un intégrateur qui connaît le textile.
+**Notre verdict.** Pertinent pour une marque ou un grossiste déjà équipé en Microsoft. Comparez le coût complet, extension et intégration comprises.
 
 ### 8. Datatex NOW : de la fibre au vêtement, pour l'amont textile
 
@@ -219,7 +228,7 @@ Pourquoi la septième place ? Parce que le package textile, qui exige l'édition
 
 Datatex, membre du Textile Solutions Group qui réunit Setex, Datatex et Limonta, présente NOW comme « un ERP : de la fibre au vêtement, du champ au magasin ». La cible couvre le textile, l'habillement, la mode maison, les tissus techniques, le non-tissé, les produits enroulés, le géotextile, le cuir et la chaussure. La solution réunit planification avancée, exécution en atelier, coûts, qualité, stocks multiniveaux et visibilité de la chaîne d'approvisionnement, avec une offre cloud. L'éditeur revendique plus de 20 000 utilisateurs dans le monde.
 
-Pourquoi la huitième place ? Parce que c'est un vrai spécialiste de l'amont textile, mais sans bureau en France parmi ses implantations, et sans plateforme agréée annoncée pour la facture électronique ni information publique sur la conformité AGEC.
+Sa note globale, 2,50 sur 5, s'explique ainsi : c'est un vrai spécialiste de l'amont textile, mais sans bureau en France parmi ses implantations, et sans plateforme agréée annoncée pour la facture électronique ni information publique sur la conformité AGEC.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une couverture de la fibre au vêtement, rare sur le marché", "Planification avancée et exécution en atelier", "Une offre cloud" ]} cons={[ "Aucune implantation en France", "Aucune plateforme agréée annoncée", "Conformité AGEC non documentée" ]} />
 
@@ -229,12 +238,12 @@ Pourquoi la huitième place ? Parce que c'est un vrai spécialiste de l'amont te
 
 <DataTable sites caption="ERP pour le textile : comparatif (informations vérifiées le 8 décembre 2026)" columns={["ERP", "Idéal pour", "Tailles et coloris", "Prix public", "Facture électronique"]} rows={[
   { 0: "Divalto Fashion", 1: "Confectionneurs, façonniers, fabricants", 2: "Taille, couleur, profondeur, laize, bain", 3: "Dès 80 €/util./mois (Divalto industry)", 4: "PA Docoon intégrée", _best: true },
-  ["Cegid Orli", "Marques de mode et de luxe", "Au niveau du modèle, quantités par taille", "Sur devis", "Cegid est PA"],
-  ["Proginov ERP Textile", "Fabricants, négociants, boutiques", "Natifs dans tous les écrans", "Non communiqué", "PA partenaire AGENA3000"],
-  ["Microsoft Dynamics 365 avec K3", "Marques et grossistes Microsoft", "Grilles couleur-taille-seconde taille", "Dès 69,30 € HT + K3 sur devis", "Connecteurs vers une PA"],
-  ["Sylob", "Linge de maison, literie", "Configurateur coloris, dimensions, motifs", "80 ou 125 € HT/util./mois", "Partenariat PDP (Esker)"],
-  ["SAP S/4HANA pour la mode", "Groupes intégrés", "Styles, couleurs, tailles", "Sur devis", "SAP est PA"],
   ["Odoo", "Ateliers, petites marques", "Grille de variantes", "Grille publique", "Odoo est PA"],
+  ["Cegid Orli", "Marques de mode et de luxe", "Au niveau du modèle, quantités par taille", "Sur devis", "Cegid est PA"],
+  ["Sylob", "Linge de maison, literie", "Configurateur coloris, dimensions, motifs", "80 ou 125 € HT/util./mois", "Partenariat PDP (Esker)"],
+  ["Proginov ERP Textile", "Fabricants, négociants, boutiques", "Natifs dans tous les écrans", "Non communiqué", "PA partenaire AGENA3000"],
+  ["SAP S/4HANA pour la mode", "Groupes intégrés", "Styles, couleurs, tailles", "Sur devis", "SAP est PA"],
+  ["Microsoft Dynamics 365 avec K3", "Marques et grossistes Microsoft", "Grilles couleur-taille-seconde taille", "Dès 69,30 € HT + K3 sur devis", "Connecteurs vers une PA"],
   ["Datatex NOW", "Filatures, tissages, ennoblisseurs", "Non détaillé en français", "Sur devis", "Non communiqué"],
 ]} />
 
@@ -258,7 +267,7 @@ Plusieurs éditeurs spécialisés, plus confidentiels, méritent un coup d'œil 
 
 ## Comment nous avons établi ce classement
 
-Nous avons retenu des ERP qui revendiquent explicitement le textile, l'habillement ou la mode, et les avons comparés sur six critères : la gestion des tailles et coloris, l'atelier et la sous-traitance, la traçabilité des matières, les collections et les ventes multicanales, la transparence des prix et la facture électronique, en tenant compte de la présence en France. Toutes les informations viennent des sites des éditeurs, de leurs partenaires et des textes officiels, consultés le 8 décembre 2026 ; lorsqu'une information n'est pas publiée, nous l'indiquons. Divalto Fashion arrive en tête parce qu'il est le seul à détailler en standard la laize, le bain, les nomenclatures déclinées et la sous-traitance multi-façonniers, avec deux références textiles publiées, un SaaS hébergé en France et une plateforme agréée connectée.
+Nous avons retenu des ERP qui revendiquent explicitement le textile, l'habillement ou la mode, et les avons notés avec la grille présentée plus haut. L'adéquation au métier y tient compte de la gestion des tailles et coloris, de l'atelier et de la sous-traitance, de la traçabilité des matières, des collections et des ventes multicanales. Toutes les informations viennent des sites des éditeurs, de leurs partenaires et des textes officiels, consultés le 8 décembre 2026 ; lorsqu'une information n'est pas publiée, nous l'indiquons. Divalto Fashion obtient la meilleure note parce qu'il est le seul à détailler en standard la laize, le bain, les nomenclatures déclinées et la sous-traitance multi-façonniers, avec deux références textiles publiées, un SaaS hébergé en France et une plateforme agréée connectée.
 
 ## Questions fréquentes
 

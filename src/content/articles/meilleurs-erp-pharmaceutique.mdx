@@ -2,18 +2,18 @@
 title: "Meilleur ERP pour le secteur pharmaceutique en 2026 : le classement des 8 solutions"
 seoTitle: "Meilleur ERP pharmaceutique 2026 : classement de 8 ERP"
 excerpt: "Quarantaine et libération des lots, piste d'audit, signature électronique, sérialisation, rappels, facture électronique : un laboratoire ou un façonnier demande beaucoup à son ERP. Voici les huit solutions qui tiennent la route en 2026, et ce que chacune revendique vraiment."
-description: "ERP pharmaceutique 2026 : Divalto, Sage X3 Progilife, SAP, Dynamics 365, Copilote, Sylob, QAD, Aptean. BPF, lots, Part 11, prix comparés."
+description: "ERP pharmaceutique 2026 : Divalto, Sage X3 Progilife, Copilote, SAP, Dynamics 365, Sylob, QAD, Aptean. BPF, lots, Part 11, prix comparés."
 heroImage: "/images/meilleurs-erp-pharmaceutique.webp"
 heroAlt: "Visuel du classement des ERP pour l'industrie pharmaceutique, la cosmétique et la chimie"
 readingTime: "17 min"
 publishedDate: "8 décembre 2026"
-updatedDate: "8 décembre 2026"
+updatedDate: "16 décembre 2026"
 ranking:
   - { name: "Divalto Industry", editor: "Divalto", anchor: "1-divalto-industry--traçabilité-qualité-et-rappels-à-prix-public" }
   - { name: "Sage X3 Progilife", editor: "Sage et Prog'Info", anchor: "2-sage-x3-progilife--la-conformité-la-plus-documentée-pour-les-laboratoires" }
-  - { name: "SAP S/4HANA Cloud, édition privée", editor: "SAP", anchor: "3-sap-s4hana-cloud--le-standard-des-groupes-avec-un-service-gxp" }
-  - { name: "Microsoft Dynamics 365 Supply Chain Management", editor: "Microsoft", anchor: "4-microsoft-dynamics-365-supply-chain-management--des-fonctions-gxp-bien-documentées" }
-  - { name: "Infologic Copilote", editor: "Infologic", anchor: "5-infologic-copilote--le-spécialiste-de-la-cosmétique-et-de-la-nutraceutique" }
+  - { name: "Infologic Copilote", editor: "Infologic", anchor: "3-infologic-copilote--le-spécialiste-de-la-cosmétique-et-de-la-nutraceutique" }
+  - { name: "SAP S/4HANA Cloud, édition privée", editor: "SAP", anchor: "4-sap-s4hana-cloud--le-standard-des-groupes-avec-un-service-gxp" }
+  - { name: "Microsoft Dynamics 365 Supply Chain Management", editor: "Microsoft", anchor: "5-microsoft-dynamics-365-supply-chain-management--des-fonctions-gxp-bien-documentées" }
   - { name: "Sylob", editor: "Forterro", anchor: "6-sylob--une-option-lisible-pour-les-biotechs-et-les-jeunes-laboratoires" }
   - { name: "QAD Adaptive ERP", editor: "QAD", anchor: "7-qad-adaptive-erp--une-plateforme-sciences-de-la-vie-pensée-pour-les-états-unis" }
   - { name: "Aptean Life Sciences ERP", editor: "Aptean", anchor: "8-aptean-life-sciences-erp--la-signature-part-11-sur-business-central" }
@@ -40,13 +40,14 @@ import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import FeatureColumns from '../../components/FeatureColumns.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, vérifié le 8 décembre 2026" ranking={[
   { name: "Divalto Industry", text: "Notre premier choix pour une PME ou une ETI française du secteur : traçabilité, qualité et rappels dans un ERP complet, à prix public. Conformité BPF à faire démontrer." },
   { name: "Sage X3 Progilife", text: "Le meilleur ERP pour un laboratoire ou un façonnier soumis aux BPF : la conformité la plus documentée du marché français." },
+  { name: "Infologic Copilote", text: "Le spécialiste de la cosmétique et de la nutraceutique, pas du médicament." },
   { name: "SAP S/4HANA Cloud, édition privée", text: "Le choix des ETI et des groupes des sciences de la vie, avec un service de qualification GxP." },
   { name: "Microsoft Dynamics 365 Supply Chain Management", text: "Des fonctions GxP bien documentées, à un prix et avec un partenaire de niveau ETI." },
-  { name: "Infologic Copilote", text: "Le spécialiste de la cosmétique et de la nutraceutique, pas du médicament." },
   { name: "Sylob", text: "Une option lisible pour les biotechs et les jeunes laboratoires, sans engagement de conformité." },
   { name: "QAD Adaptive ERP", text: "Une plateforme sciences de la vie pensée pour le marché américain." },
   { name: "Aptean Life Sciences ERP", text: "Une solution Part 11 pour la nutraceutique et la cosmétique, sans présence française documentée." },
@@ -63,9 +64,9 @@ Ce classement s'adresse aux fabricants : laboratoires, façonniers et industries
 <RankingList title="Notre classement pharmaceutique 2026" items={[
   { name: "Divalto Industry", anchor: "1-divalto-industry--traçabilité-qualité-et-rappels-à-prix-public", note: "Traçabilité des lots, péremption, FEFO, qualité et rappels, à prix public et en SaaS hébergé en France." },
   { name: "Sage X3 Progilife", anchor: "2-sage-x3-progilife--la-conformité-la-plus-documentée-pour-les-laboratoires", note: "BPF, Part 11, Annexe 11, quarantaine, libération, dossier de lot électronique et sérialisation." },
-  { name: "SAP S/4HANA Cloud, édition privée", anchor: "3-sap-s4hana-cloud--le-standard-des-groupes-avec-un-service-gxp", note: "Lots, qualité, sérialisation et service de qualification GxP pour les groupes." },
-  { name: "Microsoft Dynamics 365 Supply Chain Management", anchor: "4-microsoft-dynamics-365-supply-chain-management--des-fonctions-gxp-bien-documentées", note: "Formules, quarantaine, statuts de lot et signature électronique avec piste d'audit." },
-  { name: "Infologic Copilote", anchor: "5-infologic-copilote--le-spécialiste-de-la-cosmétique-et-de-la-nutraceutique", note: "Cosmétique et nutraceutique : ISO 22716, INCI, libération des lots, dossier de lot." },
+  { name: "Infologic Copilote", anchor: "3-infologic-copilote--le-spécialiste-de-la-cosmétique-et-de-la-nutraceutique", note: "Cosmétique et nutraceutique : ISO 22716, INCI, libération des lots, dossier de lot." },
+  { name: "SAP S/4HANA Cloud, édition privée", anchor: "4-sap-s4hana-cloud--le-standard-des-groupes-avec-un-service-gxp", note: "Lots, qualité, sérialisation et service de qualification GxP pour les groupes." },
+  { name: "Microsoft Dynamics 365 Supply Chain Management", anchor: "5-microsoft-dynamics-365-supply-chain-management--des-fonctions-gxp-bien-documentées", note: "Formules, quarantaine, statuts de lot et signature électronique avec piste d'audit." },
   { name: "Sylob", anchor: "6-sylob--une-option-lisible-pour-les-biotechs-et-les-jeunes-laboratoires", note: "Traçabilité des lots, séries et UDI pour les PME, biotechs et startups." },
   { name: "QAD Adaptive ERP", anchor: "7-qad-adaptive-erp--une-plateforme-sciences-de-la-vie-pensée-pour-les-états-unis", note: "Part 11, dossiers de lot et sérialisation, pour un marché d'abord américain." },
   { name: "Aptean Life Sciences ERP", anchor: "8-aptean-life-sciences-erp--la-signature-part-11-sur-business-central", note: "Formules sensibles à la puissance et signature électronique Part 11 sur Business Central." },
@@ -86,11 +87,18 @@ Un ERP qui gère bien une usine mécanique peut échouer à un audit pharmaceuti
 
 Pour cadrer ces attentes avant de consulter les éditeurs, nos guides sur [le choix d'un ERP](/comment-choisir-un-erp/) et sur [le cahier des charges](/cahier-des-charges-erp/) vous aideront à formuler des exigences vérifiables en démonstration.
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure la conformité et la traçabilité pharmaceutiques, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-pharmaceutique" />
+
 ## Les 8 ERP pour le secteur pharmaceutique en détail
 
 ### 1. Divalto Industry : traçabilité, qualité et rappels à prix public
 
-<RankCard rank={1} highlight name="Divalto Industry" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto" badge="Notre choix pharmaceutique" bestFor="Les PME et ETI françaises du secteur qui veulent un ERP complet à prix public : chimie, ingrédients et matières premières, cosmétique, sous-traitance et industriels multi-activités." specs={[
+<RankCard rank={1} highlight name="Divalto Industry" badge="Notre choix pharmaceutique" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto" bestFor="Les PME et ETI françaises du secteur qui veulent un ERP complet à prix public : chimie, ingrédients et matières premières, cosmétique, sous-traitance et industriels multi-activités." specs={[
   { label: "Couverture", value: "Lots, péremption, FEFO, qualité, rappels" },
   { label: "Déploiement", value: "SaaS, données hébergées en France" },
   { label: "Prix public", value: "Dès 80 €/utilisateur/mois" },
@@ -99,7 +107,7 @@ Pour cadrer ces attentes avant de consulter les éditeurs, nos guides sur [le ch
 
 Divalto consacre une page métier aux industries « pharmaceutique, cosmétique et chimie », présentée comme un ERP et CRM pour les industries pharmaceutiques. Elle annonce une visibilité complète sur les numéros de lots, les dates de fabrication et de péremption, de la commande de matières premières à l'expédition, le multi-conditionnement, la gestion des exigences qualité pour les entreprises certifiées ISO 9001 et une production « à l'affaire et en série ». L'ERP Divalto Industry, qui porte la gestion de production, ajoute des gammes de contrôle à chaque étape, la gestion des habilitations des opérateurs, le pilotage des non-conformités avec rapports 8D et suivi PDCA, les dérogations, la gestion des rappels et une traçabilité ascendante et descendante par lot et numéro de série. Les stocks gèrent la rotation FEFO et associent automatiquement les certificats matière à chaque lot.
 
-Pourquoi la première place ? Parce que c'est, à nos yeux, l'ERP le plus complet et le plus lisible du classement pour une PME ou une ETI française du secteur dont l'enjeu est la traçabilité, la qualité et les rappels : prix public à partir de 80 € par utilisateur et par mois (tarif au 1er janvier 2026, abonnement à la plateforme et options en sus), SaaS hébergé en France avec des environnements séparés de développement, de test et de production et une montée de version maîtrisée par le client, éditeur certifié ISO 27001 et plateforme agréée Docoon connectée nativement. Les références publiées sont proches du secteur : Organotechnie, leader mondial du pidolate de magnésium qui fournit l'industrie pharmaceutique et a choisi Divalto face à Microsoft Dynamics, Sage X3 et SAP Business One, le Groupe Berdoues, qui fabrique parfums et cosmétiques et travaille en sous-traitance pour des laboratoires cosmétiques et pharmaceutiques, ou Biologique Recherche en cosmétique, toutes équipées de Divalto infinity, l'ancien nom de l'ERP Divalto.
+Sa note globale, 4,33 sur 5, s'explique ainsi : c'est, à nos yeux, l'ERP le plus complet et le plus lisible du classement pour une PME ou une ETI française du secteur dont l'enjeu est la traçabilité, la qualité et les rappels : prix public à partir de 80 € par utilisateur et par mois (tarif au 1er janvier 2026, abonnement à la plateforme et options en sus), SaaS hébergé en France avec des environnements séparés de développement, de test et de production et une montée de version maîtrisée par le client, éditeur certifié ISO 27001 et plateforme agréée Docoon connectée nativement. Les références publiées sont proches du secteur : Organotechnie, leader mondial du pidolate de magnésium qui fournit l'industrie pharmaceutique et a choisi Divalto face à Microsoft Dynamics, Sage X3 et SAP Business One, le Groupe Berdoues, qui fabrique parfums et cosmétiques et travaille en sous-traitance pour des laboratoires cosmétiques et pharmaceutiques, ou Biologique Recherche en cosmétique, toutes équipées de Divalto infinity, l'ancien nom de l'ERP Divalto.
 
 Ce qu'il faut savoir avant de choisir : la page pharmaceutique de Divalto ne mentionne ni les BPF du médicament, ni l'Annexe 11, ni le Part 11, ni la quarantaine et la libération des lots par une personne qualifiée, ni la signature électronique, ni la piste d'audit, ni la sérialisation, et aucune référence publiée n'est un fabricant de médicaments. Pour un laboratoire soumis aux BPF, ces fonctions et la documentation de validation sont à exiger en démonstration.
 
@@ -118,7 +126,7 @@ Ce qu'il faut savoir avant de choisir : la page pharmaceutique de Divalto ne men
 
 Sage X3 est l'ERP des ETI de Sage ; pour la pharmacie, le Groupe Prog'Info, installé à Gémenos, développe la verticale Sage X3 Progilife Life Science, destinée aux « laboratoires de médicaments à usage humain et vétérinaire, les façonniers pharmaceutiques, les biotechs et les start-ups du secteur ». Prog'Info revendique plus de 70 laboratoires accompagnés. Sage a de son côté constitué une filière Sage X3 Life Sciences et cite des clients comme PiLeJe Industrie, Elixens France ou Noveal, filiale de L'Oréal ; Prog'Info cite Benac Laboratoire Théa.
 
-Pourquoi la deuxième place ? Parce que c'est la solution dont la conformité pharmaceutique est la plus explicitement documentée, et la référence pour un fabricant de médicaments sous BPF. Prog'Info annonce la « prise en charge des normes GMP, BPF, 21 CFR Part 11, Annexe 11 », la « gestion des statuts qualité, des quarantaines, des destructions et des libérations », une piste d'audit complète, la signature électronique, les dossiers de lot électroniques, le suivi des déviations, les CAPA et les non-conformités, un module LIMS intégré, la pesée connectée et la gestion des numéros de série et des codes Data Matrix exigés par la directive sur les médicaments falsifiés. Le partenaire indique aussi fournir les éléments de validation du système d'information et la documentation GAMP 5. Sage est plateforme agréée pour la facture électronique.
+Sa note globale, 4,20 sur 5, s'explique ainsi : c'est la solution dont la conformité pharmaceutique est la plus explicitement documentée, et la référence pour un fabricant de médicaments sous BPF. Prog'Info annonce la « prise en charge des normes GMP, BPF, 21 CFR Part 11, Annexe 11 », la « gestion des statuts qualité, des quarantaines, des destructions et des libérations », une piste d'audit complète, la signature électronique, les dossiers de lot électroniques, le suivi des déviations, les CAPA et les non-conformités, un module LIMS intégré, la pesée connectée et la gestion des numéros de série et des codes Data Matrix exigés par la directive sur les médicaments falsifiés. Le partenaire indique aussi fournir les éléments de validation du système d'information et la documentation GAMP 5. Sage est plateforme agréée pour la facture électronique.
 
 Les réserves : les déclarations de conformité les plus fortes viennent du partenaire, pas de Sage, et la qualité du projet dépend donc de l'intégrateur ; le périmètre exact de la verticale par rapport au Sage X3 standard est à faire préciser ; aucun prix n'est publié.
 
@@ -126,43 +134,9 @@ Les réserves : les déclarations de conformité les plus fortes viennent du par
 
 **Notre verdict.** Le meilleur choix pour un laboratoire ou un façonnier soumis aux BPF du médicament. Faites-vous remettre le dossier de validation dès la consultation.
 
-### 3. SAP S/4HANA Cloud : le standard des groupes, avec un service GxP
+### 3. Infologic Copilote : le spécialiste de la cosmétique et de la nutraceutique
 
-<RankCard rank={3} name="SAP S/4HANA Cloud, édition privée" editor="SAP" origin="Allemagne" image="/images/erp/sap-s4hana.webp" credit="© SAP" imageAlt="Interface de SAP S/4HANA Cloud" bestFor="Les ETI et les groupes des sciences de la vie : fabricants de médicaments, biotechs, fabricants de dispositifs médicaux et façonniers." specs={[
-  { label: "Conformité", value: "Service de qualification GxP (édition privée)" },
-  { label: "Fonctions", value: "Lots, qualité, sérialisation, signatures" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "SAP est plateforme agréée" },
-]} />
-
-SAP vise les fabricants de médicaments, les biotechs et les fabricants de dispositifs médicaux, et cite un façonnier de taille moyenne, TriRx Pharmaceutical Services. Son livre blanc sur les enregistrements et signatures électroniques liste les domaines de S/4HANA qui soutiennent la conformité : gestion des lots, gestion de la qualité, sérialisation, planification de la production des industries de process, piste d'audit et signature numérique. Pour l'édition privée de S/4HANA Cloud, la qualification de l'installation peut être fournie sous forme de service GxP, facturé en pourcentage de l'abonnement. En novembre 2026, SAP a annoncé vouloir porter ce même niveau à son cloud public, sans date de disponibilité.
-
-Pourquoi la troisième place ? Pour la profondeur fonctionnelle et ce service de qualification, qui allège la validation. Mais SAP le rappelle lui-même : son analyse ne vaut pas certification par la FDA ou une autorité européenne, et le client reste seul responsable de sa conformité. Le projet est lourd, calibré pour les ETI et les groupes, et le prix n'est pas public. SAP est plateforme agréée pour la facture électronique.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Lots, qualité, sérialisation, piste d'audit et signature numérique", "Service de qualification GxP en édition privée", "SAP est plateforme agréée" ]} cons={[ "Un projet lourd, pensé pour les ETI et les groupes", "Prix non public, service GxP en supplément", "Offre GxP du cloud public annoncée mais pas encore datée" ]} />
-
-**Notre verdict.** La référence pour une ETI ou un groupe des sciences de la vie ; surdimensionné pour une PME.
-
-### 4. Microsoft Dynamics 365 Supply Chain Management : des fonctions GxP bien documentées
-
-<RankCard rank={4} name="Microsoft Dynamics 365 Supply Chain Management" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365" bestFor="Les ETI et les groupes de la fabrication de process qui veulent un ERP Microsoft, avec un partenaire spécialisé dans les sciences de la vie." specs={[
-  { label: "Fonctions", value: "Formules, quarantaine, statuts de lot, signatures" },
-  { label: "Déploiement", value: "Cloud Microsoft" },
-  { label: "Prix public", value: "182 € HT/util./mois (Premium 259,90 €)" },
-  { label: "Facture électronique", value: "PA tierce (Edicom)" },
-]} />
-
-Microsoft ne propose pas d'offre pharmaceutique clé en main, mais sa documentation décrit précisément les fonctions utiles. Les formules, sous-type de nomenclature pour la fabrication de process, gèrent les co-produits et sous-produits. Les ordres de quarantaine bloquent le stock, automatiquement à la réception si l'option est activée. Les codes de disposition des lots rendent un lot indisponible pour la planification, la réservation, le prélèvement et l'expédition. La durée de conservation et les attributs de lot se paramètrent, et la signature électronique, que Microsoft présente comme une exigence de conformité pour la pharmacie et le 21 CFR Part 11, est consignée dans un journal qui sert de piste d'audit.
-
-Pourquoi la quatrième place ? Pour ces fonctions bien documentées et un prix public, 182 € HT par utilisateur et par mois (259,90 € HT en Premium), élevé pour une PME. Microsoft rappelle qu'aucune certification n'existe pour le Part 11 et que la conformité des applications reste à la charge du client : la validation et les spécificités pharmaceutiques reposent sur un partenaire. Pour la facture électronique, Microsoft n'est pas plateforme agréée : sa documentation française s'appuie sur Edicom.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Formules, quarantaine et codes de disposition des lots", "Signature électronique avec piste d'audit", "Prix public, cloud audité ISO 27001 et SOC" ]} cons={[ "Prix par utilisateur élevé pour une PME", "Pas d'offre pharmaceutique clé en main chez Microsoft", "Plateforme agréée tierce à connecter" ]} />
-
-**Notre verdict.** Une base solide pour une ETI de process qui choisit Microsoft, à compléter par un partenaire qui maîtrise la validation.
-
-### 5. Infologic Copilote : le spécialiste de la cosmétique et de la nutraceutique
-
-<RankCard rank={5} name="Infologic Copilote" editor="Infologic" origin="France (Bourg-lès-Valence)" bestFor="Les façonniers, laboratoires, marques et distributeurs de la cosmétique, de la parfumerie et de la nutraceutique." specs={[
+<RankCard rank={3} name="Infologic Copilote" editor="Infologic" origin="France (Bourg-lès-Valence)" bestFor="Les façonniers, laboratoires, marques et distributeurs de la cosmétique, de la parfumerie et de la nutraceutique." specs={[
   { label: "Conformité", value: "BPF cosmétiques ISO 22716" },
   { label: "Hébergement", value: "Datacenters Infologic, ISO 27001" },
   { label: "Prix public", value: "Sur devis" },
@@ -171,11 +145,45 @@ Pourquoi la quatrième place ? Pour ces fonctions bien documentées et un prix p
 
 Infologic, éditeur drômois de 255 collaborateurs né dans l'agroalimentaire, décline son ERP Copilote pour la cosmétique et la nutraceutique. En cosmétique, l'éditeur revendique le respect des BPF ISO 22716, un PLM avec formules et versions, le calcul automatique de la liste INCI, une traçabilité amont et aval pour la conformité des dossiers d'information produit et du règlement CLP, la conformité IFRA, un MES intégré et l'EDI avec la grande distribution et la distribution sélective. En nutraceutique, Copilote gère des plans de contrôle qualité de la réception des matières jusqu'à la libération des lots de produits finis, facilite la constitution du dossier de lot électronique et suit les UFC des probiotiques. Les références citées incluent Léa Nature, Alpha Nutrition ou Nutri Service.
 
-Pourquoi la cinquième place ? Parce que Copilote ne vise pas le médicament : aucune mention des BPF pharmaceutiques, de l'Annexe 11, du Part 11, de la signature électronique ni de la sérialisation. Pour un fabricant de cosmétiques ou de compléments alimentaires, en revanche, c'est un candidat de premier plan. Infologic est lui-même plateforme agréée, et son hébergement SaaS se fait dans ses propres datacenters, couverts par sa certification ISO 27001.
+Sa note globale, 4,15 sur 5, tient à sa couverture de la cosmétique et de la nutraceutique, à son statut de plateforme agréée et à son ancrage français. Mais Copilote ne vise pas le médicament : aucune mention des BPF pharmaceutiques, de l'Annexe 11, du Part 11, de la signature électronique ni de la sérialisation. Pour un fabricant de cosmétiques ou de compléments alimentaires, en revanche, c'est un candidat de premier plan. Son hébergement SaaS se fait dans ses propres datacenters, couverts par sa certification ISO 27001.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "ISO 22716, INCI, DIP, CLP et IFRA pour la cosmétique", "Libération des lots et dossier de lot électronique en nutraceutique", "Plateforme agréée et hébergement souverain certifié ISO 27001" ]} cons={[ "Le médicament n'est pas visé", "Aucun prix publié" ]} />
 
 **Notre verdict.** Le meilleur choix pour un fabricant de cosmétiques ou de compléments alimentaires ; pas pour un laboratoire pharmaceutique.
+
+### 4. SAP S/4HANA Cloud : le standard des groupes, avec un service GxP
+
+<RankCard rank={4} name="SAP S/4HANA Cloud, édition privée" editor="SAP" origin="Allemagne" image="/images/erp/sap-s4hana.webp" credit="© SAP" imageAlt="Interface de SAP S/4HANA Cloud" bestFor="Les ETI et les groupes des sciences de la vie : fabricants de médicaments, biotechs, fabricants de dispositifs médicaux et façonniers." specs={[
+  { label: "Conformité", value: "Service de qualification GxP (édition privée)" },
+  { label: "Fonctions", value: "Lots, qualité, sérialisation, signatures" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "SAP est plateforme agréée" },
+]} />
+
+SAP vise les fabricants de médicaments, les biotechs et les fabricants de dispositifs médicaux, et cite un façonnier de taille moyenne, TriRx Pharmaceutical Services. Son livre blanc sur les enregistrements et signatures électroniques liste les domaines de S/4HANA qui soutiennent la conformité : gestion des lots, gestion de la qualité, sérialisation, planification de la production des industries de process, piste d'audit et signature numérique. Pour l'édition privée de S/4HANA Cloud, la qualification de l'installation peut être fournie sous forme de service GxP, facturé en pourcentage de l'abonnement. En novembre 2026, SAP a annoncé vouloir porter ce même niveau à son cloud public, sans date de disponibilité.
+
+Sa note globale, 3,98 sur 5, s'explique par la profondeur fonctionnelle et ce service de qualification, qui allège la validation. Mais SAP le rappelle lui-même : son analyse ne vaut pas certification par la FDA ou une autorité européenne, et le client reste seul responsable de sa conformité. Le projet est lourd, calibré pour les ETI et les groupes, et le prix n'est pas public. SAP est plateforme agréée pour la facture électronique.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Lots, qualité, sérialisation, piste d'audit et signature numérique", "Service de qualification GxP en édition privée", "SAP est plateforme agréée" ]} cons={[ "Un projet lourd, pensé pour les ETI et les groupes", "Prix non public, service GxP en supplément", "Offre GxP du cloud public annoncée mais pas encore datée" ]} />
+
+**Notre verdict.** La référence pour une ETI ou un groupe des sciences de la vie ; surdimensionné pour une PME.
+
+### 5. Microsoft Dynamics 365 Supply Chain Management : des fonctions GxP bien documentées
+
+<RankCard rank={5} name="Microsoft Dynamics 365 Supply Chain Management" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365" bestFor="Les ETI et les groupes de la fabrication de process qui veulent un ERP Microsoft, avec un partenaire spécialisé dans les sciences de la vie." specs={[
+  { label: "Fonctions", value: "Formules, quarantaine, statuts de lot, signatures" },
+  { label: "Déploiement", value: "Cloud Microsoft" },
+  { label: "Prix public", value: "182 € HT/util./mois (Premium 259,90 €)" },
+  { label: "Facture électronique", value: "PA tierce (Edicom)" },
+]} />
+
+Microsoft ne propose pas d'offre pharmaceutique clé en main, mais sa documentation décrit précisément les fonctions utiles. Les formules, sous-type de nomenclature pour la fabrication de process, gèrent les co-produits et sous-produits. Les ordres de quarantaine bloquent le stock, automatiquement à la réception si l'option est activée. Les codes de disposition des lots rendent un lot indisponible pour la planification, la réservation, le prélèvement et l'expédition. La durée de conservation et les attributs de lot se paramètrent, et la signature électronique, que Microsoft présente comme une exigence de conformité pour la pharmacie et le 21 CFR Part 11, est consignée dans un journal qui sert de piste d'audit.
+
+Sa note globale, 3,95 sur 5, s'explique par ces fonctions bien documentées et un prix public, 182 € HT par utilisateur et par mois (259,90 € HT en Premium), élevé pour une PME. Microsoft rappelle qu'aucune certification n'existe pour le Part 11 et que la conformité des applications reste à la charge du client : la validation et les spécificités pharmaceutiques reposent sur un partenaire. Pour la facture électronique, Microsoft n'est pas plateforme agréée : sa documentation française s'appuie sur Edicom.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Formules, quarantaine et codes de disposition des lots", "Signature électronique avec piste d'audit", "Prix public, cloud audité ISO 27001 et SOC" ]} cons={[ "Prix par utilisateur élevé pour une PME", "Pas d'offre pharmaceutique clé en main chez Microsoft", "Plateforme agréée tierce à connecter" ]} />
+
+**Notre verdict.** Une base solide pour une ETI de process qui choisit Microsoft, à compléter par un partenaire qui maîtrise la validation.
 
 ### 6. Sylob : une option lisible pour les biotechs et les jeunes laboratoires
 
@@ -188,7 +196,7 @@ Pourquoi la cinquième place ? Parce que Copilote ne vise pas le médicament : a
 
 Sylob, éditeur albigeois du groupe Forterro, consacre une page aux laboratoires pharmaceutiques et cosmétiques et aux sociétés de biotechnologie. Sa traçabilité ascendante et descendante gère les numéros de lot, les numéros de série et les codes UDI, pour répondre aux campagnes de rappel ; chaque action est enregistrée et historisée en base de données ; les phases d'études cliniques peuvent être suivies comme des projets. Les références citées sont des biotechs et des startups, comme TreeFrog Therapeutics ou Mablink Bioscience.
 
-Pourquoi la sixième place ? Pour des prix publics, 80 € HT par utilisateur et par mois en Essentiel et 125 € HT en Avancé, et une approche adaptée aux jeunes entreprises. Mais Sylob ne revendique pas la conformité de son logiciel : la page précise que « l'ERP ne remplace ni les audits ni les certifications », et ne décrit ni quarantaine ni libération des lots. L'hébergement repose sur Amazon Web Services, en Europe, et la plateforme agréée partenaire est Esker.
+Sa note globale, 3,92 sur 5, s'explique par des prix publics, 80 € HT par utilisateur et par mois en Essentiel et 125 € HT en Avancé, et une approche adaptée aux jeunes entreprises. Mais Sylob ne revendique pas la conformité de son logiciel : la page précise que « l'ERP ne remplace ni les audits ni les certifications », et ne décrit ni quarantaine ni libération des lots. L'hébergement repose sur Amazon Web Services, en Europe, et la plateforme agréée partenaire est Esker.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Lots, séries et codes UDI, historique de chaque action", "Suivi des études cliniques en mode projet", "Prix publics, plateforme agréée partenaire nommée" ]} cons={[ "Aucune conformité BPF ou Part 11 revendiquée", "Quarantaine et libération non décrites", "Hébergement sur une infrastructure américaine (AWS)" ]} />
 
@@ -205,7 +213,7 @@ Pourquoi la sixième place ? Pour des prix publics, 80 € HT par utilisateur et
 
 QAD présente Adaptive ERP comme une plateforme pour les fabricants de dispositifs médicaux, de médicaments, les biotechs et les façonniers, avec un « support intégré » du 21 CFR Part 11, du Part 820 et des Parts 210 et 211. L'éditeur met en avant l'intégrité des dossiers de lot et la gestion des déviations, les blocages qualité liés aux lots concernés, des simulations de rappel réduites à une requête, et une sérialisation native qui couvre les exigences américaines et celles de différents pays.
 
-Pourquoi la septième place ? Parce que le discours est centré sur la réglementation américaine, sans mention des BPF européennes ni de l'Annexe 11, et que ni la présence en France ni la plateforme agréée ne sont documentées. QAD annonce des fonctions de conformité documentaire pour la France, sans figurer sur la liste des plateformes agréées.
+Sa note globale, 2,98 sur 5, tient compte de deux limites : le discours est centré sur la réglementation américaine, sans mention des BPF européennes ni de l'Annexe 11, et ni la présence en France ni la plateforme agréée ne sont documentées. QAD annonce des fonctions de conformité documentaire pour la France, sans figurer sur la liste des plateformes agréées.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Part 11, dossiers de lot et gestion des déviations", "Blocages qualité par lot et rappels simulés", "Sérialisation native" ]} cons={[ "Discours centré sur la réglementation américaine", "Présence en France et plateforme agréée non documentées", "Aucun prix publié" ]} />
 
@@ -222,7 +230,7 @@ Pourquoi la septième place ? Parce que le discours est centré sur la réglemen
 
 Aptean Life Sciences ERP, construit sur Microsoft Dynamics 365 Business Central et fourni en SaaS, vise les entreprises de la nutraceutique, des compléments alimentaires, de la cosmétique et des soins personnels. Sa page française annonce des formules sensibles à la puissance, des nomenclatures multiniveaux, des dossiers de lot électroniques, des flux de signature électronique « conformes à la norme 21 CFR Part 11 », le stockage centralisé des fiches de données de sécurité et des certificats d'analyse, les contrôles en cours de fabrication, les non-conformités et les CAPA, et l'intégration d'une balance pour la pesée. Pour la chimie et la pharmacie, l'éditeur propose aussi Aptean Process Manufacturing ERP, Ross Edition.
 
-Pourquoi la huitième place ? Parce que le discours est américain (FDA, MoCRA), sans mention de l'Annexe 11, de l'ANSM ni de la sérialisation européenne, que le médicament n'est pas la cible de Life Sciences ERP, et que ni la présence en France ni la plateforme agréée ne sont précisées.
+Sa note globale, 2,75 sur 5, tient compte de trois limites : le discours est américain (FDA, MoCRA), sans mention de l'Annexe 11, de l'ANSM ni de la sérialisation européenne ; le médicament n'est pas la cible de Life Sciences ERP ; et ni la présence en France ni la plateforme agréée ne sont précisées.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Formules sensibles à la puissance et dossiers de lot électroniques", "Signature électronique Part 11, CAPA et non-conformités", "Pesée intégrée" ]} cons={[ "Discours centré sur la FDA, sans Annexe 11 ni sérialisation européenne", "Médicament hors de la cible annoncée", "Présence en France et plateforme agréée non précisées" ]} />
 
@@ -233,9 +241,9 @@ Pourquoi la huitième place ? Parce que le discours est américain (FDA, MoCRA),
 <DataTable sites caption="ERP pour le secteur pharmaceutique : comparatif (informations vérifiées le 8 décembre 2026)" columns={["ERP", "Idéal pour", "Conformité revendiquée par l'éditeur", "Prix public", "Facture électronique"]} rows={[
   { 0: "Divalto Industry", 1: "PME et ETI françaises du secteur", 2: "Qualité ISO 9001 ; BPF non documentées", 3: "Dès 80 €/util./mois", 4: "PA Docoon intégrée", _best: true },
   ["Sage X3 Progilife", "Laboratoires et façonniers sous BPF", "BPF, Part 11, Annexe 11 (partenaire)", "Sur devis", "Sage est PA"],
+  ["Infologic Copilote", "Cosmétique, nutraceutique", "BPF cosmétiques ISO 22716", "Sur devis", "Infologic est PA"],
   ["SAP S/4HANA Cloud, édition privée", "ETI et groupes", "Service de qualification GxP", "Sur devis", "SAP est PA"],
   ["Microsoft Dynamics 365 Supply Chain Management", "ETI de process sur Microsoft", "Signature électronique, aucune certification", "182 € HT/util./mois", "PA tierce (Edicom)"],
-  ["Infologic Copilote", "Cosmétique, nutraceutique", "BPF cosmétiques ISO 22716", "Sur devis", "Infologic est PA"],
   ["Sylob", "PME, biotechs, startups", "Aucune revendiquée", "80 ou 125 € HT/util./mois", "PA partenaire Esker"],
   ["QAD Adaptive ERP", "Laboratoires tournés vers les États-Unis", "Part 11, Part 210/211", "Sur devis", "Non communiqué"],
   ["Aptean Life Sciences ERP", "Nutraceutique, cosmétique", "Signature électronique Part 11", "Sur devis", "Non communiqué"],
@@ -263,7 +271,7 @@ Plusieurs solutions sont citées par les intégrateurs sans que nous ayons pu v�
 
 ## Comment nous avons établi ce classement
 
-Nous avons retenu des ERP qui revendiquent explicitement la pharmacie, la cosmétique ou les sciences de la vie, et les avons comparés sur six critères : la traçabilité et les rappels, la qualité, la conformité documentée par l'éditeur (statuts de lot, libération, piste d'audit, signature électronique, sérialisation, validation), l'adéquation aux PME et ETI françaises (présence, hébergement, accompagnement), la transparence des prix et la facture électronique. Le classement général pondère ces critères pour l'ensemble des fabricants du secteur, chimie, ingrédients et cosmétique compris, qui ne relèvent pas tous des BPF du médicament. Pour un fabricant de médicaments, en revanche, la conformité documentée est éliminatoire : sur ce critère, Sage X3 Progilife est le mieux documenté, suivi de SAP S/4HANA Cloud. Toutes les informations viennent des sites des éditeurs, de leurs partenaires et des textes officiels, consultés le 8 décembre 2026, avec les formulations exactes pour les déclarations de conformité ; lorsqu'une information n'est pas publiée, nous l'indiquons.
+Nous avons retenu des ERP qui revendiquent explicitement la pharmacie, la cosmétique ou les sciences de la vie, et les avons notés avec la grille présentée plus haut. Dans ce secteur réglementé, la conformité et la traçabilité pharmaceutiques pèsent 45 % de la note. Le classement vaut pour l'ensemble des fabricants du secteur, chimie, ingrédients et cosmétique compris, qui ne relèvent pas tous des BPF du médicament. Pour un fabricant de médicaments, en revanche, la conformité documentée est éliminatoire : sur ce critère, Sage X3 Progilife obtient la meilleure note, suivi de SAP S/4HANA Cloud et de QAD. Toutes les informations viennent des sites des éditeurs, de leurs partenaires et des textes officiels, consultés le 8 décembre 2026, avec les formulations exactes pour les déclarations de conformité ; lorsqu'une information n'est pas publiée, nous l'indiquons.
 
 ## Questions fréquentes
 

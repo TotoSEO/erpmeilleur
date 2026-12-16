@@ -2,23 +2,24 @@
 title: "Meilleur ERP métallerie, chaudronnerie et usinage en 2026 : le classement des 8 solutions"
 seoTitle: "Meilleur ERP métallerie et usinage 2026 : classement"
 excerpt: "Devis à partir du plan, nomenclatures issues de la CAO, chutes de tôle, sous-traitance de traitement, facturation à l'avancement, pose sur chantier : le travail des métaux met un ERP à l'épreuve. Voici les huit solutions qui s'en sortent le mieux en 2026, de l'atelier de dix personnes à la PMI multi-sites."
-description: "Meilleur ERP métallerie, chaudronnerie et usinage 2026 : Divalto Industry, Clipper, Sylob, TopSolid'Erp, Silog, Abas… 8 ERP comparés, prix publics inclus."
+description: "Meilleur ERP métallerie, chaudronnerie et usinage 2026 : Divalto Industry, Sylob, Clipper, Cegid, Silog, TopSolid'Erp… 8 ERP comparés, prix publics inclus."
 heroImage: "/images/meilleurs-erp-metallerie-chaudronnerie-usinage.webp"
 heroAlt: "Soudeur au travail dans un atelier de chaudronnerie, devant un ensemble mécano-soudé"
 readingTime: "18 min"
+updatedDate: "16 décembre 2026"
 publishedDate: "16 novembre 2026"
 badges:
   - { label: "Classement 2026", tone: "blue", variant: "gradient" }
   - { label: "Métallerie", tone: "neutral", variant: "soft", mono: true }
 ranking:
   - { name: "Divalto Industry", editor: "Divalto", anchor: "1-divalto-industry--le-choix-métallerie-du-plan-à-la-pose" }
-  - { name: "Clipper", editor: "Clip Industrie (Forterro)", anchor: "2-clipper--la-référence-des-ateliers-de-sous-traitance" }
-  - { name: "Sylob ERP", editor: "Forterro", anchor: "3-sylob-erp--lusinage-et-la-chaudronnerie-avec-des-prix-publics" }
-  - { name: "TopSolid'Erp", editor: "TopSolid", anchor: "4-topsoliderp--lerp-relié-à-la-cfao" }
+  - { name: "Sylob ERP", editor: "Forterro", anchor: "2-sylob-erp--lusinage-et-la-chaudronnerie-avec-des-prix-publics" }
+  - { name: "Clipper", editor: "Clip Industrie (Forterro)", anchor: "3-clipper--la-référence-des-ateliers-de-sous-traitance" }
+  - { name: "Cegid XRP Flex", editor: "Cegid", anchor: "4-cegid-xrp-flex--lerp-cloud-généraliste-avec-un-module-de-production" }
   - { name: "Silog ERP", editor: "Forterro", anchor: "5-silog-erp--la-tôlerie-chaudronnerie-côté-tpe-et-pme" }
-  - { name: "Abas ERP", editor: "Forterro", anchor: "6-abas-erp--la-métallurgie-des-pme-et-eti-internationales" }
+  - { name: "TopSolid'Erp", editor: "TopSolid", anchor: "6-topsoliderp--lerp-relié-à-la-cfao" }
   - { name: "Infor CloudSuite Industrial", editor: "Infor", anchor: "7-infor-cloudsuite-industrial--le-stock-dimensionnel-dans-le-cloud" }
-  - { name: "Cegid XRP Flex", editor: "Cegid", anchor: "8-cegid-xrp-flex--lerp-cloud-généraliste-avec-un-module-de-production" }
+  - { name: "Abas ERP", editor: "Forterro", anchor: "8-abas-erp--la-métallurgie-des-pme-et-eti-internationales" }
 faq:
   - q: "Quel est le meilleur ERP pour une entreprise de métallerie ou de chaudronnerie ?"
     a: "Pour une PME de métallerie, de mécano-soudure ou de chaudronnerie qui fabrique à l'affaire et pose sur chantier, Divalto Industry est notre premier choix : données techniques reliées à la CAO, configurateur, gestion des chutes, facturation à l'avancement et suivi de chantier hors ligne, avec un prix public dès 80 € par utilisateur et par mois. Pour un atelier de sous-traitance pure (tôlerie, décolletage, usinage), Clipper est la référence du créneau, et Sylob convient aux PME qui veulent un ERP de production cloud avec des tarifs publics."
@@ -40,16 +41,17 @@ import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import FeatureColumns from '../../components/FeatureColumns.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, vérifié le 16 novembre 2026" ranking={[
   { name: "Divalto Industry", text: "Le meilleur choix pour une entreprise de métallerie, de mécano-soudure ou de chaudronnerie qui fabrique à l'affaire et termine sur chantier : aucune autre solution du classement ne relie aussi clairement le bureau d'études, l'atelier, la pose et la facturation, à un prix connu." },
-  { name: "Clipper", text: "Si votre atelier découpe, plie, soude ou usine pour des donneurs d'ordre, Clipper est le spécialiste à mettre en face de Divalto Industry lors des démonstrations." },
   { name: "Sylob ERP", text: "Le bon choix pour une PME d'usinage ou de chaudronnerie qui veut un ERP de production cloud, un configurateur et un budget lisible dès le premier rendez-vous." },
-  { name: "TopSolid'Erp", text: "À inscrire d'office dans la consultation si votre bureau des méthodes programme déjà sous TopSolid ; à challenger sur le prix et le déploiement dans les autres cas." },
-  { name: "Silog ERP", text: "Une option solide pour une PME de tôlerie ou de chaudronnerie qui veut un interlocuteur unique et suit déjà son TRS, à condition de clarifier déploiement et budget dès le premier échange." },
-  { name: "Abas ERP", text: "Le bon calibre pour une PMI de transformation des métaux qui a plusieurs sites ou des clients à l'international." },
-  { name: "Infor CloudSuite Industrial", text: "À étudier pour un groupe de fabrication métallique multi-sites ; pour une PMI française de 10 à 500 salariés, les éditeurs hexagonaux du classement seront plus simples à déployer." },
+  { name: "Clipper", text: "Si votre atelier découpe, plie, soude ou usine pour des donneurs d'ordre, Clipper est le spécialiste à mettre en face de Divalto Industry lors des démonstrations." },
   { name: "Cegid XRP Flex", text: "Pertinent si la production n'est qu'une partie de votre activité." },
+  { name: "Silog ERP", text: "Une option solide pour une PME de tôlerie ou de chaudronnerie qui veut un interlocuteur unique et suit déjà son TRS, à condition de clarifier déploiement et budget dès le premier échange." },
+  { name: "TopSolid'Erp", text: "À inscrire d'office dans la consultation si votre bureau des méthodes programme déjà sous TopSolid ; à challenger sur le prix et le déploiement dans les autres cas." },
+  { name: "Infor CloudSuite Industrial", text: "À étudier pour un groupe de fabrication métallique multi-sites ; pour une PMI française de 10 à 500 salariés, les éditeurs hexagonaux du classement seront plus simples à déployer." },
+  { name: "Abas ERP", text: "Le bon calibre pour une PMI de transformation des métaux qui a plusieurs sites ou des clients à l'international." },
 ]} note="Le premier critère de choix reste votre mode de production : sous-traitance à la commande, affaire avec pose, ou série sur stock." />
 
 Un atelier de métallerie ou de chaudronnerie ne vend pas un catalogue, il vend un plan. Chaque devis part d'un dessin, d'une nuance d'acier, d'un temps de découpe, de pliage ou de soudage estimé à la main, et la marge se joue sur ce qui n'était pas prévu : une chute de tôle mal valorisée, une reprise après contrôle, un sous-traitant en galvanisation qui livre avec trois jours de retard. C'est ce quotidien-là qu'un ERP doit savoir absorber, et c'est sur ce terrain que nous avons comparé les huit solutions de ce classement.
@@ -62,13 +64,13 @@ Ce classement complète notre comparatif général des [ERP industriels](/meille
 
 <RankingList title="Notre classement métallerie 2026" items={[
   { name: "Divalto Industry", anchor: "1-divalto-industry--le-choix-métallerie-du-plan-à-la-pose", note: "Le choix métallerie : données techniques CAO, chutes, affaire, chantier et prix public." },
-  { name: "Clipper", anchor: "2-clipper--la-référence-des-ateliers-de-sous-traitance", note: "La référence des ateliers de sous-traitance, plus de 2 000 entreprises équipées." },
-  { name: "Sylob ERP", anchor: "3-sylob-erp--lusinage-et-la-chaudronnerie-avec-des-prix-publics", note: "Usinage, chaudronnerie, tôlerie et soudage, avec des prix publics de 80 à 125 € HT." },
-  { name: "TopSolid'Erp", anchor: "4-topsoliderp--lerp-relié-à-la-cfao", note: "L'ERP qui prolonge la CFAO TopSolid, verticalisé tôlerie, chaudronnerie et décolletage." },
+  { name: "Sylob ERP", anchor: "2-sylob-erp--lusinage-et-la-chaudronnerie-avec-des-prix-publics", note: "Usinage, chaudronnerie, tôlerie et soudage, avec des prix publics de 80 à 125 € HT." },
+  { name: "Clipper", anchor: "3-clipper--la-référence-des-ateliers-de-sous-traitance", note: "La référence des ateliers de sous-traitance, plus de 2 000 entreprises équipées." },
+  { name: "Cegid XRP Flex", anchor: "4-cegid-xrp-flex--lerp-cloud-généraliste-avec-un-module-de-production", note: "Un ERP cloud généraliste avec module de production, plateforme agréée comprise." },
   { name: "Silog ERP", anchor: "5-silog-erp--la-tôlerie-chaudronnerie-côté-tpe-et-pme", note: "Une page tôlerie-chaudronnerie concrète pour les TPE et PME, du chiffrage au TRS." },
-  { name: "Abas ERP", anchor: "6-abas-erp--la-métallurgie-des-pme-et-eti-internationales", note: "La métallurgie des PME et ETI de 50 à 500 salariés, souvent internationales." },
+  { name: "TopSolid'Erp", anchor: "6-topsoliderp--lerp-relié-à-la-cfao", note: "L'ERP qui prolonge la CFAO TopSolid, verticalisé tôlerie, chaudronnerie et décolletage." },
   { name: "Infor CloudSuite Industrial", anchor: "7-infor-cloudsuite-industrial--le-stock-dimensionnel-dans-le-cloud", note: "Le stock dimensionnel par nuance et épaisseur, pour les groupes multi-sites." },
-  { name: "Cegid XRP Flex", anchor: "8-cegid-xrp-flex--lerp-cloud-généraliste-avec-un-module-de-production", note: "Un ERP cloud généraliste avec module de production, plateforme agréée comprise." },
+  { name: "Abas ERP", anchor: "8-abas-erp--la-métallurgie-des-pme-et-eti-internationales", note: "La métallurgie des PME et ETI de 50 à 500 salariés, souvent internationales." },
 ]} />
 
 ## Ce qu'un ERP du travail des métaux doit savoir faire
@@ -86,11 +88,18 @@ Un ERP généraliste sait gérer des articles, des commandes et des factures. Un
 
 Pour la mécanique de base d'une GPAO (calcul des besoins, ordres de fabrication, gammes), notre guide sur [le module de production](/erp-production-gpao/) pose les définitions. Et si vous rédigez une consultation, notre [modèle de cahier des charges ERP](/cahier-des-charges-erp/) vous aidera à transformer ces six familles en exigences vérifiables en démonstration.
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure l'adéquation au métier, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-metallerie-chaudronnerie-usinage" />
+
 ## Les 8 ERP en détail
 
 ### 1. Divalto Industry : le choix métallerie, du plan à la pose
 
-<RankCard rank={1} highlight name="Divalto Industry" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Plan de charge d'un centre de production dans Divalto Industry" badge="Notre choix métallerie" bestFor="Les PME et ETI de métallerie, de mécano-soudure et de chaudronnerie qui fabriquent à l'affaire et posent sur chantier." specs={[
+<RankCard rank={1} highlight name="Divalto Industry" badge="Notre choix métallerie" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto-industry.webp" credit="© Divalto" imageAlt="Plan de charge d'un centre de production dans Divalto Industry" bestFor="Les PME et ETI de métallerie, de mécano-soudure et de chaudronnerie qui fabriquent à l'affaire et posent sur chantier." specs={[
   { label: "Modes de production", value: "Affaire, commande, stock" },
   { label: "Déploiement", value: "SaaS hébergé en France ou sur site" },
   { label: "Prix public", value: "Dès 80 €/utilisateur/mois" },
@@ -109,28 +118,9 @@ Les références publiées restent le point à creuser. Sur la page métallerie,
 
 **Notre verdict.** Le meilleur choix pour une entreprise de métallerie, de mécano-soudure ou de chaudronnerie qui fabrique à l'affaire et termine sur chantier : aucune autre solution du classement ne relie aussi clairement le bureau d'études, l'atelier, la pose et la facturation, à un prix connu.
 
-### 2. Clipper : la référence des ateliers de sous-traitance
+### 2. Sylob ERP : l'usinage et la chaudronnerie avec des prix publics
 
-<RankCard rank={2} name="Clipper" editor="Clip Industrie (Forterro)" origin="France" image="/images/erp/clipper.webp" credit="© Clipper" imageAlt="Interface de l'ERP Clipper" bestFor="Les TPE et PME de tôlerie, de chaudronnerie, de décolletage et d'usinage qui travaillent sur plan et en petites séries." specs={[
-  { label: "Clients", value: "Plus de 2 000 entreprises, 25 000 utilisateurs" },
-  { label: "Déploiement", value: "Sur site, option cloud (selon l'éditeur, oct. 2026)" },
-  { label: "Prix affiché", value: "Dès 4 000 € pour 3 utilisateurs (à préciser)" },
-  { label: "Facture électronique", value: "Native, via PA partenaire" },
-]} />
-
-Clipper est l'ERP que l'on croise le plus souvent dans les ateliers de sous-traitance métallique, et les chiffres le confirment : plus de 2 000 entreprises et plus de 25 000 utilisateurs l'utilisent chaque jour selon Forterro, qui affiche même un compteur à 30 000 utilisateurs sur la même page. Son éditeur, Clip Industrie, a rejoint le groupe en juillet 2017 ; le communiqué de l'époque le décrivait déjà comme particulièrement adapté aux fabricants de produits métalliques, aux chaudronniers et aux décolleteurs, avec près de 2 000 clients. Clip Industrie édite aussi Helios ERP, destiné à l'aéronautique et à la défense.
-
-Le positionnement est assumé : une solution « prête à l'emploi, rapide à mettre en œuvre et facile à utiliser », développée pour les TPE et PME industrielles qui fabriquent en flux tirés, sur plan ou en petites séries. Les témoignages publiés sont ceux d'un découpeur-emboutisseur (DMG), d'un fabricant d'ensembles mécano-soudés fondé en 1865 (PEYRE) et d'un décolleteur (Décolletage du Berry). Un dirigeant y salue « sa gestion des devis dédiée aux tôliers, ou l'optimisation de la découpe et des chutes », un autre le passage d'un réapprovisionnement à vue à une gestion des stocks en MRP. Lors de notre lecture du site de l'éditeur pour le classement industrie, en octobre 2026, nous avions relevé la gestion des matières et des chutes, une interface CFAO-ERP, des devis techniques, le pilotage d'atelier en mobilité, la qualité et la traçabilité, un déploiement sur site avec option cloud et un tarif d'entrée « à partir de 4 000 € pour 3 utilisateurs », sans précision de périodicité.
-
-Pourquoi deuxième et pas premier ? Parce que le site de Clip Industrie était injoignable le 16 novembre 2026, ce qui nous empêche de confirmer ces détails, et surtout parce que Clipper s'arrête là où Divalto continue : ni suivi de chantier ni gestion à l'affaire avec facturation d'avancement ne figurent dans ce que l'éditeur met en avant. Pour un atelier de sous-traitance pure, c'est sans importance. Pour un métallier qui pose, cela compte.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Taillé pour la tôlerie, la chaudronnerie, le décolletage et l'usinage sur plan", "La base installée la plus large de son créneau", "Une prise en main pensée pour les petites structures, avec un tarif d'entrée affiché" ]} cons={[ "Site éditeur injoignable lors de notre vérification : tarif et déploiement à confirmer", "Pas de suivi de chantier ni de facturation d'affaire mis en avant", "Un outil de TPE et PME, moins armé pour une ETI multi-sites" ]} />
-
-**Notre verdict.** Si votre atelier découpe, plie, soude ou usine pour des donneurs d'ordre, Clipper est le spécialiste à mettre en face de Divalto Industry lors des démonstrations.
-
-### 3. Sylob ERP : l'usinage et la chaudronnerie avec des prix publics
-
-<RankCard rank={3} name="Sylob ERP" editor="Forterro" origin="France (Albi)" image="/images/erp/sylob.webp" credit="© Sylob" imageAlt="Interface de l'ERP Sylob" bestFor="Les PME et ETI d'usinage, de chaudronnerie, de tôlerie ou de soudage qui veulent un ERP de production cloud avec un prix connu." specs={[
+<RankCard rank={2} name="Sylob ERP" editor="Forterro" origin="France (Albi)" image="/images/erp/sylob.webp" credit="© Sylob" imageAlt="Interface de l'ERP Sylob" bestFor="Les PME et ETI d'usinage, de chaudronnerie, de tôlerie ou de soudage qui veulent un ERP de production cloud avec un prix connu." specs={[
   { label: "Points forts", value: "Configurateur, APS CADPLAN, gestion à l'affaire" },
   { label: "Déploiement", value: "Cloud (AWS), multi-tenant ou dédié" },
   { label: "Prix public", value: "80 € HT (Essentiel), 125 € HT (Avancé)" },
@@ -141,30 +131,47 @@ Sylob consacre une page entière au « travail du métal », qu'il définit comm
 
 Le périmètre est l'un des plus complets du classement pour une usine : CAO et données techniques, configurateur technique et commercial, gestion à l'affaire, calcul des besoins, ordonnancement selon les capacités machines, planification avancée avec le module CADPLAN, pilotage d'atelier, qualité et traçabilité, GMAO, compétences et habilitations, GED, finance, BI, multi-établissements. Sylob met en avant un module de facturation électronique intégré et des briques d'IA et d'IoT avec Prodaso. Les tarifs sont publics et détaillés : 80 € HT par utilisateur et par mois en Essentiel, 125 € HT en Avancé (tous deux en architecture multi-tenant), Expert sur devis avec un environnement dédié pour les ETI. L'éditeur précise que ces tarifs 2026 sont indicatifs, que des coûts d'intégration s'ajoutent, et qu'un déploiement prend de quelques semaines en Essentiel à quelques mois au-delà.
 
-Pourquoi troisième ? Parce que la page métal, très juste sur les enjeux, reste générale sur les fonctions : rien n'y détaille la gestion des chutes, le stock par format ou le suivi de chantier, là où Divalto et Clipper nomment les choses. Et l'hébergement sur AWS, un fournisseur américain, mérite une question si la souveraineté des données compte pour vous.
+Sa note globale, 4,45 sur 5, s'explique ainsi : la page métal, très juste sur les enjeux, reste générale sur les fonctions : rien n'y détaille la gestion des chutes, le stock par format ou le suivi de chantier, là où Divalto et Clipper nomment les choses. Et l'hébergement sur AWS, un fournisseur américain, mérite une question si la souveraineté des données compte pour vous.
 
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Usinage, chaudronnerie, tôlerie, soudage et fonderie explicitement couverts", "Configurateur, APS et gestion à l'affaire dans un ERP cloud", "Des prix publics par utilisateur, avec le détail des architectures" ]} cons={[ "Chutes, stock par format et chantier non détaillés sur la page métal", "Tarifs « indicatifs et non contractuels », intégration en sus", "Hébergement AWS : une question de souveraineté à poser" ]} />
 
 **Notre verdict.** Le bon choix pour une PME d'usinage ou de chaudronnerie qui veut un ERP de production cloud, un configurateur et un budget lisible dès le premier rendez-vous.
 
-### 4. TopSolid'Erp : l'ERP relié à la CFAO
+### 3. Clipper : la référence des ateliers de sous-traitance
 
-<RankCard rank={4} name="TopSolid'Erp" editor="TopSolid" origin="France" bestFor="Les PME et PMI de mécanique de précision, de tôlerie, de chaudronnerie ou de décolletage, surtout si elles conçoivent et programment déjà avec TopSolid." specs={[
-  { label: "Points forts", value: "Chaîne numérique CAO-FAO-ERP, qualité, ordonnancement natif" },
-  { label: "Déploiement", value: "Non précisé sur la page produit" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "Non précisée" },
+<RankCard rank={3} name="Clipper" editor="Clip Industrie (Forterro)" origin="France" image="/images/erp/clipper.webp" credit="© Clipper" imageAlt="Interface de l'ERP Clipper" bestFor="Les TPE et PME de tôlerie, de chaudronnerie, de décolletage et d'usinage qui travaillent sur plan et en petites séries." specs={[
+  { label: "Clients", value: "Plus de 2 000 entreprises, 25 000 utilisateurs" },
+  { label: "Déploiement", value: "Sur site, option cloud (selon l'éditeur, oct. 2026)" },
+  { label: "Prix affiché", value: "Dès 4 000 € pour 3 utilisateurs (à préciser)" },
+  { label: "Facture électronique", value: "Native, via PA partenaire" },
 ]} />
 
-TopSolid est d'abord connu pour sa CFAO : TopSolid'Design, TopSolid'Cam pour l'usinage, TopSolid'Cut et TopSolid'Steel pour la tôlerie et la construction métallique. Son ERP, TopSolid'Erp, est présenté comme le maillon de gestion d'une « chaîne numérique intégrée regroupant la CAO, la FAO, la gestion des données de produit (PDM), la gestion des données d'atelier, l'ERP, la simulation et la réalité virtuelle ». L'éditeur, qui se dit présent « depuis 40 ans en France », le décline en solutions verticalisées pour la mécanique de précision, la tôlerie, la chaudronnerie, le décolletage, le composite et la machine spéciale, et vise les PME-PMI, y compris multi-sites ou multi-sociétés, qui travaillent à la commande, à l'affaire ou sur prévisions.
+Clipper est l'ERP que l'on croise le plus souvent dans les ateliers de sous-traitance métallique, et les chiffres le confirment : plus de 2 000 entreprises et plus de 25 000 utilisateurs l'utilisent chaque jour selon Forterro, qui affiche même un compteur à 30 000 utilisateurs sur la même page. Son éditeur, Clip Industrie, a rejoint le groupe en juillet 2017 ; le communiqué de l'époque le décrivait déjà comme particulièrement adapté aux fabricants de produits métalliques, aux chaudronniers et aux décolleteurs, avec près de 2 000 clients. Clip Industrie édite aussi Helios ERP, destiné à l'aéronautique et à la défense.
 
-Sur le fond, la GPAO est sérieuse : calcul des besoins, PIC, PDP et plan directeur d'achats, APS, ordonnancement natif au plus tôt ou au plus tard en capacité finie ou infinie, planification des opérations de sous-traitance, pilote d'atelier iProd qui dématérialise instructions, documentation et pointages. La qualité est l'un des points forts revendiqués (FAI, fiches de non-conformité, rapports de contrôle, dérogations, cotations fournisseurs), avec une traçabilité qui va jusqu'aux « certificats et normes matières et fournitures », un point que peu d'éditeurs écrivent noir sur blanc. GMAO et GED complètent l'ensemble, et TopSolid se présente comme éditeur et intégrateur, avec une seule équipe.
+Le positionnement est assumé : une solution « prête à l'emploi, rapide à mettre en œuvre et facile à utiliser », développée pour les TPE et PME industrielles qui fabriquent en flux tirés, sur plan ou en petites séries. Les témoignages publiés sont ceux d'un découpeur-emboutisseur (DMG), d'un fabricant d'ensembles mécano-soudés fondé en 1865 (PEYRE) et d'un décolleteur (Décolletage du Berry). Un dirigeant y salue « sa gestion des devis dédiée aux tôliers, ou l'optimisation de la découpe et des chutes », un autre le passage d'un réapprovisionnement à vue à une gestion des stocks en MRP. Lors de notre lecture du site de l'éditeur pour le classement industrie, en octobre 2026, nous avions relevé la gestion des matières et des chutes, une interface CFAO-ERP, des devis techniques, le pilotage d'atelier en mobilité, la qualité et la traçabilité, un déploiement sur site avec option cloud et un tarif d'entrée « à partir de 4 000 € pour 3 utilisateurs », sans précision de périodicité.
 
-Ce qui le retient à la quatrième place tient à ce que la page ne dit pas : aucun tarif, aucun nombre de clients, aucun mode de déploiement (cloud ou sur site) ni mention de la facture électronique. Et l'intérêt de la chaîne numérique est maximal pour un atelier déjà équipé de la CFAO TopSolid ; pour les autres, l'argument pèse moins.
+Sa note globale, 4,25 sur 5, s'explique ainsi : le site de Clip Industrie était injoignable le 16 novembre 2026, ce qui nous empêche de confirmer ces détails, et surtout parce que Clipper s'arrête là où Divalto continue : ni suivi de chantier ni gestion à l'affaire avec facturation d'avancement ne figurent dans ce que l'éditeur met en avant. Pour un atelier de sous-traitance pure, c'est sans importance. Pour un métallier qui pose, cela compte.
 
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "La continuité CAO-FAO-ERP la plus aboutie du classement", "Traçabilité des certificats et normes matières, qualité très complète", "Verticaux tôlerie, chaudronnerie, décolletage et mécanique de précision" ]} cons={[ "Ni tarif, ni nombre de clients, ni mode de déploiement sur la page produit", "Facture électronique non précisée", "Un intérêt surtout évident pour les utilisateurs de la CFAO TopSolid" ]} />
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Taillé pour la tôlerie, la chaudronnerie, le décolletage et l'usinage sur plan", "La base installée la plus large de son créneau", "Une prise en main pensée pour les petites structures, avec un tarif d'entrée affiché" ]} cons={[ "Site éditeur injoignable lors de notre vérification : tarif et déploiement à confirmer", "Pas de suivi de chantier ni de facturation d'affaire mis en avant", "Un outil de TPE et PME, moins armé pour une ETI multi-sites" ]} />
 
-**Notre verdict.** À inscrire d'office dans la consultation si votre bureau des méthodes programme déjà sous TopSolid ; à challenger sur le prix et le déploiement dans les autres cas.
+**Notre verdict.** Si votre atelier découpe, plie, soude ou usine pour des donneurs d'ordre, Clipper est le spécialiste à mettre en face de Divalto Industry lors des démonstrations.
+
+### 4. Cegid XRP Flex : l'ERP cloud généraliste avec un module de production
+
+<RankCard rank={4} name="Cegid XRP Flex" editor="Cegid" origin="France (Lyon)" image="/images/erp/cegid-xrp-flex.webp" credit="© Cegid" imageAlt="Interface de Cegid XRP Flex" bestFor="Les PME qui mêlent négoce, services et une production simple, et veulent régler la facture électronique avec un seul fournisseur." specs={[
+  { label: "Production", value: "Module Gestion de production (Manufacturing)" },
+  { label: "Déploiement", value: "Cloud" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "Cegid est plateforme agréée" },
+]} />
+
+Cegid XRP Flex est un ERP cloud « conçu pour la croissance des PME et entreprises moyennes », qui couvre achats, production, relation client et finance. Son module de gestion de production permet de configurer articles et nomenclatures pour générer automatiquement les ordres de fabrication depuis un devis ou une commande, de suivre l'avancement et l'affectation des ressources humaines et machines, de déclencher les achats sur niveaux de stock, de gérer plusieurs entrepôts avec lots, séries et codes-barres, et d'intégrer un contrôle qualité qui bloque les lots non conformes. Cegid cite le témoignage de Sobracore, dont le président salue « un suivi et une automatisation des process de production » grâce au paramétrage des articles et des nomenclatures.
+
+Sa note globale, 3,60 sur 5, s'explique ainsi : rien, dans la documentation consultée, ne parle le langage du métal : ni chutes, ni stock par format, ni CFAO, ni certificats matière, ni chantier. C'est un ERP généraliste cohérent, avec un avantage réel : Cegid est lui-même plateforme agréée pour la facture électronique. Pour une PME qui fait un peu de fabrication au milieu d'une activité de négoce ou de services, c'est pertinent ; pour un atelier de chaudronnerie, c'est insuffisant. Vous trouverez d'autres généralistes comparables dans notre [classement des ERP pour PME](/meilleurs-erp-pme/).
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un ERP cloud cohérent de la production à la finance", "Cegid est plateforme agréée", "Configuration des nomenclatures et ordres de fabrication automatiques" ]} cons={[ "Aucune fonction propre au travail des métaux documentée", "Prix sur devis", "Un module de production pensé pour une fabrication simple" ]} />
+
+**Notre verdict.** Pertinent si la production n'est qu'une partie de votre activité. Un atelier de métallerie, de tôlerie ou d'usinage trouvera mieux plus haut dans ce classement.
 
 ### 5. Silog ERP : la tôlerie-chaudronnerie côté TPE et PME
 
@@ -183,22 +190,24 @@ Deux fonctions se remarquent : le calcul du taux de rendement synthétique (TRS)
 
 **Notre verdict.** Une option solide pour une PME de tôlerie ou de chaudronnerie qui veut un interlocuteur unique et suit déjà son TRS, à condition de clarifier déploiement et budget dès le premier échange.
 
-### 6. Abas ERP : la métallurgie des PME et ETI internationales
+### 6. TopSolid'Erp : l'ERP relié à la CFAO
 
-<RankCard rank={6} name="Abas ERP" editor="Forterro" origin="Allemagne (Karlsruhe), filiale française à Villeurbanne" image="/images/erp/abas.webp" credit="© Abas / Forterro" imageAlt="Visuel de présentation d'Abas ERP" bestFor="Les PME et ETI de transformation des métaux de 50 à 500 salariés, souvent multi-sites ou exportatrices." specs={[
-  { label: "Clients", value: "4 000 entreprises, 120 000 utilisateurs" },
-  { label: "Déploiement", value: "Sur site ou cloud" },
+<RankCard rank={6} name="TopSolid'Erp" editor="TopSolid" origin="France" bestFor="Les PME et PMI de mécanique de précision, de tôlerie, de chaudronnerie ou de décolletage, surtout si elles conçoivent et programment déjà avec TopSolid." specs={[
+  { label: "Points forts", value: "Chaîne numérique CAO-FAO-ERP, qualité, ordonnancement natif" },
+  { label: "Déploiement", value: "Non précisé sur la page produit" },
   { label: "Prix public", value: "Sur devis" },
   { label: "Facture électronique", value: "Non précisée" },
 ]} />
 
-Fondé en 1980 à Karlsruhe et membre de Forterro depuis juin 2019, Abas revendique 4 000 clients dans plus de 25 pays et 120 000 utilisateurs. En France, l'entité Forterro France Abas est installée à Villeurbanne. L'éditeur se présente comme « la solution idéale pour les entreprises mid-market de 50 à 500 employés », ce qui dit à la fois sa force et sa limite : en dessous de cinquante salariés, un atelier trouvera plus simple ailleurs.
+TopSolid est d'abord connu pour sa CFAO : TopSolid'Design, TopSolid'Cam pour l'usinage, TopSolid'Cut et TopSolid'Steel pour la tôlerie et la construction métallique. Son ERP, TopSolid'Erp, est présenté comme le maillon de gestion d'une « chaîne numérique intégrée regroupant la CAO, la FAO, la gestion des données de produit (PDM), la gestion des données d'atelier, l'ERP, la simulation et la réalité virtuelle ». L'éditeur, qui se dit présent « depuis 40 ans en France », le décline en solutions verticalisées pour la mécanique de précision, la tôlerie, la chaudronnerie, le décolletage, le composite et la machine spéciale, et vise les PME-PMI, y compris multi-sites ou multi-sociétés, qui travaillent à la commande, à l'affaire ou sur prévisions.
 
-Sa page « industrie métallurgique » insiste sur l'approvisionnement des matières face à la hausse des prix et aux délais longs, sur une production qui peut être « sur mesure, en série, de projet, de contrat ou de sous-traitance », et sur une planification avancée intégrée, Abas Planning, pour détecter les goulets et simuler. Le témoignage le plus parlant pour un métallurgiste est celui du groupe WMH, transformateur d'aluminium, qui cite la traçabilité des matériaux, la connexion de l'ERP à un entrepôt automatisé à hauts rayonnages et « l'optimisation des coupes dès le calcul des coûts préliminaires » pour ses centres de sciage. ERNST Umformtechnik, lui, l'utilise en EDI et en portail B2B sur plusieurs sites internationaux. Abas fonctionne sur site ou dans le cloud, avec plus de 25 domaines fonctionnels, un outil d'intégration des machines (Abas Connect) et des briques d'IA et de BI. Prix sur devis, facture électronique non précisée sur les pages consultées, et des références métal publiées surtout allemandes.
+Sur le fond, la GPAO est sérieuse : calcul des besoins, PIC, PDP et plan directeur d'achats, APS, ordonnancement natif au plus tôt ou au plus tard en capacité finie ou infinie, planification des opérations de sous-traitance, pilote d'atelier iProd qui dématérialise instructions, documentation et pointages. La qualité est l'un des points forts revendiqués (FAI, fiches de non-conformité, rapports de contrôle, dérogations, cotations fournisseurs), avec une traçabilité qui va jusqu'aux « certificats et normes matières et fournitures », un point que peu d'éditeurs écrivent noir sur blanc. GMAO et GED complètent l'ensemble, et TopSolid se présente comme éditeur et intégrateur, avec une seule équipe.
 
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une planification avancée intégrée et une production multi-modes", "Un témoignage aluminium très concret : traçabilité, optimisation des coupes, entrepôt automatisé", "Un éditeur solide, 4 000 clients dans plus de 25 pays" ]} cons={[ "Surdimensionné en dessous de 50 salariés", "Prix sur devis, facture électronique non précisée", "Des références métal surtout allemandes" ]} />
+Ce qui pèse sur sa note tient à ce que la page ne dit pas : aucun tarif, aucun nombre de clients, aucun mode de déploiement (cloud ou sur site) ni mention de la facture électronique. Et l'intérêt de la chaîne numérique est maximal pour un atelier déjà équipé de la CFAO TopSolid ; pour les autres, l'argument pèse moins.
 
-**Notre verdict.** Le bon calibre pour une PMI de transformation des métaux qui a plusieurs sites ou des clients à l'international. Pour un atelier régional, les cinq premiers du classement sont plus directs.
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "La continuité CAO-FAO-ERP la plus aboutie du classement", "Traçabilité des certificats et normes matières, qualité très complète", "Verticaux tôlerie, chaudronnerie, décolletage et mécanique de précision" ]} cons={[ "Ni tarif, ni nombre de clients, ni mode de déploiement sur la page produit", "Facture électronique non précisée", "Un intérêt surtout évident pour les utilisateurs de la CFAO TopSolid" ]} />
+
+**Notre verdict.** À inscrire d'office dans la consultation si votre bureau des méthodes programme déjà sous TopSolid ; à challenger sur le prix et le déploiement dans les autres cas.
 
 ### 7. Infor CloudSuite Industrial : le stock dimensionnel dans le cloud
 
@@ -217,34 +226,34 @@ CloudSuite Industrial, héritier de SyteLine, est hébergé en multi-tenant sur 
 
 **Notre verdict.** À étudier pour un groupe de fabrication métallique multi-sites ; pour une PMI française de 10 à 500 salariés, les éditeurs hexagonaux du classement seront plus simples à déployer.
 
-### 8. Cegid XRP Flex : l'ERP cloud généraliste avec un module de production
+### 8. Abas ERP : la métallurgie des PME et ETI internationales
 
-<RankCard rank={8} name="Cegid XRP Flex" editor="Cegid" origin="France (Lyon)" image="/images/erp/cegid-xrp-flex.webp" credit="© Cegid" imageAlt="Interface de Cegid XRP Flex" bestFor="Les PME qui mêlent négoce, services et une production simple, et veulent régler la facture électronique avec un seul fournisseur." specs={[
-  { label: "Production", value: "Module Gestion de production (Manufacturing)" },
-  { label: "Déploiement", value: "Cloud" },
+<RankCard rank={8} name="Abas ERP" editor="Forterro" origin="Allemagne (Karlsruhe), filiale française à Villeurbanne" image="/images/erp/abas.webp" credit="© Abas / Forterro" imageAlt="Visuel de présentation d'Abas ERP" bestFor="Les PME et ETI de transformation des métaux de 50 à 500 salariés, souvent multi-sites ou exportatrices." specs={[
+  { label: "Clients", value: "4 000 entreprises, 120 000 utilisateurs" },
+  { label: "Déploiement", value: "Sur site ou cloud" },
   { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "Cegid est plateforme agréée" },
+  { label: "Facture électronique", value: "Non précisée" },
 ]} />
 
-Cegid XRP Flex est un ERP cloud « conçu pour la croissance des PME et entreprises moyennes », qui couvre achats, production, relation client et finance. Son module de gestion de production permet de configurer articles et nomenclatures pour générer automatiquement les ordres de fabrication depuis un devis ou une commande, de suivre l'avancement et l'affectation des ressources humaines et machines, de déclencher les achats sur niveaux de stock, de gérer plusieurs entrepôts avec lots, séries et codes-barres, et d'intégrer un contrôle qualité qui bloque les lots non conformes. Cegid cite le témoignage de Sobracore, dont le président salue « un suivi et une automatisation des process de production » grâce au paramétrage des articles et des nomenclatures.
+Fondé en 1980 à Karlsruhe et membre de Forterro depuis juin 2019, Abas revendique 4 000 clients dans plus de 25 pays et 120 000 utilisateurs. En France, l'entité Forterro France Abas est installée à Villeurbanne. L'éditeur se présente comme « la solution idéale pour les entreprises mid-market de 50 à 500 employés », ce qui dit à la fois sa force et sa limite : en dessous de cinquante salariés, un atelier trouvera plus simple ailleurs.
 
-Pourquoi en dernière position ? Parce que rien, dans la documentation consultée, ne parle le langage du métal : ni chutes, ni stock par format, ni CFAO, ni certificats matière, ni chantier. C'est un ERP généraliste cohérent, avec un avantage réel : Cegid est lui-même plateforme agréée pour la facture électronique. Pour une PME qui fait un peu de fabrication au milieu d'une activité de négoce ou de services, c'est pertinent ; pour un atelier de chaudronnerie, c'est insuffisant. Vous trouverez d'autres généralistes comparables dans notre [classement des ERP pour PME](/meilleurs-erp-pme/).
+Sa page « industrie métallurgique » insiste sur l'approvisionnement des matières face à la hausse des prix et aux délais longs, sur une production qui peut être « sur mesure, en série, de projet, de contrat ou de sous-traitance », et sur une planification avancée intégrée, Abas Planning, pour détecter les goulets et simuler. Le témoignage le plus parlant pour un métallurgiste est celui du groupe WMH, transformateur d'aluminium, qui cite la traçabilité des matériaux, la connexion de l'ERP à un entrepôt automatisé à hauts rayonnages et « l'optimisation des coupes dès le calcul des coûts préliminaires » pour ses centres de sciage. ERNST Umformtechnik, lui, l'utilise en EDI et en portail B2B sur plusieurs sites internationaux. Abas fonctionne sur site ou dans le cloud, avec plus de 25 domaines fonctionnels, un outil d'intégration des machines (Abas Connect) et des briques d'IA et de BI. Prix sur devis, facture électronique non précisée sur les pages consultées, et des références métal publiées surtout allemandes.
 
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un ERP cloud cohérent de la production à la finance", "Cegid est plateforme agréée", "Configuration des nomenclatures et ordres de fabrication automatiques" ]} cons={[ "Aucune fonction propre au travail des métaux documentée", "Prix sur devis", "Un module de production pensé pour une fabrication simple" ]} />
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une planification avancée intégrée et une production multi-modes", "Un témoignage aluminium très concret : traçabilité, optimisation des coupes, entrepôt automatisé", "Un éditeur solide, 4 000 clients dans plus de 25 pays" ]} cons={[ "Surdimensionné en dessous de 50 salariés", "Prix sur devis, facture électronique non précisée", "Des références métal surtout allemandes" ]} />
 
-**Notre verdict.** Pertinent si la production n'est qu'une partie de votre activité. Un atelier de métallerie, de tôlerie ou d'usinage trouvera mieux plus haut dans ce classement.
+**Notre verdict.** Le bon calibre pour une PMI de transformation des métaux qui a plusieurs sites ou des clients à l'international. Pour un atelier régional, les éditeurs français de ce classement sont plus directs.
 
 ## Le comparatif des ERP pour le travail des métaux
 
 <DataTable sites caption="ERP pour la métallerie, la chaudronnerie et l'usinage : comparatif (informations vérifiées le 16 novembre 2026)" columns={["ERP", "Idéal pour", "Déploiement", "Prix public", "Facture électronique"]} rows={[
   { 0: "Divalto Industry", 1: "Métallerie, mécano-soudure et chaudronnerie à l'affaire, avec pose", 2: "SaaS (France) ou sur site", 3: "Dès 80 €/util./mois", 4: "PA Docoon intégrée", _best: true },
-  ["Clipper", "Ateliers de sous-traitance TPE/PME : tôlerie, décolletage, usinage", "Sur site, option cloud (oct. 2026)", "Dès 4 000 € / 3 util. (à préciser)", "Native, via PA partenaire"],
   ["Sylob ERP", "Usinage, chaudronnerie, soudage, de la PME à l'ETI", "Cloud (AWS)", "80 à 125 € HT/util./mois", "Module intégré, PA partenaire"],
-  ["TopSolid'Erp", "Ateliers équipés de la CFAO TopSolid, tôlerie, décolletage", "Non précisé", "Sur devis", "Non précisée"],
-  ["Silog ERP", "TPE/PME de tôlerie-chaudronnerie, sous-traitants automobile", "Non précisé", "Sur devis", "PA partenaire via Forterro"],
-  ["Abas ERP", "PME/ETI métallurgie de 50 à 500 salariés, international", "Sur site ou cloud", "Sur devis", "Non précisée"],
-  ["Infor CloudSuite Industrial", "Groupes multi-sites, stock dimensionnel", "Cloud multi-tenant (AWS)", "Sur devis", "Pas de PA identifiée"],
+  ["Clipper", "Ateliers de sous-traitance TPE/PME : tôlerie, décolletage, usinage", "Sur site, option cloud (oct. 2026)", "Dès 4 000 € / 3 util. (à préciser)", "Native, via PA partenaire"],
   ["Cegid XRP Flex", "PME multi-activités à production simple", "Cloud", "Sur devis", "Cegid est plateforme agréée"],
+  ["Silog ERP", "TPE/PME de tôlerie-chaudronnerie, sous-traitants automobile", "Non précisé", "Sur devis", "PA partenaire via Forterro"],
+  ["TopSolid'Erp", "Ateliers équipés de la CFAO TopSolid, tôlerie, décolletage", "Non précisé", "Sur devis", "Non précisée"],
+  ["Infor CloudSuite Industrial", "Groupes multi-sites, stock dimensionnel", "Cloud multi-tenant (AWS)", "Sur devis", "Pas de PA identifiée"],
+  ["Abas ERP", "PME/ETI métallurgie de 50 à 500 salariés, international", "Sur site ou cloud", "Sur devis", "Non précisée"],
 ]} />
 
 

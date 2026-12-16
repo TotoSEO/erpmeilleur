@@ -2,23 +2,23 @@
 title: "Meilleur ERP négoce et distribution en 2026 : le classement"
 seoTitle: "Meilleur ERP négoce 2026 : classement de 8 ERP distribution"
 excerpt: "Tarifs à tiroirs, remises de fin d'année, entrepôt adressé, EDI, comptoir, e-commerce : le négoce met un ERP à rude épreuve. Voici les huit solutions qui s'en sortent le mieux en 2026."
-description: "Meilleur ERP négoce et distribution BtoB en 2026 : Divalto Business, Business Central, Archipelia, Proginov, Sage X3… Tarifs, WMS, EDI, facture électronique."
+description: "Meilleur ERP négoce et distribution BtoB 2026 : Divalto Business, Odoo, Cegid XRP Flex, Business Central… Tarifs, WMS, EDI, facture électronique."
 heroImage: "/images/meilleurs-erp-negoce-distribution.webp"
 heroAlt: "Entrepôt de négoce avec chariot élévateur et préparateur de commandes"
 readingTime: "16 min"
 publishedDate: "12 octobre 2026"
-updatedDate: "16 novembre 2026"
+updatedDate: "16 décembre 2026"
 badges:
   - { label: "Classement 2026", tone: "blue", variant: "gradient" }
   - { label: "Négoce", tone: "neutral", variant: "soft", mono: true }
 ranking:
   - { name: "Divalto Business", editor: "Divalto", anchor: "1-divalto-business--le-plus-complet-pour-le-négoce-btob" }
-  - { name: "Sage X3", editor: "Sage", anchor: "2-sage-x3--le-distributeur-international" }
-  - { name: "Microsoft Dynamics 365 Business Central", editor: "Microsoft", anchor: "3-microsoft-dynamics-365-business-central--le-prix-public" }
-  - { name: "Cegid XRP Flex", editor: "Cegid", anchor: "4-cegid-xrp-flex--le-négoce-omnicanal" }
-  - { name: "Proginov", editor: "Proginov", anchor: "5-proginov--le-cloud-souverain-nantais" }
-  - { name: "Archipelia", editor: "Archipelia", anchor: "6-archipelia--négoce-et-e-commerce-chez-un-seul-interlocuteur" }
-  - { name: "Odoo", editor: "Odoo SA", anchor: "7-odoo--la-souplesse-modulaire" }
+  - { name: "Odoo", editor: "Odoo SA", anchor: "2-odoo--la-souplesse-modulaire" }
+  - { name: "Cegid XRP Flex", editor: "Cegid", anchor: "3-cegid-xrp-flex--le-négoce-omnicanal" }
+  - { name: "Microsoft Dynamics 365 Business Central", editor: "Microsoft", anchor: "4-microsoft-dynamics-365-business-central--le-prix-public" }
+  - { name: "Archipelia", editor: "Archipelia", anchor: "5-archipelia--négoce-et-e-commerce-chez-un-seul-interlocuteur" }
+  - { name: "Proginov", editor: "Proginov", anchor: "6-proginov--le-cloud-souverain-nantais" }
+  - { name: "Sage X3", editor: "Sage", anchor: "7-sage-x3--le-distributeur-international" }
   - { name: "WaveSoft", editor: "WaveSoft", anchor: "8-wavesoft--la-gestion-commerciale-des-tpe-et-pme" }
 faq:
   - q: "Quel est le meilleur ERP pour une entreprise de négoce ?"
@@ -41,15 +41,16 @@ import DataTable from '../../components/DataTable.astro';
 import Callout from '../../components/Callout.astro';
 import FeatureColumns from '../../components/FeatureColumns.astro';
 import Transparence from '../../components/Transparence.astro';
+import CriteriaGrid from '../../components/CriteriaGrid.astro';
 
 <KeyTakeaways title="En bref" sub="Le classement en 8 positions, vérifié le 12 octobre 2026" ranking={[
   { name: "Divalto Business", text: "Le meilleur ERP pour un négociant français qui veut piloter tarifs, stocks et entrepôt dans un seul outil." },
-  { name: "Sage X3", text: "Le bon choix pour un distributeur qui pense déjà en plusieurs pays et plusieurs devises." },
-  { name: "Microsoft Dynamics 365 Business Central", text: "Un excellent rapport clarté-couverture pour une PME de distribution aux conditions commerciales standards." },
-  { name: "Cegid XRP Flex", text: "Le bon choix pour un distributeur multicanal qui veut régler la conformité avec un seul fournisseur." },
-  { name: "Proginov", text: "Une option sérieuse pour les négociants qui font de la souveraineté de l'hébergement un critère central." },
-  { name: "Archipelia", text: "Pertinent pour un négociant qui fait de l'e-commerce un canal majeur." },
   { name: "Odoo", text: "Une bonne solution pour un petit négoce en croissance, moins pour un distributeur multi-dépôts aux conditions commerciales sophistiquées." },
+  { name: "Cegid XRP Flex", text: "Le bon choix pour un distributeur multicanal qui veut régler la conformité avec un seul fournisseur." },
+  { name: "Microsoft Dynamics 365 Business Central", text: "Un excellent rapport clarté-couverture pour une PME de distribution aux conditions commerciales standards." },
+  { name: "Archipelia", text: "Pertinent pour un négociant qui fait de l'e-commerce un canal majeur." },
+  { name: "Proginov", text: "Une option sérieuse pour les négociants qui font de la souveraineté de l'hébergement un critère central." },
+  { name: "Sage X3", text: "Le bon choix pour un distributeur qui pense déjà en plusieurs pays et plusieurs devises." },
   { name: "WaveSoft", text: "Une solution de gestion commerciale solide pour un petit négoce, à condition de vérifier la couverture logistique et la disponibilité du connecteur de facturation électronique." },
 ]} note="Le négoce est l'un des secteurs les plus équipés : 76 % des grossistes français de dix salariés et plus utilisaient un ERP en 2025, selon Eurostat." />
 
@@ -61,12 +62,12 @@ La question n'est donc pas de savoir s'il faut un ERP, mais lequel tiendra la ca
 
 <RankingList title="Notre classement négoce 2026" items={[
   { name: "Divalto Business", anchor: "1-divalto-business--le-plus-complet-pour-le-négoce-btob", note: "Le plus complet pour le négoce BtoB, WMS natif compris." },
-  { name: "Sage X3", anchor: "2-sage-x3--le-distributeur-international", note: "Le distributeur international multi-sociétés." },
-  { name: "Microsoft Dynamics 365 Business Central", anchor: "3-microsoft-dynamics-365-business-central--le-prix-public", note: "Un prix public et un entrepôt bien géré pour les PME." },
-  { name: "Cegid XRP Flex", anchor: "4-cegid-xrp-flex--le-négoce-omnicanal", note: "Le négoce omnicanal, plateforme agréée incluse." },
-  { name: "Proginov", anchor: "5-proginov--le-cloud-souverain-nantais", note: "Un ERP français avec WMS et cloud hébergé à Nantes." },
-  { name: "Archipelia", anchor: "6-archipelia--négoce-et-e-commerce-chez-un-seul-interlocuteur", note: "Négoce, retail et e-commerce chez un seul interlocuteur." },
-  { name: "Odoo", anchor: "7-odoo--la-souplesse-modulaire", note: "La souplesse modulaire pour les petits distributeurs." },
+  { name: "Odoo", anchor: "2-odoo--la-souplesse-modulaire", note: "La souplesse modulaire pour les petits distributeurs." },
+  { name: "Cegid XRP Flex", anchor: "3-cegid-xrp-flex--le-négoce-omnicanal", note: "Le négoce omnicanal, plateforme agréée incluse." },
+  { name: "Microsoft Dynamics 365 Business Central", anchor: "4-microsoft-dynamics-365-business-central--le-prix-public", note: "Un prix public et un entrepôt bien géré pour les PME." },
+  { name: "Archipelia", anchor: "5-archipelia--négoce-et-e-commerce-chez-un-seul-interlocuteur", note: "Négoce, retail et e-commerce chez un seul interlocuteur." },
+  { name: "Proginov", anchor: "6-proginov--le-cloud-souverain-nantais", note: "Un ERP français avec WMS et cloud hébergé à Nantes." },
+  { name: "Sage X3", anchor: "7-sage-x3--le-distributeur-international", note: "Le distributeur international multi-sociétés." },
   { name: "WaveSoft", anchor: "8-wavesoft--la-gestion-commerciale-des-tpe-et-pme", note: "Un ERP de gestion commerciale pour les TPE et PME du négoce." },
 ]} />
 
@@ -83,11 +84,18 @@ Un négociant n'attend pas la même chose d'un ERP qu'un industriel. Voici les q
 
 Pour approfondir la mécanique de chacun de ces blocs, nos guides sur [la gestion commerciale](/erp-gestion-commerciale/), [la gestion des stocks](/erp-gestion-stocks/) et [les achats](/erp-achats/) entrent dans le détail.
 
+
+## Notre grille de notation
+
+Chaque logiciel reçoit une note de 1 à 5 sur cinq critères, puis une note globale pondérée qui fixe l'ordre du classement. Le premier critère mesure l'adéquation au métier, à partir des exigences présentées plus haut ; les quatre autres sont communs à tous nos classements : l'étendue de la solution, la facture électronique, la transparence des prix et la proximité de l'éditeur. Nous leur donnons ce poids parce qu'ils conditionnent, selon nous, un projet ERP maîtrisé pour une entreprise française : la facture électronique s'impose à toutes les entreprises en 2026 et 2027, un prix public permet de budgéter sans attendre un devis, et un éditeur proche facilite l'accompagnement.
+
+<CriteriaGrid id="meilleurs-erp-negoce-distribution" />
+
 ## Les 8 ERP pour le négoce en détail
 
 ### 1. Divalto Business : le plus complet pour le négoce BtoB
 
-<RankCard rank={1} highlight name="Divalto Business" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto Business" badge="Notre choix négoce" bestFor="Les PME et ETI du négoce et de la distribution BtoB, multi-dépôts, avec ou sans comptoir." specs={[
+<RankCard rank={1} highlight name="Divalto Business" badge="Notre choix négoce" editor="Divalto" origin="France (Alsace)" image="/images/erp/divalto.webp" credit="© Divalto" imageAlt="Interface de l'ERP Divalto Business" bestFor="Les PME et ETI du négoce et de la distribution BtoB, multi-dépôts, avec ou sans comptoir." specs={[
   { label: "Entrepôt", value: "WMS natif, terminaux radio et vocaux" },
   { label: "Déploiement", value: "SaaS (France) ou sur site" },
   { label: "Prix public", value: "Dès 70 €/utilisateur/mois" },
@@ -108,9 +116,84 @@ Côté budget, l'éditeur affiche un tarif à partir de 70 € par utilisateur e
 
 **Notre verdict.** Le meilleur ERP pour un négociant français qui veut piloter tarifs, stocks et entrepôt dans un seul outil. C'est aussi l'un des rares à afficher son prix.
 
-### 2. Sage X3 : le distributeur international
+### 2. Odoo : la souplesse modulaire
 
-<RankCard rank={2} name="Sage X3" editor="Sage" origin="Royaume-Uni (origine française)" image="/images/erp/sage-x3.webp" credit="© Sage" imageAlt="Interface de Sage X3" bestFor="Les distributeurs de taille intermédiaire avec plusieurs sociétés ou filiales à l'étranger." specs={[
+<RankCard rank={2} name="Odoo" editor="Odoo SA" origin="Belgique" image="/images/erp/odoo.webp" credit="© Odoo" imageAlt="Interface d'Odoo" bestFor="Les petits distributeurs qui démarrent avec la vente et les stocks, et ajoutent le site e-commerce." specs={[
+  { label: "Points forts", value: "Ventes, stocks, e-commerce, codes-barres" },
+  { label: "Déploiement", value: "Online, Odoo.sh, sur site" },
+  { label: "Prix public", value: "Par utilisateur, selon le plan" },
+  { label: "Facture électronique", value: "Odoo est plateforme agréée" },
+]} />
+
+Odoo réunit ventes, achats, inventaire, site e-commerce et lecture de codes-barres (en édition Enterprise) dans une même base. Pour un petit distributeur, c'est une manière progressive de s'équiper. Les conditions commerciales très complexes du négoce BtoB demanderont toutefois du paramétrage, voire du développement, par un partenaire expérimenté.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "E-commerce natif", "Plateforme agréée en propre" ]} cons={[ "Des remises et tarifs complexes à paramétrer", "Codes-barres réservés à Enterprise" ]} />
+
+**Notre verdict.** Une bonne solution pour un petit négoce en croissance, moins pour un distributeur multi-dépôts aux conditions commerciales sophistiquées.
+
+### 3. Cegid XRP Flex : le négoce omnicanal
+
+<RankCard rank={3} name="Cegid XRP Flex" editor="Cegid" origin="France (Lyon)" image="/images/erp/cegid-xrp-flex.webp" credit="© Cegid" imageAlt="Interface de Cegid XRP Flex" bestFor="Les distributeurs qui vendent à la fois en magasin, en ligne et sur les places de marché." specs={[
+  { label: "Points forts", value: "Omnicanal, CRM natif" },
+  { label: "Déploiement", value: "Cloud" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "PA Cegid intégrée sans surcoût" },
+]} />
+
+Cegid cite explicitement le négoce parmi les trois métiers cibles de XRP Flex, avec une gestion commerciale omnicanale (magasin, e-commerce, places de marché) et un CRM natif. Pour un distributeur qui multiplie les canaux de vente, c'est une proposition cohérente, d'autant que la plateforme agréée de Cegid est intégrée sans surcoût selon l'éditeur. Le prix, lui, n'est pas public, et l'entrepôt est moins mis en avant que chez les spécialistes.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une vraie logique omnicanale", "Plateforme agréée intégrée" ]} cons={[ "Prix sur devis", "Un WMS moins mis en avant" ]} />
+
+**Notre verdict.** Le bon choix pour un distributeur multicanal qui veut régler la conformité avec un seul fournisseur.
+
+### 4. Microsoft Dynamics 365 Business Central : le prix public
+
+<RankCard rank={4} name="Microsoft Dynamics 365 Business Central" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365 Business Central" bestFor="Les PME de distribution qui veulent un budget clair et l'écosystème Microsoft." specs={[
+  { label: "Entrepôt", value: "Gestion des entrepôts incluse" },
+  { label: "Déploiement", value: "SaaS ou sur site" },
+  { label: "Prix public", value: "69,30 € HT/utilisateur/mois" },
+  { label: "Facture électronique", value: "Connecteur vers une PA tierce" },
+]} />
+
+La distribution figure en tête des secteurs mis en avant par Microsoft pour Business Central. Ventes, achats, stocks, planification de la supply chain et gestion des entrepôts sont inclus dès la licence Essentials, à 69,30 € HT par utilisateur et par mois. Pour une PME de distribution, c'est une base solide et lisible. La gestion fine des conditions commerciales propres à certains négoces (remises de fin d'année complexes, tarifs très ramifiés) passe en revanche souvent par des extensions de partenaires.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un prix public par utilisateur", "Entrepôts et supply chain inclus dès Essentials" ]} cons={[ "Des conditions commerciales complexes qui demandent souvent des extensions", "Une PA tierce à connecter" ]} />
+
+**Notre verdict.** Un excellent rapport clarté-couverture pour une PME de distribution aux conditions commerciales standards.
+
+### 5. Archipelia : négoce et e-commerce chez un seul interlocuteur
+
+<RankCard rank={5} name="Archipelia" editor="Archipelia" origin="France (Villeneuve-d'Ascq)" image="/images/erp/archipelia.webp" credit="© Archipelia" imageAlt="Interface de l'ERP Archipelia" bestFor="Les PME du négoce, du retail et de l'e-commerce qui veulent un éditeur-intégrateur unique." specs={[
+  { label: "Entrepôt", value: "WMS et terminal code-barres" },
+  { label: "Déploiement", value: "SaaS hébergé en France" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "PA Docoon" },
+]} />
+
+Archipelia édite, intègre et héberge lui-même son ERP cloud, une version unique pour tous ses clients. Pour un négociant qui vend aussi en ligne, l'ensemble est cohérent : gestion commerciale, WMS, PIM pour les fiches produits, caisse, CRM terrain et plus de 200 applications connectables. La petite taille de l'éditeur (35 personnes) est à la fois un gage de proximité et une limite à garder en tête.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un PIM intégré pour les catalogues produits", "Un seul responsable du projet" ]} cons={[ "Une petite équipe", "Prix sur devis" ]} />
+
+**Notre verdict.** Pertinent pour un négociant qui fait de l'e-commerce un canal majeur.
+
+### 6. Proginov : le cloud souverain nantais
+
+<RankCard rank={6} name="Proginov" editor="Proginov" origin="France (Nantes)" imageAlt="Interface de l'ERP Proginov" bestFor="Les PME et ETI du négoce et du retail qui tiennent à un hébergement en France chez l'éditeur." specs={[
+  { label: "Entrepôt", value: "WMS intégré" },
+  { label: "Déploiement", value: "Cloud dans le datacenter de l'éditeur" },
+  { label: "Prix public", value: "Sur devis" },
+  { label: "Facture électronique", value: "PA Agena3000 (selon Agena3000)" },
+]} />
+
+Fondé en 1996 près de Nantes, Proginov est un éditeur indépendant dont le capital est détenu par ses dirigeants et ses salariés. Il revendique plus de 1 300 clients et près de 70 millions d'euros de chiffre d'affaires en 2025. Son ERP couvre la gestion commerciale, la production, le WMS, la comptabilité, mais aussi la paie et les RH, plus rares chez ses concurrents. Particularité : Proginov héberge lui-même ses clients dans son propre datacenter nantais, depuis 2001. Pour la facturation électronique, il s'appuie, selon Agena3000, sur la plateforme agréée de ce dernier, en marque grise.
+
+<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un hébergement en France, dans le datacenter de l'éditeur", "Paie et RH intégrées", "Un éditeur indépendant et solide" ]} cons={[ "Prix sur devis", "Un hébergement chez l'éditeur qui lie étroitement infrastructure et logiciel" ]} />
+
+**Notre verdict.** Une option sérieuse pour les négociants qui font de la souveraineté de l'hébergement un critère central.
+
+### 7. Sage X3 : le distributeur international
+
+<RankCard rank={7} name="Sage X3" editor="Sage" origin="Royaume-Uni (origine française)" image="/images/erp/sage-x3.webp" credit="© Sage" imageAlt="Interface de Sage X3" bestFor="Les distributeurs de taille intermédiaire avec plusieurs sociétés ou filiales à l'étranger." specs={[
   { label: "Points forts", value: "Multi-pays, multi-devises, lots et séries" },
   { label: "Entrepôt", value: "Sage X3 Warehousing (Geode) en option" },
   { label: "Prix public", value: "Sur devis" },
@@ -124,81 +207,6 @@ En contrepartie, le prix est sur devis et le projet plus lourd qu'avec une solut
 <ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Très à l'aise à l'international", "Une offre d'entreposage dédiée", "Sage est plateforme agréée" ]} cons={[ "Prix sur devis", "Surdimensionné pour un négociant régional" ]} />
 
 **Notre verdict.** Le bon choix pour un distributeur qui pense déjà en plusieurs pays et plusieurs devises.
-
-### 3. Microsoft Dynamics 365 Business Central : le prix public
-
-<RankCard rank={3} name="Microsoft Dynamics 365 Business Central" editor="Microsoft" origin="États-Unis" image="/images/erp/business-central.webp" credit="© Microsoft" imageAlt="Interface de Microsoft Dynamics 365 Business Central" bestFor="Les PME de distribution qui veulent un budget clair et l'écosystème Microsoft." specs={[
-  { label: "Entrepôt", value: "Gestion des entrepôts incluse" },
-  { label: "Déploiement", value: "SaaS ou sur site" },
-  { label: "Prix public", value: "69,30 € HT/utilisateur/mois" },
-  { label: "Facture électronique", value: "Connecteur vers une PA tierce" },
-]} />
-
-La distribution figure en tête des secteurs mis en avant par Microsoft pour Business Central. Ventes, achats, stocks, planification de la supply chain et gestion des entrepôts sont inclus dès la licence Essentials, à 69,30 € HT par utilisateur et par mois. Pour une PME de distribution, c'est une base solide et lisible. La gestion fine des conditions commerciales propres à certains négoces (remises de fin d'année complexes, tarifs très ramifiés) passe en revanche souvent par des extensions de partenaires.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un prix public par utilisateur", "Entrepôts et supply chain inclus dès Essentials" ]} cons={[ "Des conditions commerciales complexes qui demandent souvent des extensions", "Une PA tierce à connecter" ]} />
-
-**Notre verdict.** Un excellent rapport clarté-couverture pour une PME de distribution aux conditions commerciales standards.
-
-### 4. Cegid XRP Flex : le négoce omnicanal
-
-<RankCard rank={4} name="Cegid XRP Flex" editor="Cegid" origin="France (Lyon)" image="/images/erp/cegid-xrp-flex.webp" credit="© Cegid" imageAlt="Interface de Cegid XRP Flex" bestFor="Les distributeurs qui vendent à la fois en magasin, en ligne et sur les places de marché." specs={[
-  { label: "Points forts", value: "Omnicanal, CRM natif" },
-  { label: "Déploiement", value: "Cloud" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "PA Cegid intégrée sans surcoût" },
-]} />
-
-Cegid cite explicitement le négoce parmi les trois métiers cibles de XRP Flex, avec une gestion commerciale omnicanale (magasin, e-commerce, places de marché) et un CRM natif. Pour un distributeur qui multiplie les canaux de vente, c'est une proposition cohérente, d'autant que la plateforme agréée de Cegid est intégrée sans surcoût selon l'éditeur. Le prix, lui, n'est pas public, et l'entrepôt est moins mis en avant que chez les spécialistes.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Une vraie logique omnicanale", "Plateforme agréée intégrée" ]} cons={[ "Prix sur devis", "Un WMS moins mis en avant" ]} />
-
-**Notre verdict.** Le bon choix pour un distributeur multicanal qui veut régler la conformité avec un seul fournisseur.
-
-### 5. Proginov : le cloud souverain nantais
-
-<RankCard rank={5} name="Proginov" editor="Proginov" origin="France (Nantes)" imageAlt="Interface de l'ERP Proginov" bestFor="Les PME et ETI du négoce et du retail qui tiennent à un hébergement en France chez l'éditeur." specs={[
-  { label: "Entrepôt", value: "WMS intégré" },
-  { label: "Déploiement", value: "Cloud dans le datacenter de l'éditeur" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "PA Agena3000 (selon Agena3000)" },
-]} />
-
-Fondé en 1996 près de Nantes, Proginov est un éditeur indépendant dont le capital est détenu par ses dirigeants et ses salariés. Il revendique plus de 1 300 clients et près de 70 millions d'euros de chiffre d'affaires en 2025. Son ERP couvre la gestion commerciale, la production, le WMS, la comptabilité, mais aussi la paie et les RH, plus rares chez ses concurrents. Particularité : Proginov héberge lui-même ses clients dans son propre datacenter nantais, depuis 2001. Pour la facturation électronique, il s'appuie, selon Agena3000, sur la plateforme agréée de ce dernier, en marque grise.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un hébergement en France, dans le datacenter de l'éditeur", "Paie et RH intégrées", "Un éditeur indépendant et solide" ]} cons={[ "Prix sur devis", "Un hébergement chez l'éditeur qui lie étroitement infrastructure et logiciel" ]} />
-
-**Notre verdict.** Une option sérieuse pour les négociants qui font de la souveraineté de l'hébergement un critère central.
-
-### 6. Archipelia : négoce et e-commerce chez un seul interlocuteur
-
-<RankCard rank={6} name="Archipelia" editor="Archipelia" origin="France (Villeneuve-d'Ascq)" image="/images/erp/archipelia.webp" credit="© Archipelia" imageAlt="Interface de l'ERP Archipelia" bestFor="Les PME du négoce, du retail et de l'e-commerce qui veulent un éditeur-intégrateur unique." specs={[
-  { label: "Entrepôt", value: "WMS et terminal code-barres" },
-  { label: "Déploiement", value: "SaaS hébergé en France" },
-  { label: "Prix public", value: "Sur devis" },
-  { label: "Facture électronique", value: "PA Docoon" },
-]} />
-
-Archipelia édite, intègre et héberge lui-même son ERP cloud, une version unique pour tous ses clients. Pour un négociant qui vend aussi en ligne, l'ensemble est cohérent : gestion commerciale, WMS, PIM pour les fiches produits, caisse, CRM terrain et plus de 200 applications connectables. La petite taille de l'éditeur (35 personnes) est à la fois un gage de proximité et une limite à garder en tête.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "Un PIM intégré pour les catalogues produits", "Un seul responsable du projet" ]} cons={[ "Une petite équipe", "Prix sur devis" ]} />
-
-**Notre verdict.** Pertinent pour un négociant qui fait de l'e-commerce un canal majeur.
-
-### 7. Odoo : la souplesse modulaire
-
-<RankCard rank={7} name="Odoo" editor="Odoo SA" origin="Belgique" image="/images/erp/odoo.webp" credit="© Odoo" imageAlt="Interface d'Odoo" bestFor="Les petits distributeurs qui démarrent avec la vente et les stocks, et ajoutent le site e-commerce." specs={[
-  { label: "Points forts", value: "Ventes, stocks, e-commerce, codes-barres" },
-  { label: "Déploiement", value: "Online, Odoo.sh, sur site" },
-  { label: "Prix public", value: "Par utilisateur, selon le plan" },
-  { label: "Facture électronique", value: "Odoo est plateforme agréée" },
-]} />
-
-Odoo réunit ventes, achats, inventaire, site e-commerce et lecture de codes-barres (en édition Enterprise) dans une même base. Pour un petit distributeur, c'est une manière progressive de s'équiper. Les conditions commerciales très complexes du négoce BtoB demanderont toutefois du paramétrage, voire du développement, par un partenaire expérimenté.
-
-<ProsCons level={4} prosTitle="Ce qu'on apprécie" consTitle="Points de vigilance" pros={[ "E-commerce natif", "Plateforme agréée en propre" ]} cons={[ "Des remises et tarifs complexes à paramétrer", "Codes-barres réservés à Enterprise" ]} />
-
-**Notre verdict.** Une bonne solution pour un petit négoce en croissance, moins pour un distributeur multi-dépôts aux conditions commerciales sophistiquées.
 
 ### 8. WaveSoft : la gestion commerciale des TPE et PME
 
@@ -219,12 +227,12 @@ Odoo réunit ventes, achats, inventaire, site e-commerce et lecture de codes-bar
 
 <DataTable sites caption="ERP pour le négoce et la distribution : comparatif (informations vérifiées le 12 octobre 2026)" columns={["ERP", "WMS intégré", "Comptoir / e-commerce", "Déploiement", "Prix public", "Facture électronique"]} rows={[
   { 0: "Divalto Business", 1: "Oui, natif", 2: "Oui / connecteurs Magento, PrestaShop", 3: "SaaS ou sur site", 4: "Dès 70 €/util./mois", 5: "PA partenaire intégrée", _best: true },
-  ["Sage X3", "Option dédiée", "Non détaillé", "Cloud ou sur site", "Sur devis", "Éditeur PA"],
-  ["Business Central", "Oui", "Via extensions", "SaaS ou sur site", "69,30 € HT/util./mois", "PA tierce"],
-  ["Cegid XRP Flex", "Non mis en avant", "Oui (omnicanal)", "Cloud", "Sur devis", "Éditeur PA"],
-  ["Proginov", "Oui", "Oui (points de vente)", "Cloud de l'éditeur", "Sur devis", "PA partenaire"],
-  ["Archipelia", "Oui", "Oui (caisse, PIM)", "SaaS (France)", "Sur devis", "PA partenaire"],
   ["Odoo", "Oui (Enterprise)", "Oui", "Online, Odoo.sh, sur site", "Par utilisateur", "Éditeur PA"],
+  ["Cegid XRP Flex", "Non mis en avant", "Oui (omnicanal)", "Cloud", "Sur devis", "Éditeur PA"],
+  ["Business Central", "Oui", "Via extensions", "SaaS ou sur site", "69,30 € HT/util./mois", "PA tierce"],
+  ["Archipelia", "Oui", "Oui (caisse, PIM)", "SaaS (France)", "Sur devis", "PA partenaire"],
+  ["Proginov", "Oui", "Oui (points de vente)", "Cloud de l'éditeur", "Sur devis", "PA partenaire"],
+  ["Sage X3", "Option dédiée", "Non détaillé", "Cloud ou sur site", "Sur devis", "Éditeur PA"],
   ["WaveSoft", "Non mentionné", "Caisse NF525", "Non précisé", "Non communiqué", "Connecteur Super PDP annoncé"],
 ]} />
 
