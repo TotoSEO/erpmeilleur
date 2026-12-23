@@ -1,9 +1,11 @@
 ---
 /**
  * ArticleHero — héros d'article 2 colonnes.
- * Gauche : H1, extrait, puis ligne méta (auteur, durée, date de mise en ligne,
- * date d'actualisation). Droite : image à la une (ou placeholder dégradé).
+ * Gauche : H1, extrait, puis ligne méta (auteur, durée, une seule date : la dernière
+ * actualisation, ou à défaut la mise en ligne, au format JJ/MM/AAAA).
+ * Les deux dates restent dans le JSON-LD (ArticleLayout). Droite : image à la une.
  */
+import { toIsoDate } from '../lib/dates';
 interface Props {
   title: string;
   excerpt: string;
@@ -21,6 +23,9 @@ const {
   readingTime, publishedDate, updatedDate,
   heroImage, heroAlt = '', heroLabel,
 } = Astro.props;
+const shownDate = updatedDate || publishedDate;
+const iso = toIsoDate(shownDate);
+const frDate = iso ? iso.split('-').reverse().join('/') : shownDate;
 ---
 <header class="hero">
   <div class="hero__grid">
@@ -39,11 +44,8 @@ const {
         {readingTime && (
           <div class="hero__metaitem"><span class="k">Lecture</span><span class="v">{readingTime}</span></div>
         )}
-        {publishedDate && (
-          <div class="hero__metaitem"><span class="k">Mis en ligne</span><span class="v">{publishedDate}</span></div>
-        )}
-        {updatedDate && (
-          <div class="hero__metaitem"><span class="k">Actualisé</span><span class="v">{updatedDate}</span></div>
+        {shownDate && (
+          <div class="hero__metaitem"><span class="k">Date</span><span class="v">{iso ? <time datetime={iso}>{frDate}</time> : frDate}</span></div>
         )}
       </div>
     </div>

@@ -2,11 +2,10 @@
 /**
  * KeyTakeaways — encart « En bref » présent en tête de chaque article.
  * - items   : liste à puces (guides).
- * - ranking : liste ordonnée nom + verdict (classements) : un bloc auto-suffisant,
- *             lisible d'un coup d'œil et citable tel quel par les moteurs et les IA.
+ * - ranking : le classement seul, en liste ordonnée de noms (1. 2. 3.), sans détail.
  * - note    : phrase de contexte sous la liste (règle, chiffre, critère).
  */
-interface Entry { name: string; text: string; }
+interface Entry { name: string; text?: string; }
 interface Props {
   items?: string[];
   ranking?: Entry[];
@@ -17,7 +16,7 @@ interface Props {
 }
 const { items = [], ranking = [], note, sub, title = 'Les points à retenir', class: cls = '' } = Astro.props;
 const ordered = ranking.length > 0;
-const subline = sub || (ordered ? `Le classement en ${ranking.length} positions` : `L'essentiel en ${items.length} points`);
+const subline = ordered ? null : (sub || `L'essentiel en ${items.length} points`);
 ---
 <aside class={`takeaways ${cls}`.trim()} aria-label={title}>
   <div class="takeaways__head">
@@ -26,13 +25,13 @@ const subline = sub || (ordered ? `Le classement en ${ranking.length} positions`
     </span>
     <div>
       <h2 class="takeaways__title">{title}</h2>
-      <div class="takeaways__sub">{subline}</div>
+      {subline && <div class="takeaways__sub">{subline}</div>}
     </div>
   </div>
   {ordered ? (
     <ol class="takeaways__ol">
       {ranking.map((r) => (
-        <li><strong class="takeaways__name">{r.name}</strong> : <span set:html={r.text} /></li>
+        <li><strong class="takeaways__name">{r.name}</strong></li>
       ))}
     </ol>
   ) : (
@@ -40,5 +39,5 @@ const subline = sub || (ordered ? `Le classement en ${ranking.length} positions`
       {items.map((it) => (<li set:html={it} />))}
     </ul>
   )}
-  {note && <p class="takeaways__note" set:html={note} />}
+  {note && !ordered && <p class="takeaways__note" set:html={note} />}
 </aside>
