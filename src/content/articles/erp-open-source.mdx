@@ -30,130 +30,88 @@ import FeatureColumns from '../../components/FeatureColumns.astro';
 
 <KeyTakeaways title="En bref" items={[ "Un ERP open source repose sur un code ouvert, librement consultable et modifiable, sans licence à payer.", "Attention à l'open core : certaines solutions (comme Odoo) réservent leurs meilleurs modules à une version payante.", "Le « gratuit » s'arrête à la licence : hébergement, intégration et maintenance restent à votre charge.", "Sans éditeur, pas de SLA garanti ni de mise à jour réglementaire automatique : la responsabilité vous revient.", "L'open source convient surtout aux structures dotées de compétences techniques ou d'un budget intégrateur." ]} />
 
-  
+Open source, logiciel libre, code ouvert… et aucune licence à payer : l'idée séduit les dirigeants qui surveillent leur budget. Mais la promesse du « gratuit » cache une réalité plus nuancée.
 
-Le terme a quelque chose de magique : open source, logiciel libre, code ouvert… et surtout, aucune licence à payer ! Forcément, l'idée séduit les dirigeants qui regardent le budget de près. Mais derrière la promesse alléchante du « gratuit » se cache une réalité plus nuancée, qu'il vaut mieux connaître avant de se lancer.
+Un ERP open source est un logiciel dont le code source est ouvert : chacun peut le consulter, le modifier, l'adapter et l'installer sans verser un euro de licence. Odoo, Dolibarr et ERPNext dominent le marché français.
 
-  
-
-Un ERP open source, dans les grandes lignes, c'est un logiciel dont le code source est ouvert : n'importe qui peut le consulter, le modifier, l'adapter, et l'installer sans verser le moindre euro de licence. Des noms comme Odoo, Dolibarr ou ERPNext dominent le marché français. Mais entre la liberté affichée et ce que ça réclame vraiment, il y a tout un monde.
-
-  
-
-Je pars du principe que [la définition d'un ERP](/qu-est-ce-qu-un-erp/) vous est déjà familière ; ici, on s'attaque à une question précise : qu'est-ce que ça change, concrètement, de choisir une solution libre ? Comment ça marche, ce que vous y gagnez, et ce que ça coûte réellement. Sans militantisme, et sans angle commercial.
+Si [la définition d'un ERP](/qu-est-ce-qu-un-erp/) vous est familière, la question ici est précise : ce que change concrètement le choix d'une solution libre, ce que vous y gagnez et ce qu'elle coûte réellement. Sans militantisme ni angle commercial.
 
 ## Un ERP open source, comment ça marche ?
 
-Pour comprendre ce qui distingue vraiment l'open source, il faut regarder trois choses : ce que signifie « code ouvert », comment les éditeurs gagnent quand même de l'argent, et où va tourner le logiciel. Prenons-les dans l'ordre.
+Trois points distinguent l'open source : le « code ouvert », la façon dont les éditeurs gagnent quand même de l'argent, et l'hébergement.
 
 ### Code ouvert et sans licence
 
-Le cœur de l'open source tient dans une idée simple : le code source du logiciel est public. Là où un ERP propriétaire garde sa recette secrète et vous vend un droit d'utilisation, un ERP libre expose son fonctionnement au grand jour. Vous pouvez le télécharger, l'installer, l'utiliser et le modifier librement, le tout encadré par une licence dite libre (les plus connues s'appellent GPL, LGPL ou AGPL).
+Le code source d'un ERP libre est public. Là où un ERP propriétaire garde sa recette secrète et vend un droit d'utilisation, un ERP libre se télécharge, s'installe, s'utilise et se modifie librement, dans le cadre d'une licence dite libre (les plus connues : GPL, LGPL et AGPL).
 
-  
-
-Concrètement, cela veut dire deux choses. D'abord, **vous ne payez aucune licence** pour le logiciel lui-même, ce qui supprime d'emblée le poste le plus visible du budget. Ensuite, une communauté de développeurs, parfois immense, fait vivre le projet : elle corrige les bugs, publie des modules, enrichit la documentation. Odoo revendique ainsi plus de 13 millions d'utilisateurs et des dizaines de milliers de modules, quand Dolibarr fédère une communauté française très active. C'est elle qui remplace, en partie, l'éditeur traditionnel. Vous n'êtes donc jamais l'otage des décisions d'un fournisseur : ni hausse de tarif imposée, ni fonctionnalité supprimée du jour au lendemain.
+D'abord, **vous ne payez aucune licence** pour le logiciel, le poste le plus visible du budget. Ensuite, une communauté de développeurs, parfois immense, fait vivre le projet : corrections de bugs, modules, documentation. Odoo revendique plus de 13 millions d'utilisateurs et des dizaines de milliers de modules ; Dolibarr fédère une communauté française très active. Cette communauté remplace en partie l'éditeur traditionnel, et vous n'êtes jamais l'otage des décisions d'un fournisseur : ni hausse de tarif imposée, ni fonctionnalité supprimée du jour au lendemain.
 
 ### Communauté ou Enterprise : le piège de l'open core
 
-Et c'est ici que les choses se corsent, car « open source » ne veut pas toujours dire ce qu'on croit. Beaucoup d'éditeurs pratiquent ce qu'on appelle l'**open core** : le cœur du logiciel est libre et gratuit, mais les fonctionnalités les plus avancées, elles, sont réservées à une version payante et propriétaire.
+« Open source » ne veut pas toujours dire ce qu'on croit. Beaucoup d'éditeurs pratiquent l'**open core** : le cœur du logiciel est libre et gratuit, mais les fonctionnalités les plus avancées sont réservées à une version payante et propriétaire.
 
-  
+Odoo en est l'exemple le plus parlant. Seule sa version Community est réellement open source ; une comptabilité complète, un CRM avancé ou l'e-commerce exigent Odoo Enterprise, payante et facturée par utilisateur. On commence gratuitement, puis on paie pour grandir. À l'opposé, Dolibarr et ERPNext sont intégralement libres, sans édition premium cachée. Cette nuance pèse lourd dans la comparaison des coûts réels.
 
-L'exemple le plus parlant est Odoo. Seule sa version Community est réellement open source ; dès que vous voulez une comptabilité complète, un CRM avancé ou de l'e-commerce, il faut basculer sur Odoo Enterprise, payante et facturée par utilisateur. La logique est habile : on commence gratuitement, puis on se retrouve à payer pour grandir… À l'opposé, des solutions comme Dolibarr ou ERPNext sont intégralement libres, sans édition premium cachée. Cette nuance pèse lourd au moment de comparer les coûts réels.
+Les milliers de modules gratuits des communautés sont pratiques, mais souvent sans garantie de maintenance, de compatibilité d'une version à l'autre ni de support professionnel : ce qui fonctionne aujourd'hui peut casser à la prochaine montée de version.
 
-  
-
-Méfiez-vous aussi des milliers de modules gratuits proposés par les communautés : bien pratiques, mais souvent sans garantie de maintenance, de compatibilité d'une version à l'autre, ni de support professionnel. Ce qui fonctionne aujourd'hui peut très bien casser après la prochaine montée de version.
-
-  
-
-Retenez la logique des deux modèles. D'un côté, l'open core : une base gratuite, et par-dessus, une couche payante qui contient souvent ce dont vous aurez vraiment besoin en grandissant. De l'autre, le modèle pleinement libre, d'un seul bloc, sans étage premium. Savoir dans quelle case vous mettez les pieds évite bien des déconvenues budgétaires.
+En résumé, l'open core pose une base gratuite sous une couche payante qui contient souvent ce dont vous aurez besoin en grandissant ; le modèle pleinement libre forme un seul bloc, sans étage premium. Savoir dans quelle case vous entrez évite bien des déconvenues budgétaires.
 
 ### Où l'héberger ?
 
-Dernière brique du fonctionnement : un ERP libre, il faut bien le faire tourner quelque part. Deux options s'offrent à vous. Soit vous l'installez sur vos propres serveurs, ce qui vous donne un contrôle total mais suppose une infrastructure et des compétences en interne. Soit vous le confiez à un hébergeur spécialisé, pour quelques dizaines d'euros par mois, qui s'occupe des machines à votre place.
+Deux options. Sur vos propres serveurs : contrôle total, mais infrastructure et compétences internes nécessaires. Chez un hébergeur spécialisé, pour quelques dizaines d'euros par mois, qui gère les machines à votre place.
 
-  
-
-Ce choix rejoint directement [l'hébergement cloud ou sur site](/erp-cloud-saas-on-premise/), une décision qui se pose pour tout ERP, libre ou non. À retenir : open source ne signifie pas forcément auto-hébergé, et bien des solutions libres se consomment aujourd'hui comme un service en ligne.
+Ce choix rejoint celui de [l'hébergement cloud ou sur site](/erp-cloud-saas-on-premise/), qui se pose pour tout ERP, libre ou non. Open source ne signifie pas forcément auto-hébergé : bien des solutions libres se consomment aujourd'hui comme un service en ligne.
 
 ## Les vrais atouts de l’ERP open source
 
-Maintenant que le mécanisme est clair, parlons de ce qui fait la force de l'open source, parce que les avantages sont réels et méritent qu'on s'y arrête.
+<FeatureColumns columns={2} items={[ {title: "Pas de licence à payer", text: "Là où un ERP en abonnement se chiffre en dizaines de milliers d'euros sur quelques années, l'open source supprime ce poste. Un argument décisif pour une jeune structure."}, {title: "Une personnalisation sans limite", text: "Le code étant ouvert, vous l'adaptez à vos process et créez les modules absents du catalogue, sans attendre la feuille de route d'un éditeur. Idéal pour les métiers atypiques."}, {title: "L'indépendance et la pérennité", text: "Pas d'enfermement chez un fournisseur unique : si votre prestataire change, le code reste. Vous gardez la maîtrise de votre outil et de vos données sur le long terme."}, {title: "Une communauté qui fait vivre l'outil", text: "Des milliers de développeurs corrigent, améliorent et étendent le logiciel. Forums, modules et documentation sont à portée de main, souvent gratuitement."} ]} />
 
-  
-
-<FeatureColumns columns={2} items={[ {title: "Pas de licence à payer", text: "L'économie est bien réelle : là où un ERP en abonnement se chiffre en dizaines de milliers d'euros sur quelques années, l'open source supprime ce poste. Un argument décisif pour une jeune structure."}, {title: "Une personnalisation sans limite", text: "Le code étant ouvert, vous l'adaptez à vos process et créez des modules absents du catalogue, sans attendre la feuille de route d'un éditeur. Idéal pour les métiers atypiques."}, {title: "L'indépendance et la pérennité", text: "Pas d'enfermement chez un fournisseur unique : si votre prestataire change, le code reste. Vous gardez la maîtrise de votre outil et de vos données sur le long terme."}, {title: "Une communauté qui fait vivre l'outil", text: "Des milliers de développeurs corrigent, améliorent et étendent le logiciel. Forums, modules et documentation sont à portée de main, souvent gratuitement."} ]} />
-
-  
-
-Ces atouts expliquent que des centaines de milliers d'entreprises dans le monde aient fait ce choix. Pour une organisation aux process spécifiques et dotée de compétences techniques, c'est souvent une combinaison gagnante.
+Des centaines de milliers d'entreprises dans le monde ont fait ce choix. Pour une organisation aux process spécifiques et dotée de compétences techniques, c'est souvent une combinaison gagnante.
 
 ## Sécurité : l’argument à double tranchant
 
-On présente souvent la transparence du code comme un gage de sécurité, et ce n'est pas faux. Quand le code est public, des milliers de regards peuvent l'examiner, repérer une faille et la signaler. Rien ne se cache dans une boîte noire : pas de porte dérobée dissimulée, pas de mécanisme opaque que vous devez croire sur parole. Sur les projets libres les plus actifs, les correctifs de sécurité sortent vite, portés par une communauté qui a tout intérêt à garder l'outil sain.
+La transparence du code est souvent présentée comme un gage de sécurité, à juste titre. Des milliers de regards peuvent examiner un code public, repérer et signaler ses failles. Ni porte dérobée, ni mécanisme opaque à croire sur parole. Sur les projets libres les plus actifs, les correctifs de sécurité sortent vite.
 
-  
+Le revers : un code ouvert est aussi une carte du terrain pour d'éventuels attaquants. Les vulnérabilités connues sont publiques, et tarder à appliquer un correctif laisse une porte grande ouverte. Sur un ERP propriétaire en SaaS, l'éditeur pousse les correctifs de sécurité sans que vous ayez à y penser. Sur une solution libre auto-hébergée, surveiller les alertes, tester et déployer les mises à jour devient votre travail, ou celui de votre intégrateur.
 
-Le revers existe, et il faut le regarder en face. Un code ouvert, c'est aussi une carte du terrain offerte à d'éventuels attaquants : les vulnérabilités connues sont publiques, et si vous tardez à appliquer un correctif, vous laissez une porte grande ouverte. Là encore, la responsabilité vous revient. Sur un ERP propriétaire en SaaS, l'éditeur pousse les rustines de sécurité sans que vous ayez à y penser. Sur une solution libre auto-hébergée, personne ne le fera à votre place : surveiller les alertes, tester et déployer les mises à jour devient votre travail, ou celui de votre intégrateur.
-
-  
-
-À cela s'ajoute le volet réglementaire. Dès lors que votre ERP manipule des données personnelles (clients, salariés, prospects), vous êtes responsable de leur protection au sens du RGPD : chiffrement des données, gestion fine des droits d'accès, journalisation des connexions, sauvegardes éprouvées. L'open source vous en donne tous les moyens, mais ne les active pas tout seul. C'est un chantier à part entière, que nous détaillons dans notre guide sur [la sécurité d'un ERP](/securite-erp/) et ses [obligations RGPD](/erp-rgpd/). Bien mené, un ERP libre est parfaitement sûr ; mal encadré, il devient votre maillon faible.
+S'y ajoute le RGPD. Dès que votre ERP manipule des données personnelles (clients, salariés, prospects), vous êtes responsable de leur protection : chiffrement, gestion fine des droits d'accès, journalisation des connexions, sauvegardes éprouvées. L'open source en donne tous les moyens, mais ne les active pas seul. Ce chantier est détaillé dans nos guides sur [la sécurité d'un ERP](/securite-erp/) et ses [obligations RGPD](/erp-rgpd/). Bien mené, un ERP libre est parfaitement sûr ; mal encadré, il devient votre maillon faible.
 
 ## Les limites à ne pas sous-estimer
 
-Voilà pour la lumière. Reste l'ombre… car l'open source a ses contreparties, et les passer sous silence serait vous rendre un mauvais service. Plusieurs points méritent toute votre attention.
+L'open source a aussi ses contreparties.
 
 ### Le coût total au-delà de la gratuité
 
-Première désillusion, et pas des moindres : un ERP open source n'est pas gratuit, il est sans licence. La distinction est capitale, parce que la licence ne pèse qu'une partie du budget. Le reste, lui, ne disparaît pas comme par magie. Pour donner un ordre d'idée, un ERP en abonnement coûte de 20 à 60 euros par utilisateur et par mois ; sur vingt personnes et trois ans, l'économie de licence atteint vite plusieurs dizaines de milliers d'euros. Réelle, donc, mais loin de couvrir la totalité de l'addition.
+Un ERP open source n'est pas gratuit, il est sans licence. Or la licence ne pèse qu'une partie du budget. Pour donner un ordre d'idée, un ERP en abonnement coûte de 20 à 60 euros par utilisateur et par mois ; sur vingt personnes et trois ans, l'économie de licence atteint vite plusieurs dizaines de milliers d'euros. Réelle, mais loin de couvrir toute l'addition.
 
-  
-
-Il faut compter l'hébergement (quelques centaines d'euros par an), mais surtout l'intégration et le paramétrage, qui se chiffrent couramment de 5 000 à 40 000 euros pour une PME selon la complexité, puis la maintenance, soit 10 à 25 % de ce coût chaque année pour faire vivre vos modules spécifiques. Sans oublier la formation des équipes. Au final, le « gratuit » de la licence fond rapidement dans le coût réel : c'est exactement ce que révèle [le coût total d'un ERP](/prix-erp/) quand on additionne tous les postes. L'open source déplace la dépense, du logiciel vers les hommes, plus qu'il ne la supprime.
+Restent l'hébergement (quelques centaines d'euros par an), surtout l'intégration et le paramétrage, couramment de 5 000 à 40 000 euros pour une PME selon la complexité, puis la maintenance, soit 10 à 25 % de ce coût chaque année pour faire vivre vos modules spécifiques, sans oublier la formation des équipes. Le « gratuit » fond vite dans [le coût total d'un ERP](/prix-erp/) quand on additionne tous les postes : l'open source déplace la dépense du logiciel vers les hommes plus qu'il ne la supprime.
 
 ### Support et responsabilité
 
-Seconde contrepartie, plus subtile mais lourde de conséquences : sans éditeur, qui répond quand ça casse ? Avec un logiciel propriétaire en abonnement, vous bénéficiez d'un support contractuel, avec des délais d'intervention garantis, souvent quelques heures sur un incident critique. En open source, vous dépendez de la communauté ou de votre intégrateur. Un bug signalé peut rester en attente plusieurs semaines s'il n'intéresse personne, et un soir de clôture comptable, ça pique !
+Sans éditeur, qui répond quand ça casse ? Un logiciel propriétaire en abonnement s'accompagne d'un support contractuel aux délais d'intervention garantis, souvent quelques heures sur un incident critique. En open source, vous dépendez de la communauté ou de votre intégrateur : un bug signalé peut attendre plusieurs semaines s'il n'intéresse personne, ce qui pique un soir de clôture comptable.
 
-  
-
-Le sujet devient brûlant avec les obligations réglementaires de 2026. La facturation électronique et la DSN imposent des mises à jour précises, à des dates précises : la réception des factures électroniques devient obligatoire dès septembre 2026, l'émission suivant pour les plus petites structures en 2027. Or, sur un ERP libre, ces évolutions ne se déploient pas toutes seules : c'est à vous, ou à votre prestataire, de les déclencher et de les tester. Et la vraie question, celle qui fâche, devient alors limpide : si votre outil n'est pas conforme le jour J, qui en porte la responsabilité ? Avec un éditeur, c'est lui. En open source, c'est vous.
+Le sujet devient brûlant avec les obligations réglementaires de 2026. La facturation électronique et la DSN imposent des mises à jour précises, à des dates précises : la réception des factures électroniques est obligatoire depuis septembre 2026, l'émission suivant pour les plus petites structures en 2027. Sur un ERP libre, ces évolutions ne se déploient pas seules : à vous, ou à votre prestataire, de les déclencher et de les tester. Si l'outil n'est pas conforme le jour J, qui en porte la responsabilité ? Avec un éditeur, c'est lui. En open source, c'est vous.
 
 ### La conformité comptable, ce risque qu’on oublie
 
-La facturation électronique n'est que la partie visible. En arrière-plan, une obligation plus ancienne pèse déjà sur tout logiciel qui enregistre les règlements de clients particuliers : depuis la loi anti-fraude à la TVA de 2018, le module de caisse ou de comptabilité doit respecter des conditions strictes d'inaltérabilité, de sécurisation, de conservation et d'archivage des écritures. Une facture validée ne doit plus pouvoir être modifiée en douce, et chaque opération doit laisser une trace horodatée. Concrètement, cela se traduit par une attestation de conformité (référentiel NF525 ou attestation individuelle de l'éditeur) que l'administration peut réclamer lors d'un contrôle.
+Depuis la loi anti-fraude à la TVA de 2018, tout logiciel qui enregistre les règlements de clients particuliers doit respecter, dans son module de caisse ou de comptabilité, des conditions strictes d'inaltérabilité, de sécurisation, de conservation et d'archivage des écritures. Une facture validée ne doit plus pouvoir être modifiée en douce, et chaque opération doit laisser une trace horodatée. Cela se traduit par une attestation de conformité (référentiel NF525 ou attestation individuelle de l'éditeur) que l'administration peut réclamer lors d'un contrôle.
 
-  
+Qui délivre cette attestation quand le code est libre, modifiable, et que vous l'avez adapté à vos besoins ? Sur un ERP propriétaire, l'éditeur certifie sa solution et engage sa responsabilité. Sur une solution libre personnalisée par vous ou votre intégrateur, la conformité repose sur vos épaules, et la moindre modification maladroite du code peut la faire sauter. L'amende prévue par la loi atteint 7 500 euros par logiciel non conforme, et peut grimper jusqu'à 45 000 euros dans les situations les plus lourdes. Avant de choisir une distribution libre, vérifiez noir sur blanc comment son éditeur ou votre prestataire couvre ce point.
 
-Et c'est là que l'open source pose une vraie question. Qui délivre cette attestation quand le code est libre, modifiable, et que vous l'avez justement adapté à vos besoins ? Sur un ERP propriétaire, l'éditeur certifie sa solution et engage sa responsabilité. Sur une solution libre que vous ou votre intégrateur avez personnalisée, la conformité repose sur vos épaules, et la moindre modification maladroite du code peut la faire sauter. Le risque n'est pas théorique : l'amende prévue par la loi atteint 7 500 euros par logiciel non conforme, une somme qui peut grimper jusqu'à 45 000 euros dans les situations les plus lourdes. Avant de choisir une distribution libre, vérifiez donc noir sur blanc comment son éditeur ou votre prestataire couvre ce point.
-
-  
-
-Ne confondez jamais « sans licence » et « sans coût ». Avant de choisir l'open source, chiffrez l'hébergement, l'intégration, la maintenance, et surtout demandez-vous qui assurera la conformité réglementaire et le support en cas de pépin. Si la réponse est « personne pour l'instant », méfiez-vous.
+Ne confondez jamais « sans licence » et « sans coût » : chiffrez hébergement, intégration et maintenance, et identifiez qui assurera la conformité réglementaire et le support en cas de pépin. Si la réponse est « personne pour l'instant », méfiez-vous.
 
 ## Alors, est-ce que ce type d’ERP fait pour vous ?
 
-Reste la question qui vous taraude : l'open source, est-ce pour vous ? Tout se résume, ou presque, à une variable : avez-vous, en interne ou via un prestataire, les compétences techniques pour exploiter et maintenir l'outil ? Selon la réponse, le verdict penche d'un côté ou de l'autre.
-
-  
+Tout se résume, ou presque, à une variable : avez-vous, en interne ou via un prestataire, les compétences techniques pour exploiter et maintenir l'outil ?
 
 L'open source est un excellent choix si :
-
-  
 
   - vous disposez de compétences techniques en interne, ou d'un budget pour un intégrateur ;
   - vos process sont spécifiques et réclament une vraie personnalisation ;
   - vous tenez à garder la maîtrise totale de votre outil et de vos données ;
   - vous êtes une TPE aux besoins simples, prête à adopter une solution légère comme Dolibarr.
 
-  
-
-À l'inverse, mieux vaut sans doute regarder ailleurs si :
-
-  
+Mieux vaut sans doute regarder ailleurs si :
 
   - vous n'avez ni équipe technique ni budget d'intégration ;
   - vous croulez sous les contraintes réglementaires et voulez dormir tranquille ;
@@ -161,27 +119,17 @@ L'open source est un excellent choix si :
 
 ### Quelle solution libre pour quel profil ?
 
-Citer Odoo, Dolibarr, ERPNext ou Axelor dans la même phrase peut laisser croire qu'ils se valent. C'est faux : chacun vise un profil d'entreprise différent, et se tromper de porte d'entrée coûte cher.
+Odoo, Dolibarr, ERPNext et Axelor ne se valent pas : chacun vise un profil d'entreprise différent, et se tromper de porte d'entrée coûte cher.
 
-  
+**Dolibarr** est le plus accessible : léger, simple à prendre en main, il couvre gestion commerciale, facturation et stocks sans infrastructure lourde. Le candidat naturel pour une TPE ou une petite PME aux besoins standards, qui ne veut pas mobiliser une équipe informatique.
 
-**Dolibarr** est le plus accessible. Léger, simple à prendre en main, il couvre la gestion commerciale, la facturation et les stocks sans réclamer d'infrastructure lourde. C'est le candidat naturel pour une TPE ou une petite PME aux besoins standards, qui veut un outil fonctionnel sans mobiliser une équipe informatique.
+**Odoo**, modulaire et doté d'un immense catalogue, vise plutôt les PME en croissance qui activent les briques une à une. Puissant et élégant, mais attention à l'open core : les modules qui comptent vraiment basculent vite dans l'édition Enterprise payante.
 
-  
+**ERPNext** joue le tout intégré et pleinement libre, sans version premium cachée. Il convient aux PME industrielles ou de négoce prêtes à investir du temps de paramétrage pour un périmètre fonctionnel large, de la production aux achats.
 
-**Odoo**, avec son approche modulaire et son immense catalogue, s'adresse plutôt aux PME en croissance qui veulent activer les briques une à une. Puissant et élégant, mais gardez en tête le piège de l'open core : les modules qui comptent vraiment basculent vite du côté payant de l'édition Enterprise.
+**Axelor** séduit les structures qui misent sur le sur-mesure grâce à son approche low-code : on assemble et adapte ses propres applications de gestion. Un bon terrain pour une PME aux process atypiques accompagnée d'un intégrateur. Aucun des quatre n'est « le meilleur » dans l'absolu : le bon choix colle à votre taille, à vos métiers et à vos ressources techniques.
 
-  
-
-**ERPNext** joue la carte du tout intégré et pleinement libre, sans version premium cachée. Il convient bien aux PME industrielles ou de négoce prêtes à investir un peu de temps de paramétrage pour un périmètre fonctionnel large, de la production aux achats.
-
-  
-
-**Axelor**, enfin, séduit les structures qui misent sur le sur-mesure grâce à son approche low-code : on assemble et on adapte ses propres applications de gestion. C'est un bon terrain pour une PME aux process atypiques disposant d'un intégrateur pour l'accompagner. Aucun de ces quatre n'est « le meilleur » dans l'absolu ; le bon choix, c'est celui qui colle à votre taille, à vos métiers et à vos ressources techniques.
-
-  
-
-Posez-vous une seule question avant tout le reste : qui va installer, paramétrer et faire évoluer cet ERP au fil des ans ? Si vous avez un nom à mettre dessus, une équipe, un développeur, un intégrateur de confiance, l'open source devient une vraie option. Sinon, son coût caché risque de dépasser celui d'une solution clé en main.
+La question à se poser avant tout : qui va installer, paramétrer et faire évoluer cet ERP au fil des ans ? Si vous avez un nom à y mettre (équipe, développeur, intégrateur de confiance), l'open source devient une vraie option. Sinon, son coût caché risque de dépasser celui d'une solution clé en main.
 
 Pour situer l'open source face aux autres options du marché, notre [classement des ERP français](/meilleurs-erp-francais/) présente notamment Axelor, ERP open source et plateforme agréée, et notre [classement général](/meilleurs-erp/) détaille la place d'Odoo.
 
