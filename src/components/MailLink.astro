@@ -8,7 +8,7 @@ import { MAIL_CODE } from '../lib/contact';
 interface Props { label?: string; reveal?: boolean; class?: string }
 const { label = 'afficher l\'adresse e-mail', reveal = false, class: cls = '' } = Astro.props;
 ---
-<a href="#contact" class={`mail-link ${cls}`.trim()} data-m={MAIL_CODE} data-reveal={reveal ? '' : undefined} rel="nofollow">{label}</a>
+<a href="/mentions-legales/" class={`mail-link ${cls}`.trim()} data-m={MAIL_CODE} data-reveal={reveal ? '' : undefined} rel="nofollow">{label}</a>
 
 <script>
   document.querySelectorAll<HTMLAnchorElement>('a.mail-link[data-m]').forEach((a) => {
