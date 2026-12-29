@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import MailLink from '../components/MailLink.astro';
 
 /**
  * Mentions légales — version courte, exclue des moteurs (noindex) et du sitemap.
@@ -8,7 +9,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
  * téléphone), rubrique sur les classements (art. L111-7 et D111-7 du Code de la
  * consommation), information et opposition à la mesure d'audience (RGPD, CNIL).
  */
-const updated = '8 décembre 2026';
+const updated = '29 décembre 2026';
 
 const EDITEUR = {
   nom: 'Thomas Owaller',
@@ -33,7 +34,7 @@ const EDITEUR = {
         {EDITEUR.nom}, entrepreneur individuel · SIREN <span class="num">{EDITEUR.siren}</span><br />
         {EDITEUR.adresse}<br />
         Téléphone : <button type="button" class="reveal-phone" data-c={EDITEUR.telephoneCode}>afficher</button> ·
-        <a href="mailto:contact@meilleur-erp.fr">contact@meilleur-erp.fr</a><br />
+        E-mail : <MailLink label="afficher" reveal /><br />
         Directeur de la publication : {EDITEUR.nom}
       </p>
 
@@ -52,8 +53,8 @@ const EDITEUR = {
       <p>
         Aucun cookie ni traceur tiers. La fréquentation est mesurée sans cookie, de façon
         anonyme : l'adresse IP n'est pas conservée et les statistiques, réservées à
-        l'éditeur, sont gardées 25 mois au plus. Pour exercer vos droits :
-        contact@meilleur-erp.fr.
+        l'éditeur, sont gardées 25 mois au plus. Pour exercer vos droits, écrivez à
+        l'éditeur (<MailLink label="afficher l'adresse e-mail" reveal />).
       </p>
       <p>
         <button type="button" class="optout" id="optout">Ne plus être compté dans les statistiques de ce navigateur</button>

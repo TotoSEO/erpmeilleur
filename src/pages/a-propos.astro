@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
+import MailLink from '../components/MailLink.astro';
 
 /**
  * À propos — qui publie le site, comment les contenus et les classements sont
@@ -97,8 +98,8 @@ const ld = {
 
       <h2>Corrections et demandes des éditeurs</h2>
       <p>
-        Une erreur, une information datée, une fonctionnalité oubliée ? Écrivez à
-        <a href="mailto:contact@meilleur-erp.fr">contact@meilleur-erp.fr</a>. Les
+        Une erreur, une information datée, une fonctionnalité oubliée ? Écrivez-nous
+        (<MailLink label="afficher l'adresse e-mail" reveal />). Les
         éditeurs de logiciels cités peuvent demander la correction d'une information
         les concernant ou le retrait d'un visuel de leur produit : chaque demande
         justifiée est traitée rapidement, et la date de mise à jour de la page est

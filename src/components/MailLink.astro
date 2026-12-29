@@ -1,0 +1,24 @@
+---
+/**
+ * MailLink — adresse e-mail de contact, jamais en clair dans le HTML ni dans le dépôt
+ * (codes XOR + ordre inversé, comme le téléphone des mentions légales) : décodée au clic,
+ * elle ouvre la messagerie. Avec `reveal`, le libellé est remplacé par l'adresse.
+ */
+import { MAIL_CODE } from '../lib/contact';
+interface Props { label?: string; reveal?: boolean; class?: string }
+const { label = 'afficher l\'adresse e-mail', reveal = false, class: cls = '' } = Astro.props;
+---
+<a href="#contact" class={`mail-link ${cls}`.trim()} data-m={MAIL_CODE} data-reveal={reveal ? '' : undefined} rel="nofollow">{label}</a>
+
+<script>
+  document.querySelectorAll<HTMLAnchorElement>('a.mail-link[data-m]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const addr = (a.dataset.m || '').split(',').map((x) => String.fromCharCode(Number(x) ^ 23)).reverse().join('');
+      a.href = 'mailto:' + addr;
+      if (a.dataset.reveal !== undefined) a.textContent = addr;
+      a.removeAttribute('data-m');
+      window.location.href = 'mailto:' + addr;
+    }, { once: true });
+  });
+</script>

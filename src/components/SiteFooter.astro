@@ -1,5 +1,6 @@
 ---
 import Wordmark from './Wordmark.astro';
+import MailLink from './MailLink.astro';
 /** SiteFooter — pied de page encre avec décor de formes coupées bleu/jaune. */
 const COLS = [
   { title: 'Comprendre', items: [
@@ -15,7 +16,7 @@ const COLS = [
   ] },
   { title: 'Le média', items: [
     { label: 'À propos', href: '/a-propos/' },
-    { label: 'Contact', href: 'mailto:contact@meilleur-erp.fr' },
+    { label: 'Contact', mail: true },
     { label: 'Mentions légales', href: '/mentions-legales/' },
   ] },
 ];
@@ -30,7 +31,7 @@ const COLS = [
     {COLS.map((c) => (
       <div>
         <p class="site-footer__title">{c.title}</p>
-        <ul>{c.items.map((it) => (<li><a href={it.href}>{it.label}</a></li>))}</ul>
+        <ul>{c.items.map((it) => (<li>{'mail' in it ? <MailLink label={it.label} /> : <a href={it.href}>{it.label}</a>}</li>))}</ul>
       </div>
     ))}
   </div>

@@ -8,6 +8,7 @@
  */
 import { getEntry } from 'astro:content';
 import { GRILLES } from '../data/grilles';
+import MailLink from './MailLink.astro';
 
 interface Props { id: string }
 const { id } = Astro.props;
@@ -79,7 +80,7 @@ const fr = (n: number) => n.toLocaleString('fr-FR', { maximumFractionDigits: 1 }
     À note globale égale, la note du premier critère, puis celle de la facture électronique, départagent les logiciels.
     Chaque note s'appuie sur les informations publiées par les éditeurs et citées dans nos articles : une fonction ou un service
     que l'éditeur ne documente pas n'est pas compté. Un éditeur peut nous signaler une information inexacte ou périmée à
-    <a href="mailto:contact@meilleur-erp.fr">contact@meilleur-erp.fr</a> : nous la vérifions et mettons la grille à jour.
+    <MailLink label="notre adresse e-mail" reveal /> : nous la vérifions et mettons la grille à jour.
   </p>
 </div>
 
